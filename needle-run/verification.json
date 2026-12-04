@@ -1,0 +1,14 @@
+{
+  "export": "official editor agent.web → webPage/zip",
+  "verification": "actual exported bytes, fresh browser page, no injected project or manual clock, external HTTP blocked; normal Play click starts crossing",
+  "projectRevision": "e8dd5cd26454636b9d8c4573e8ca127b95f098a242dfb390a1966deb8d763580",
+  "htmlSha256": "591259808f83c9e4219948941ab7d03a07aa340ac677ebd0439e4e9b1f8c4c75",
+  "zipSha256": "554df97641bf6bb207271b5149ddba83261191ad27617b8148ff170132191f40",
+  "bytes": {
+    "html": 2074492,
+    "zip": 2074610
+  },
+  "outsideRequests": [],
+  "errors": [],
+  "testedAt": "2026-12-04T13:53:35.157Z"
+}
