@@ -1,0 +1,4 @@
+It runs. The editor warns (the owner sees the same in Persian):
+  - [Arena] Prefab "drifter" is never made. Fix: give an object the behavior spawner with it in "prefabs", or a rule the action spawn (or shoot) with "prefab": "drifter".
+  - [Arena] Prefab "spiker" is never made. Fix: give an object the behavior spawner with it in "prefabs", or a rule the action spawn (or shoot) with "prefab": "spiker".
+  - [Arena] Prefab "gunner" is never made. Fix: give an object the behavior spawner with it in "prefabs", or a rule the action spawn (or shoot) with "prefab": "gunner".
