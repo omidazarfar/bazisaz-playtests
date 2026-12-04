@@ -5,7 +5,10 @@
     "about": "Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating: 3/100. Kept unchanged for comparison.",
     "orientation": "landscape",
     "zip": "needle-run-web.zip",
-    "links": { "Instructions": "README.md", "Test report": "RESULTS.md" }
+    "links": {
+      "Instructions": "README.md",
+      "Test report": "RESULTS.md"
+    }
   },
   {
     "slug": "needle-run-improved",
@@ -13,6 +16,25 @@
     "about": "The same brief rebuilt with the Good-by-default capabilities (two levels, lever and door, key and lock, responsive controls and feedback). Built by the agent that made the capabilities: a demonstration, not the independent experiment. Not yet rated by the owner.",
     "orientation": "landscape",
     "zip": "needle-run-improved-web.zip",
-    "links": { "What changed": "README.md", "Verification": "verification.json" }
+    "links": {
+      "What changed": "README.md",
+      "Verification": "verification.json"
+    }
+  },
+  {
+    "slug": "blinkstrike",
+    "title": "Blinkstrike — one touch, one strike",
+    "about": "Independent game-making experiment (Bazisaz cdae381). A one-thumb arena slasher: tap a monster to blink through it; every kill gives your blink back. Endless waves, spikers, gunners, bombs, the Warden boss, combos and saved bests. Tested by adaptive bots in the official playtest lab, not yet by people. Not yet rated by the owner.",
+    "orientation": "portrait",
+    "zip": "blinkstrike-web.zip",
+    "links": {
+      "How to play": "README.md",
+      "Vision": "docs/05-VISION-FINAL-BLINKSTRIKE.md",
+      "Refinement log": "docs/06-REFINEMENT-LOG.md",
+      "Validation & provenance": "docs/07-VALIDATION-AND-PROVENANCE.md",
+      "Engine evaluation": "docs/08-ENGINE-EVALUATION.md",
+      "Final evaluation": "docs/09-FINAL-EVALUATION.md",
+      "Verification": "verification.json"
+    }
   }
 ]

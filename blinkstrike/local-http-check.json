@@ -1,0 +1,11 @@
+{
+  "url": "http://127.0.0.1:8765/index.html",
+  "status": 200,
+  "loadMs": 9797,
+  "localRequests": 1,
+  "externalRequestsBlocked": [],
+  "pageErrors": [],
+  "canvasPresent": true,
+  "pass": true,
+  "browser": "headless Chromium (Playwright), phone viewport 390x844, touch on"
+}
