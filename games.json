@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "needle-run",
+    "title": "Needle Run — Relay Crossing (original)",
+    "about": "Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating: 3/100. Kept unchanged for comparison.",
+    "orientation": "landscape",
+    "zip": "needle-run-web.zip",
+    "links": { "Instructions": "README.md", "Test report": "RESULTS.md" }
+  },
+  {
+    "slug": "needle-run-improved",
+    "title": "Needle Run — improved demonstration",
+    "about": "The same brief rebuilt with the Good-by-default capabilities (two levels, lever and door, key and lock, responsive controls and feedback). Built by the agent that made the capabilities: a demonstration, not the independent experiment. Not yet rated by the owner.",
+    "orientation": "landscape",
+    "zip": "needle-run-improved-web.zip",
+    "links": { "What changed": "README.md", "Verification": "verification.json" }
+  }
+]

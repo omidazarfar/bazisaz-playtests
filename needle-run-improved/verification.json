@@ -1,0 +1,29 @@
+{
+  "game": "Needle Run — Relay Crossing (improved demo)",
+  "slug": "needle-run-improved",
+  "build": {
+    "engineCommit": "031a9a4d84c0ed436b938384170db4a9c3c5d059",
+    "playerSha256": "d40fcb82deda62c587d5b530cab3a7bd6de67dd62cbf7c9bff2a09f58f0b73ee",
+    "editorSha256": "968f02f3c2caf0be275518567e10eab69afde714fe7bfeff61da203d3c7a0bf7"
+  },
+  "export": {
+    "htmlSha256": "6928a743501c06e3b69fe34f8d0b06a903daa0e26579f0fa71ed1d98be9172fe",
+    "zipSha256": "add6cdd3141be2cd010ec574d02d4227436524c7ae7121c40e5566f1a2963039",
+    "bytes": {
+      "html": 2016253,
+      "zip": 2016371
+    },
+    "projectSha256": "3c9111c75af7b5c3f317d8bb3c0e6b4e81b7a11adee194c03f59b3ea639d0058"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene level-1",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-04T15:58:15.534Z"
+}

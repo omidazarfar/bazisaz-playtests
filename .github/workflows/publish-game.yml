@@ -1,0 +1,78 @@
+# Generic, reviewed publication of any Bazisaz game (2026-12-04). Replaces the one-game needle-run.yml pattern:
+# the engine commit and the project are inputs, the export is verified as a stranger's visit, and the build identity
+# is recorded in <slug>/verification.json. Runs only when started by hand (workflow_dispatch).
+#
+# Pages: this workflow commits the files; GitHub Pages then serves the branch it is configured to serve. Switching
+# Pages to "GitHub Actions" (actions/deploy-pages, no bot commits) is a repository-settings change and is left to
+# the owner; see README.md.
+name: Publish a game
+on:
+  workflow_dispatch:
+    inputs:
+      engine_ref:
+        description: 'Engine commit (full SHA) to build with'
+        required: true
+      project:
+        description: 'Project file inside the engine repository, e.g. benchmarks/needle-run-improved/project.json'
+        required: true
+      slug:
+        description: 'Folder name here, e.g. needle-run-improved (letters, digits, dashes)'
+        required: true
+      press:
+        description: 'Optional first key to check, e.g. Enter'
+        required: false
+      expect_scene:
+        description: 'Optional scene id that key must start'
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: publish-games
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check inputs
+        env:
+          SLUG: ${{ inputs.slug }}
+          REF: ${{ inputs.engine_ref }}
+        run: |
+          [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]{0,62}$ ]] || { echo "bad slug"; exit 1; }
+          [[ "$REF" =~ ^[0-9a-f]{40}$ ]] || { echo "engine_ref must be a full commit SHA"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: omidazarfar/bazisaz
+          ref: ${{ inputs.engine_ref }}
+          path: engine
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+        working-directory: engine
+      - name: Export and verify
+        working-directory: engine
+        env:
+          PROJECT: ${{ inputs.project }}
+          SLUG: ${{ inputs.slug }}
+          PRESS: ${{ inputs.press }}
+          EXPECT: ${{ inputs.expect_scene }}
+        run: |
+          args=()
+          [ -n "$PRESS" ] && args+=(--press "$PRESS")
+          [ -n "$EXPECT" ] && args+=(--expect-scene "$EXPECT")
+          node scripts/benchmarks/export-game.mjs "$PROJECT" "../published/$SLUG" "${args[@]}"
+      - name: Commit the verified export
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          mkdir -p "$SLUG"
+          cp published/"$SLUG"/* "$SLUG"/
+          node scripts/index.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$SLUG" index.html
+          git diff --cached --quiet || git commit -m "Publish verified $SLUG export"
+          git push
