@@ -1,0 +1,36 @@
+name: Build Needle Run
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/needle-run.yml'
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: omidazarfar/bazisaz
+          ref: 4bdf0f58a708bedb320022fb7438f4f66a12a433
+          path: engine
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci && npm run build
+        working-directory: engine
+      - run: node scripts/benchmarks/export-needle.mjs
+        working-directory: engine
+      - name: Publish verified export
+        run: |
+          cp engine/test-output/phase-1a/release/index.html needle-run/
+          cp engine/test-output/phase-1a/release/needle-run-web.zip needle-run/
+          cp engine/test-output/phase-1a/release/standalone-visitor.png needle-run/
+          cp engine/test-output/phase-1a/release/verification.json needle-run/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add needle-run
+          git diff --cached --quiet || git commit -m "Publish verified Needle Run export"
+          git push
