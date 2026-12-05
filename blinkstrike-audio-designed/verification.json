@@ -2,9 +2,9 @@
   "game": "Blinkstrike",
   "slug": "blinkstrike-audio-designed",
   "build": {
-    "engineCommit": "a397fce648513409a732680da9394c037bd46111",
+    "engineCommit": "7697ceff4746ddde3e5afac342600a65d2061343",
     "playerSha256": "b0e24cb9246f3ef15191b2b520b9a158aa0e1c52840e37016cea839af215fb34",
-    "editorSha256": "8d2f6e83d1c2a6642fbf90ebe058e9af152aa5bf38ff0a603e434dcf66b682b8"
+    "editorSha256": "35c7a8789e60e4b5835eefa9aceda2d58ab742a33c0df8422cc8e0367a56b5d0"
   },
   "export": {
     "htmlSha256": "168d98837221ad882930eb22f770da7110a889260e222d8eb7fc17b776ede4b2",
@@ -25,5 +25,5 @@
   ],
   "errors": [],
   "outsideRequests": [],
-  "testedAt": "2026-12-05T11:38:25.275Z"
+  "testedAt": "2026-12-05T12:05:01.877Z"
 }

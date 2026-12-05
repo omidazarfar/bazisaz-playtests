@@ -3,7 +3,7 @@
 //   node design-audio.mjs <bazisaz checkout> <in: ../blinkstrike-engine-a/project.json> <out: project.json>
 //
 // Starts from blinkstrike-engine-a (the original game plus the engine's default mix), puts the "neon-arcade" audio
-// profile on it through the engine's own tool (set_audio_profile: stores the curated CC0 sounds, sets the mix and a
+// profile on it through the engine's own tool (set_audio_style: stores the curated CC0 sounds, sets the mix and a
 // sound for each moment), then changes the game's own sound and music actions, each listed in CHANGES below. Nothing
 // but audio is touched; check-audio-only.mjs proves it by comparing the two projects with every audio field removed.
 import { readFileSync, writeFileSync } from 'node:fs';

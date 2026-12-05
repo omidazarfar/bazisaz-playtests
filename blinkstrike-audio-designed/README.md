@@ -30,7 +30,7 @@ node design-audio.mjs <bazisaz checkout> ../blinkstrike-engine-a/project.json pr
 
 ## What changed
 
-**The whole game:** the `neon-arcade` profile (`set_audio_profile`): mix music 55, effects 100, interface 70,
+**The whole game:** the `neon-arcade` profile (`set_audio_style`): mix music 55, effects 100, interface 70,
 ducking on, variation 8, crossfade 0.8 s; and a recorded sound for each moment the engine plays by itself or through
 the `feedback` action: dash (blink) neon-dash at 70, attack neon-slash, hit neon-hit at 75, damage neon-damage at 100,
 collect, interact, destroy neon-destroy at 60, death `jingle-defeat`, victory (wave cleared) neon-wave, button,
