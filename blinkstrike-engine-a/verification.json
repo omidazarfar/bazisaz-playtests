@@ -1,0 +1,29 @@
+{
+  "game": "Blinkstrike",
+  "slug": "blinkstrike-engine-a",
+  "build": {
+    "engineCommit": "78613da1d1f6010873b3e18970d6013a6d5bb0a7",
+    "playerSha256": "0e4831d6e936a02c0967cbce7a16756834256acd1d90c52fb3e087fa918dc903",
+    "editorSha256": "7fbd59005dc75cf52a7528912906974d2aae4702e05129eb4beb557878fe0b0e"
+  },
+  "export": {
+    "htmlSha256": "858c64dac47f83fd76c338919000488b0b54d82b62dcc28347343b3b98d00571",
+    "zipSha256": "470d10f29ae1e4c3d54f9d69ce6b33b5c6eaf3091d33b10dd44701cd318d2efd",
+    "bytes": {
+      "html": 2323876,
+      "zip": 2323994
+    },
+    "projectSha256": "714292af09e50916e970d30eb3edbda5f9a9c315d4ab47f21aa3c6425dd25365"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-05T00:11:30.801Z"
+}
