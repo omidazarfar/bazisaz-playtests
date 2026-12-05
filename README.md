@@ -12,6 +12,9 @@ Official Bazisaz game benchmarks and playtests
 | [blinkstrike](blinkstrike/) | Independent game-making experiment: a one-thumb arena slasher made from a blank project with the official tools only. Owner rating 48/100 (audio 0/10). Kept unchanged. |
 | [blinkstrike-engine-a](blinkstrike-engine-a/) | The same game, design unchanged, on the engine of milestone 2 increment A (sound mix, boss music fix). Owner: audio 0/10, no difference heard. |
 | [blinkstrike-audio-designed](blinkstrike-audio-designed/) | The same game with **only its audio changed** (increment A2): recorded CC0 library sounds and music, neon-arcade profile, redesigned sound actions. Proven identical to engine-a apart from audio. Not yet listened to. |
+| [blinkstrike-encounters-baseline](blinkstrike-encounters-baseline/) | Encounters (increment B), comparison 1/3: the audio-designed game unchanged, on the increment-B engine. |
+| [blinkstrike-encounters-minimal](blinkstrike-encounters-minimal/) | Comparison 2/3: the new engine defaults only (enemies never pile up, portal spawns kept apart). Audio and visuals identical. |
+| [blinkstrike-encounters-redesigned](blinkstrike-encounters-redesigned/) | Comparison 3/3: plus warned, coordinated melee attacks (at most 2 at once). Audio and visuals identical. How the three differ: [blinkstrike-encounters/](blinkstrike-encounters/README.md). |
 | [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
 
 Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
@@ -42,3 +45,8 @@ The `blinkstrike-audio-designed/` files were exported locally with
 its project is made by `design-audio.mjs` and checked by `check-audio-only.mjs` (see its README). The
 `audio-audition/` page is built by the engine's `node scripts/audio-library/audition.mjs audio-audition`; its
 `sounds/` are the library's CC0 files (`CREDITS.md`, with sha256 in the engine's `src/format/audio-library.json`).
+
+The three `blinkstrike-encounters-*` builds were exported locally with `export-game.mjs --press Enter
+--expect-scene arena` from the engine commit in each `verification.json`. Their projects are made by
+`blinkstrike-encounters/design-encounters.mjs` from `blinkstrike-audio-designed/project.json` and checked by
+`blinkstrike-encounters/compare-projects.mjs` (no audio or visual field changed). No earlier build was changed.
