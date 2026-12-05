@@ -1,0 +1,29 @@
+{
+  "game": "Blinkstrike",
+  "slug": "blinkstrike-audio-designed",
+  "build": {
+    "engineCommit": "7697ceff4746ddde3e5afac342600a65d2061343",
+    "playerSha256": "b0e24cb9246f3ef15191b2b520b9a158aa0e1c52840e37016cea839af215fb34",
+    "editorSha256": "35c7a8789e60e4b5835eefa9aceda2d58ab742a33c0df8422cc8e0367a56b5d0"
+  },
+  "export": {
+    "htmlSha256": "168d98837221ad882930eb22f770da7110a889260e222d8eb7fc17b776ede4b2",
+    "zipSha256": "ea5c50e10c4a19e3d858f922b042a12154751b42335a0381daa97daa768e5a4e",
+    "bytes": {
+      "html": 6175447,
+      "zip": 6175565
+    },
+    "projectSha256": "b0197abb63902a72293c4732d7fa94955c07aaf024df37fb68c85b69bd551c3f"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-05T12:05:01.877Z"
+}
