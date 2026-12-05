@@ -1,0 +1,29 @@
+{
+  "game": "Blinkstrike",
+  "slug": "blinkstrike-encounters-baseline",
+  "build": {
+    "engineCommit": "08d4425068c313a4593395c728294467fe132cf0",
+    "playerSha256": "57ce2a5ed43b4211d9cfb23f5003c45620c9d688ec815bed20294b065920fa5f",
+    "editorSha256": "ef516e88eb23a7e17744ac10ea8f556a6cfd0256c70c2bddac5bd85f1eff7b49"
+  },
+  "export": {
+    "htmlSha256": "f9d938d880ee6f0eb4142cf79465aa7673b7af0d1bc2bfb5f38594e8d6dbfdbd",
+    "zipSha256": "dd1c0a4ca297d66a856f017b34f81d9d045188eec3834376d1116e5c2736af45",
+    "bytes": {
+      "html": 6200526,
+      "zip": 6200644
+    },
+    "projectSha256": "b0197abb63902a72293c4732d7fa94955c07aaf024df37fb68c85b69bd551c3f"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-05T17:33:27.688Z"
+}

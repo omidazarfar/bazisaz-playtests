@@ -1,73 +1,108 @@
 [
-  {
-    "slug": "needle-run",
-    "title": "Needle Run — Relay Crossing (original)",
-    "about": "Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating: 3/100. Kept unchanged for comparison.",
-    "orientation": "landscape",
-    "zip": "needle-run-web.zip",
-    "links": {
-      "Instructions": "README.md",
-      "Test report": "RESULTS.md"
-    }
-  },
-  {
-    "slug": "needle-run-improved",
-    "title": "Needle Run — improved demonstration",
-    "about": "The same brief rebuilt with the Good-by-default capabilities (two levels, lever and door, key and lock, responsive controls and feedback). Built by the agent that made the capabilities: a demonstration, not the independent experiment. Owner rating: 13.5/100.",
-    "orientation": "landscape",
-    "zip": "needle-run-improved-web.zip",
-    "links": {
-      "What changed": "README.md",
-      "Verification": "verification.json"
-    }
-  },
-  {
-    "slug": "blinkstrike",
-    "title": "Blinkstrike — one touch, one strike",
-    "about": "Independent game-making experiment (Bazisaz cdae381). A one-thumb arena slasher: tap a monster to blink through it; every kill gives your blink back. Endless waves, spikers, gunners, bombs, the Warden boss, combos and saved bests. Tested by adaptive bots in the official playtest lab, not yet by people. Owner rating on a phone: 48/100 (audio 0/10). Kept unchanged for comparison.",
-    "orientation": "portrait",
-    "zip": "blinkstrike-web.zip",
-    "links": {
-      "How to play": "README.md",
-      "Vision": "docs/05-VISION-FINAL-BLINKSTRIKE.md",
-      "Refinement log": "docs/06-REFINEMENT-LOG.md",
-      "Validation & provenance": "docs/07-VALIDATION-AND-PROVENANCE.md",
-      "Engine evaluation": "docs/08-ENGINE-EVALUATION.md",
-      "Final evaluation": "docs/09-FINAL-EVALUATION.md",
-      "Verification": "verification.json"
-    }
-  },
-  {
-    "slug": "blinkstrike-engine-a",
-    "title": "Blinkstrike — engine comparison A (audio)",
-    "about": "The same Blinkstrike, design unchanged, rebuilt on the engine of milestone 2 increment A: the sound mix (the one project change), the Warden music that the old engine ignored, audio unlocked on the first touch, gapless Web Audio music with crossfades. Owner on Android: audio 0/10, no difference heard from the original (the sounds themselves were the same).",
-    "orientation": "portrait",
-    "zip": "blinkstrike-engine-a-web.zip",
-    "links": {
-      "What changed": "README.md",
-      "Verification": "verification.json"
-    }
-  },
-  {
-    "slug": "blinkstrike-audio-designed",
-    "title": "Blinkstrike — audio designed (A2)",
-    "about": "The same Blinkstrike with only its audio changed: recorded CC0 sounds and music from Bazisaz's curated library (neon-arcade profile), a kill rising in pitch with the combo, music growing with the waves, a boss piece crossfaded in, explosions ducking the music. Proven identical to the engine-A build apart from audio. Not yet listened to or rated by a person.",
-    "orientation": "portrait",
-    "zip": "blinkstrike-audio-designed-web.zip",
-    "links": {
-      "What changed": "README.md",
-      "Audio diff": "audio-diff.txt",
-      "Measured": "measured.txt",
-      "Verification": "verification.json"
-    }
-  },
-  {
-    "slug": "audio-audition",
-    "kind": "page",
-    "title": "Audio audition (A2)",
-    "about": "Every sound and music loop of Bazisaz's curated CC0 library and the engine's own sounds, played by the engine's audio code: a ten-second fight per profile, strike repeats, a combo rising in pitch, music intensity, volume and ducking. For listening on a phone.",
-    "links": {
-      "Credits": "CREDITS.md"
-    }
+ {
+  "slug": "needle-run",
+  "title": "Needle Run — Relay Crossing (original)",
+  "about": "Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating: 3/100. Kept unchanged for comparison.",
+  "orientation": "landscape",
+  "zip": "needle-run-web.zip",
+  "links": {
+   "Instructions": "README.md",
+   "Test report": "RESULTS.md"
   }
+ },
+ {
+  "slug": "needle-run-improved",
+  "title": "Needle Run — improved demonstration",
+  "about": "The same brief rebuilt with the Good-by-default capabilities (two levels, lever and door, key and lock, responsive controls and feedback). Built by the agent that made the capabilities: a demonstration, not the independent experiment. Owner rating: 13.5/100.",
+  "orientation": "landscape",
+  "zip": "needle-run-improved-web.zip",
+  "links": {
+   "What changed": "README.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike",
+  "title": "Blinkstrike — one touch, one strike",
+  "about": "Independent game-making experiment (Bazisaz cdae381). A one-thumb arena slasher: tap a monster to blink through it; every kill gives your blink back. Endless waves, spikers, gunners, bombs, the Warden boss, combos and saved bests. Tested by adaptive bots in the official playtest lab, not yet by people. Owner rating on a phone: 48/100 (audio 0/10). Kept unchanged for comparison.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-web.zip",
+  "links": {
+   "How to play": "README.md",
+   "Vision": "docs/05-VISION-FINAL-BLINKSTRIKE.md",
+   "Refinement log": "docs/06-REFINEMENT-LOG.md",
+   "Validation & provenance": "docs/07-VALIDATION-AND-PROVENANCE.md",
+   "Engine evaluation": "docs/08-ENGINE-EVALUATION.md",
+   "Final evaluation": "docs/09-FINAL-EVALUATION.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-engine-a",
+  "title": "Blinkstrike — engine comparison A (audio)",
+  "about": "The same Blinkstrike, design unchanged, rebuilt on the engine of milestone 2 increment A: the sound mix (the one project change), the Warden music that the old engine ignored, audio unlocked on the first touch, gapless Web Audio music with crossfades. Owner on Android: audio 0/10, no difference heard from the original (the sounds themselves were the same).",
+  "orientation": "portrait",
+  "zip": "blinkstrike-engine-a-web.zip",
+  "links": {
+   "What changed": "README.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-audio-designed",
+  "title": "Blinkstrike — audio designed (A2)",
+  "about": "The same Blinkstrike with only its audio changed: recorded CC0 sounds and music from Bazisaz's curated library (neon-arcade profile), a kill rising in pitch with the combo, music growing with the waves, a boss piece crossfaded in, explosions ducking the music. Proven identical to the engine-A build apart from audio. Not yet listened to or rated by a person.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-audio-designed-web.zip",
+  "links": {
+   "What changed": "README.md",
+   "Audio diff": "audio-diff.txt",
+   "Measured": "measured.txt",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "audio-audition",
+  "kind": "page",
+  "title": "Audio audition (A2)",
+  "about": "Every sound and music loop of Bazisaz's curated CC0 library and the engine's own sounds, played by the engine's audio code: a ten-second fight per profile, strike repeats, a combo rising in pitch, music intensity, volume and ducking. For listening on a phone.",
+  "links": {
+   "Credits": "CREDITS.md"
+  }
+ },
+ {
+  "slug": "blinkstrike-encounters-baseline",
+  "title": "Blinkstrike — encounters B: baseline",
+  "about": "Encounter comparison 1 of 3: the audio-designed Blinkstrike, unchanged, exported with the increment-B engine (its project is byte-identical; old games play as before). Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-encounters-baseline-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-encounters/README.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-encounters-minimal",
+  "title": "Blinkstrike — encounters B: minimal",
+  "about": "Comparison 2 of 3: the engine's new defaults, no design change. One call of the encounter profile \"fair\": enemies keep 16 px apart edge to edge (no more piling up) and portal spawns keep apart. Audio and visuals identical. Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-encounters-minimal-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-encounters/README.md",
+   "Every change": "../blinkstrike-encounters/diff-minimal.txt",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-encounters-redesigned",
+  "title": "Blinkstrike — encounters B: redesigned",
+  "about": "Comparison 3 of 3: minimal plus readable melee attacks: drifters and brutes flash a warning (0.6 s / 0.8 s), then lunge; at most 2 attack at once, the others wait; touching one that waits does not hurt. Audio and visuals identical. Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-encounters-redesigned-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-encounters/README.md",
+   "Every change": "../blinkstrike-encounters/diff-redesigned.txt",
+   "Verification": "verification.json"
+  }
+ }
 ]
