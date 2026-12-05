@@ -1,0 +1,3328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazisaz audio audition</title>
+<style>
+  body { font: 15px/1.4 system-ui, sans-serif; margin: 0; background: #12141c; color: #e8eaf2; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px; }
+  h1 { font-size: 20px; margin: 4px 0 2px; } h2 { font-size: 16px; margin: 22px 0 8px; color: #9fd8ff; } h3 { font-size: 13px; margin: 14px 0 4px; color: #b9bdd0; text-transform: uppercase; letter-spacing: .05em; }
+  p { margin: 4px 0; color: #b9bdd0; }
+  button { font: inherit; background: #262a3a; color: #fff; border: 1px solid #3a4058; border-radius: 8px; padding: 8px 12px; margin: 3px; min-height: 40px; }
+  button:active { background: #3d4566; } button.on { background: #2f6fed; border-color: #2f6fed; }
+  .row { display: flex; align-items: center; gap: 4px; } .row span { width: 110px; color: #cfd3e4; } .wrap { flex-wrap: wrap; }
+  label { display: block; margin: 8px 0; } input[type=range] { width: 100%; max-width: 420px; vertical-align: middle; }
+  #state { position: sticky; top: 0; background: #1b1e2a; padding: 8px 16px; font-size: 13px; color: #9fd8ff; z-index: 1; }
+  #log { font: 12px/1.5 ui-monospace, monospace; color: #9aa0b8; max-height: 180px; overflow: auto; background: #0c0e14; padding: 8px; border-radius: 8px; }
+</style>
+</head>
+<body>
+<div id="state">tap anything to start the audio</div>
+<main>
+  <h1>Bazisaz audio audition</h1>
+  <p>Every sound of the curated library and the engine, played by the engine's own audio code, outside any game. Use headphones or the phone's speaker, as players would. Engine a397fce.</p>
+  <h2>1. Profile</h2>
+  <div id="profiles"></div><p id="about"></p>
+  <h2>2. Demos</h2>
+  <div id="demos"></div>
+  <h2>3. Music</h2>
+  <div id="music" class="wrap"></div>
+  <label>Intensity <span id="intensityValue">100</span> <input id="intensity" type="range" min="0" max="100" value="100"></label>
+  <div id="ramps"></div>
+  <h2>4. Volume and ducking</h2>
+  <label>Effects volume <input id="fx" type="range" min="0" max="100" value="100"></label>
+  <label>Music volume <input id="mu" type="range" min="0" max="100" value="100"></label>
+  <div id="duck"></div>
+  <h2>5. Every sound</h2>
+  <p>▶ plays the sound as a game would (a different variant each time, a little variation); the numbers play each variant on its own.</p>
+  <div id="sounds"></div>
+  <h2>What happened</h2>
+  <div id="log"></div>
+  <p>All library sounds are CC0 (public domain): <a href="CREDITS.md" style="color:#9fd8ff">credits</a>.</p>
+</main>
+<script type="module">var e = {
+	about: "The curated audio library (Bazisaz milestone 2, increment A2). Every file is CC0 (public domain dedication): free to use, change and redistribute, inside the engine and in exported games, with no attribution required (credited anyway in AUDIO-CREDITS.md). Built by scripts/audio-library/build.mjs; measurements are of the files as stored.",
+	license: "CC0-1.0",
+	archives: {
+		"juhani-512": {
+			file: "The Essential Retro Video Game Sound Effects Collection [512 sounds].zip",
+			sha256: "6d4519229c6e2c9e09502cd4967940052f68664140549a467615b56bdfd1d031",
+			title: "512 Sound Effects (8-bit style)",
+			author: "Juhani Junkala (SubspaceAudio)",
+			page: "https://opengameart.org/content/512-sound-effects-8-bit-style",
+			download: "https://opengameart.org/sites/default/files/The%20Essential%20Retro%20Video%20Game%20Sound%20Effects%20Collection%20%5B512%20sounds%5D.zip",
+			license: "CC0-1.0"
+		},
+		"juhani-loops": {
+			file: "12_indie_game_music_loops_0.zip",
+			sha256: "86d86c0095216413e03922b15cf1a9a9b7d390b01e427ed9e9a10f154598a4bd",
+			title: "12 Music Loops",
+			author: "Juhani Junkala (SubspaceAudio)",
+			page: "https://opengameart.org/content/12-music-loops",
+			download: "https://opengameart.org/sites/default/files/12_indie_game_music_loops_0.zip",
+			license: "CC0-1.0"
+		},
+		"juhani-boss": {
+			file: "Juhani Junkala - Epic Boss Battle [Seamlessly Looping].wav",
+			sha256: "35f75b4381dfbb053992876f7dfc567d9fd959d61b73954d5b1cd519753e7df1",
+			title: "Boss Battle Music",
+			author: "Juhani Junkala (SubspaceAudio)",
+			page: "https://opengameart.org/content/boss-battle-music",
+			download: "https://opengameart.org/sites/default/files/Juhani%20Junkala%20-%20Epic%20Boss%20Battle%20%5BSeamlessly%20Looping%5D.wav",
+			license: "CC0-1.0"
+		},
+		"kenney-scifi": {
+			file: "sci-fi_sounds.zip",
+			sha256: "119340f351a5098ad814f78719438c0da355a9ce8a4c8a3af6a8d48aa3d49e04",
+			title: "Sci-Fi Sounds",
+			author: "Kenney (kenney.nl)",
+			page: "https://opengameart.org/content/sci-fi-sounds",
+			download: "https://opengameart.org/sites/default/files/sci-fi_sounds.zip",
+			license: "CC0-1.0"
+		},
+		"kenney-digital": {
+			file: "Digital_SFX_Set.zip",
+			sha256: "022f0f4b73da55989567fe2b373c8af89d74f5d015257e293cab497ca606d063",
+			title: "63 Digital sound effects (lasers, phasers, space etc.)",
+			author: "Kenney (kenney.nl)",
+			page: "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+			download: "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip",
+			license: "CC0-1.0"
+		},
+		"kenney-interface": {
+			file: "kenney_interfaceSounds.zip",
+			sha256: "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+			title: "Interface Sounds",
+			author: "Kenney (kenney.nl)",
+			page: "https://opengameart.org/content/interface-sounds",
+			download: "https://opengameart.org/sites/default/files/kenney_interfaceSounds.zip",
+			license: "CC0-1.0"
+		},
+		"kenney-jingles": {
+			file: "jingleSounds_Kenney.zip",
+			sha256: "be324b6cf26e35c95c2a344569a2470512819d0246cc81328bef3499de3682e5",
+			title: "85 Short music jingles",
+			author: "Kenney (kenney.nl)",
+			page: "https://opengameart.org/content/85-short-music-jingles",
+			download: "https://opengameart.org/sites/default/files/jingleSounds_Kenney.zip",
+			license: "CC0-1.0"
+		}
+	},
+	entries: [
+		{
+			id: "retro-dash",
+			name: "Retro dash",
+			kind: "effect",
+			family: "retro",
+			role: "dash",
+			use: "A short rising blip for a dash, blink or quick move.",
+			intensity: "low",
+			volume: 60,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-dash.mp3",
+				sha256: "f59baaeedd5635d402b86c55803860557983a9895a127cbf3257f4017c244dce",
+				bytes: 1925,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Movement/Jumping and Landing/sfx_movement_jump5.wav",
+					sha256: "535019931e3add5c551d9db2fb38505c061c03a3ef05b41396f2448141e38f31"
+				},
+				processing: {
+					gainDb: -3,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .106,
+					peakDb: -8.4,
+					rmsDb: -16.1,
+					attackMs: 0,
+					centroidHz: 5723
+				}
+			}, {
+				file: "retro-dash-2.mp3",
+				sha256: "57086b504c228356ebee7701120b24aa9342e92783423f661e2cdbd655a0e49f",
+				bytes: 2552,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Movement/Jumping and Landing/sfx_movement_jump1.wav",
+					sha256: "99ff174713ca233a06d3fdb723a9d767681f03b48a6e16e9be546ae42efbd806"
+				},
+				processing: {
+					gainDb: -7.7,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .158,
+					peakDb: -11.5,
+					rmsDb: -16,
+					attackMs: .1,
+					centroidHz: 4973
+				}
+			}]
+		},
+		{
+			id: "retro-slash",
+			name: "Retro slash",
+			kind: "effect",
+			family: "retro",
+			role: "slash",
+			use: "A quick swish for a sword, strike or melee attack.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [
+				{
+					file: "retro-slash.mp3",
+					sha256: "9baa5001c9b2951412f69e554bb166965a3e1f516f515b99d2a2b5f0ba50c207",
+					bytes: 2239,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Melee/sfx_wpn_sword1.wav",
+						sha256: "2e21c1d5a09ef753d1e2f50d41549a93cea4d7f5bf80ec6b82b6327f6b5f788b"
+					},
+					processing: {
+						gainDb: -4,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .132,
+						peakDb: -5.9,
+						rmsDb: -16,
+						attackMs: 11.8,
+						centroidHz: 7840
+					}
+				},
+				{
+					file: "retro-slash-2.mp3",
+					sha256: "f27542bd1378ead6834f49dcc4978b696e2680dd32e538e1dc9ea1417bb12291",
+					bytes: 1925,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Melee/sfx_wpn_sword2.wav",
+						sha256: "96e0a4d21f785251660fd33b1feb7995d71848b4c7a90680ca077c0fd6c8b462"
+					},
+					processing: {
+						gainDb: -5,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .106,
+						peakDb: -8.2,
+						rmsDb: -15.7,
+						attackMs: 9.2,
+						centroidHz: 7804
+					}
+				},
+				{
+					file: "retro-slash-3.mp3",
+					sha256: "f11caf7ff7e0a1c98f45c801ea950546cd51bfaaa3481445a3203784cd4f0d44",
+					bytes: 2552,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Melee/sfx_wpn_sword3.wav",
+						sha256: "cb11e32087310ff94540342cc0fe2c6a52bfb9f764a7433ab9c52d9d97450022"
+					},
+					processing: {
+						gainDb: -.6,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .158,
+						peakDb: -4.9,
+						rmsDb: -16,
+						attackMs: .6,
+						centroidHz: 7251
+					}
+				}
+			]
+		},
+		{
+			id: "retro-hit",
+			name: "Retro enemy hit",
+			kind: "effect",
+			family: "retro",
+			role: "hit",
+			use: "A short hit when an attack lands on an enemy.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [
+				{
+					file: "retro-hit.mp3",
+					sha256: "ac920a6e1ffe6b02f4863d93e656cb207ace4c06503aa40ebc7ce3bf7b7ee1f4",
+					bytes: 1298,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit2.wav",
+						sha256: "0f1d900e94f406e90c2cc6f95d0efd289f134fed3e50073c247dbff1f63a5ac0"
+					},
+					processing: {
+						gainDb: -2.7,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .053,
+						peakDb: -8.3,
+						rmsDb: -15.7,
+						attackMs: 0,
+						centroidHz: 3164
+					}
+				},
+				{
+					file: "retro-hit-2.mp3",
+					sha256: "ac54c91c907b38321b625e6ff90cee347e2d538b6801383cbcdfb21a4f26a0b2",
+					bytes: 1612,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit6.wav",
+						sha256: "fc29e301c08561a747b79938a3167805368d334afdfaed21edbdaf52bf114a74"
+					},
+					processing: {
+						gainDb: -3,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .079,
+						peakDb: -9.1,
+						rmsDb: -16.2,
+						attackMs: 0,
+						centroidHz: 3285
+					}
+				},
+				{
+					file: "retro-hit-3.mp3",
+					sha256: "efd1eccd377df03c5723761627f017d197c7bc98abe1a8d3756c98cb16abb2e6",
+					bytes: 1612,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Simple Damage Sounds/sfx_damage_hit9.wav",
+						sha256: "19fad28f6643b1b71660293aafbd3ff65ec8857a00e201b465dbbbcf7fc815b1"
+					},
+					processing: {
+						gainDb: -3,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .079,
+						peakDb: -7.9,
+						rmsDb: -16.8,
+						attackMs: 0,
+						centroidHz: 2997
+					}
+				}
+			]
+		},
+		{
+			id: "retro-destroy",
+			name: "Retro destroy",
+			kind: "effect",
+			family: "retro",
+			role: "destroy",
+			use: "A small burst when an enemy or object is destroyed.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [
+				{
+					file: "retro-destroy.mp3",
+					sha256: "01ec64d4f98757be22f69eb2070de4dcab01c97f6cd55713ca4e676a401f50d9",
+					bytes: 3179,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_hard2.wav",
+						sha256: "b7fa33f210937021546043800aab0956a41a99eeb7a0fcc477ae799f56d2dfc1"
+					},
+					processing: {
+						gainDb: -3.1,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .21,
+						peakDb: -5.6,
+						rmsDb: -15.9,
+						attackMs: .1,
+						centroidHz: 6438
+					}
+				},
+				{
+					file: "retro-destroy-2.mp3",
+					sha256: "f72519523e523569819dda3dd355aa22cc7310bdab6c58ad88d81c4c24bce46a",
+					bytes: 4120,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_hard5.wav",
+						sha256: "c1003413524abef76abe3961282bdacf2d720c9664ac8eb7451078544796d848"
+					},
+					processing: {
+						gainDb: -2.9,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .288,
+						peakDb: -8.6,
+						rmsDb: -15.6,
+						attackMs: 0,
+						centroidHz: 3645
+					}
+				},
+				{
+					file: "retro-destroy-3.mp3",
+					sha256: "0dbd39556d6643b8809c47c5df5b415899414843188d23ca9acd1fa6b113ec4d",
+					bytes: 4747,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Shortest/sfx_exp_shortest_hard4.wav",
+						sha256: "f0336d34e211597bcab0b714a876cd455ca15bc5ebaa17e996071dc34ce6b4b3"
+					},
+					processing: {
+						gainDb: -3.3,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .341,
+						peakDb: -8.4,
+						rmsDb: -15.7,
+						attackMs: 0,
+						centroidHz: 3891
+					}
+				}
+			]
+		},
+		{
+			id: "retro-heavy",
+			name: "Retro heavy impact",
+			kind: "effect",
+			family: "retro",
+			role: "heavy",
+			use: "A heavier thump for a big hit, a stomp or a boss blow.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-heavy.mp3",
+				sha256: "29b5fab222e69ec1b9764ff3b75c9fc21f368b6710aee0e6acde06fbc4199f6b",
+				bytes: 4120,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact12.wav",
+					sha256: "93b3d0cf28c21c2fdf7376f4b04cfe17047b263e73710c8a805578371ade7452"
+				},
+				processing: {
+					gainDb: -3.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .288,
+					peakDb: -8.5,
+					rmsDb: -15.6,
+					attackMs: 2,
+					centroidHz: 5005
+				}
+			}, {
+				file: "retro-heavy-2.mp3",
+				sha256: "ebf43b2a6246ea34d1654fd80c5d54490262f3037c9dae282e25f83f61931147",
+				bytes: 4747,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Impacts/sfx_sounds_impact11.wav",
+					sha256: "b0ffe4c91b3e4d5703169532f9cc2452091611e6ea58f55eb596dfc7d3255bb6"
+				},
+				processing: {
+					gainDb: .7,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .341,
+					peakDb: -3.7,
+					rmsDb: -15.6,
+					attackMs: .8,
+					centroidHz: 4215
+				}
+			}]
+		},
+		{
+			id: "retro-shot",
+			name: "Retro projectile",
+			kind: "effect",
+			family: "retro",
+			role: "shot",
+			use: "A short laser for a shot or projectile.",
+			intensity: "low",
+			volume: 55,
+			channel: "effects",
+			loop: !1,
+			files: [
+				{
+					file: "retro-shot.mp3",
+					sha256: "6b81dbca164b1a9d0566ed76f93959dae45971b1f53ee9820b95e0c3661ef47e",
+					bytes: 2239,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Lasers/sfx_wpn_laser2.wav",
+						sha256: "141e8db71eb4c28a1f91965e5c4976832116dc4285a14986e3899d227975d907"
+					},
+					processing: {
+						gainDb: -7.7,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .132,
+						peakDb: -11.1,
+						rmsDb: -16,
+						attackMs: .4,
+						centroidHz: 5506
+					}
+				},
+				{
+					file: "retro-shot-2.mp3",
+					sha256: "425461445e8098b0cc02e3acd0220b805e81dfcc2f4b46f929e0dc2976bbfd22",
+					bytes: 2552,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Lasers/sfx_wpn_laser8.wav",
+						sha256: "cb202200a74dfd0be4ab46e3f0222208e473ecf1e07808b6b61490026ede14a6"
+					},
+					processing: {
+						gainDb: -2,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .158,
+						peakDb: -8.1,
+						rmsDb: -15.7,
+						attackMs: .3,
+						centroidHz: 3e3
+					}
+				},
+				{
+					file: "retro-shot-3.mp3",
+					sha256: "4444510ae6e3fe15776365ae6efde22b3b70f75c3ae5e535c2d332fcc92149b5",
+					bytes: 3179,
+					source: {
+						archive: "juhani-512",
+						path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Weapons/Lasers/sfx_wpn_laser10.wav",
+						sha256: "0a37a617058a6ff50ec4bfee8fffeeee39028df9c9224274a081861bbdadc8eb"
+					},
+					processing: {
+						gainDb: 2.9,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .21,
+						peakDb: -3,
+						rmsDb: -15.9,
+						attackMs: .8,
+						centroidHz: 6556
+					}
+				}
+			]
+		},
+		{
+			id: "retro-explosion",
+			name: "Retro explosion",
+			kind: "effect",
+			family: "retro",
+			role: "explosion",
+			use: "A full explosion for bombs, big enemies and bosses.",
+			intensity: "high",
+			volume: 90,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-explosion.mp3",
+				sha256: "ea6d0f72ecd18e938b1b5273aa53e0bc2c5601c281bcef2d0a72b58fa8db1a52",
+				bytes: 6627,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Short/sfx_exp_short_hard2.wav",
+					sha256: "0af649afc01ee23a8a8eea0aef01e2189463a7e4ff15d0cab618864741e065c3"
+				},
+				processing: {
+					gainDb: -.6,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .497,
+					peakDb: -5.2,
+					rmsDb: -15.5,
+					attackMs: .1,
+					centroidHz: 4393
+				}
+			}, {
+				file: "retro-explosion-2.mp3",
+				sha256: "63abdb61c1b4dc620665274bb3899489b316f6f8feff0f5d221e5887ec1e895f",
+				bytes: 7881,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Explosions/Short/sfx_exp_short_hard8.wav",
+					sha256: "86d913910ab087b1baceb7896619354d009bbe5b4aa722c8e999755b2e745673"
+				},
+				processing: {
+					gainDb: -3.6,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .602,
+					peakDb: -7.9,
+					rmsDb: -15.6,
+					attackMs: 0,
+					centroidHz: 4837
+				}
+			}]
+		},
+		{
+			id: "retro-damage",
+			name: "Retro player damage",
+			kind: "effect",
+			family: "retro",
+			role: "damage",
+			use: "The player is hurt: lower and harsher than an enemy hit.",
+			intensity: "high",
+			volume: 90,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-damage.mp3",
+				sha256: "6e1a9b94ae65a9daaaa5e902001d508e13b15b96830c08b3eeec05ddbab2cfc4",
+				bytes: 2866,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_damage1.wav",
+					sha256: "3a485537ac7232e2a097744562bdd4779aa88e9f4e836165e7986db3687aad67"
+				},
+				processing: {
+					gainDb: 4,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .184,
+					peakDb: -2.4,
+					rmsDb: -15.7,
+					attackMs: 0,
+					centroidHz: 3305
+				}
+			}, {
+				file: "retro-damage-2.mp3",
+				sha256: "f9ff3d34c200770cbb8b8619cc23cec41440457ebd84b6ee24736422d954e571",
+				bytes: 2866,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_damage3.wav",
+					sha256: "134d9b23c043a814cc98f3bb8deb3745c9f9bb9f44ed932e4bdbd3ce77df9736"
+				},
+				processing: {
+					gainDb: .8,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .184,
+					peakDb: -5.5,
+					rmsDb: -15.8,
+					attackMs: .2,
+					centroidHz: 2684
+				}
+			}]
+		},
+		{
+			id: "retro-collect",
+			name: "Retro collect",
+			kind: "effect",
+			family: "retro",
+			role: "collect",
+			use: "A coin, gem or pickup.",
+			intensity: "low",
+			volume: 65,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-collect.mp3",
+				sha256: "e84375ba972adf67f1d87a2f0f358bf1c0ceab0987559ee4c5c0e82c0a3a1ace",
+				bytes: 2552,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_single3.wav",
+					sha256: "12c495610ac1b97076edb19e0bc6c180c30dfc9a49d134c31cb4107b191d6500"
+				},
+				processing: {
+					gainDb: -.2,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .158,
+					peakDb: -6.7,
+					rmsDb: -16.3,
+					attackMs: 0,
+					centroidHz: 4421
+				}
+			}, {
+				file: "retro-collect-2.mp3",
+				sha256: "9c5aada3bedff78458028abc3fc4b6d0aa615be2d198a3a31bce0ff5d1b48706",
+				bytes: 2239,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Coins/sfx_coin_single5.wav",
+					sha256: "8f05c4051d752ed9ad4e134e11f6f4c130e098b35016b905dacc9bba5fd00339"
+				},
+				processing: {
+					gainDb: -.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .132,
+					peakDb: -7.2,
+					rmsDb: -15.5,
+					attackMs: 0,
+					centroidHz: 4277
+				}
+			}]
+		},
+		{
+			id: "retro-powerup",
+			name: "Retro power-up",
+			kind: "effect",
+			family: "retro",
+			role: "powerup",
+			use: "A power-up, upgrade or level-up.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-powerup.mp3",
+				sha256: "1817e284afe9e43b2df2ca97ce853710f9ac63e102d45da167720148ecc6b08e",
+				bytes: 4433,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Positive Sounds/sfx_sounds_powerup6.wav",
+					sha256: "5633b54fccf3e573032548876a1e6c06d374731e6370bae162bd81263f59ebb6"
+				},
+				processing: {
+					gainDb: -6.8,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .315,
+					peakDb: -12.4,
+					rmsDb: -15.7,
+					attackMs: .2,
+					centroidHz: 2462
+				}
+			}]
+		},
+		{
+			id: "retro-milestone",
+			name: "Retro combo milestone",
+			kind: "effect",
+			family: "retro",
+			role: "milestone",
+			use: "A combo milestone or streak reward (x5, x10).",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-milestone.mp3",
+				sha256: "f147add68247acf7b97959429756a7b27a5f097e9e26f52185e8e816e62cac6f",
+				bytes: 3806,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Positive Sounds/sfx_sounds_powerup10.wav",
+					sha256: "c558f38e4b6c39a4948b2b8a5659294a7dc62bbd34e75b1243799309f38b1a07"
+				},
+				processing: {
+					gainDb: -3.4,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .262,
+					peakDb: -8.1,
+					rmsDb: -15.5,
+					attackMs: 0,
+					centroidHz: 5263
+				}
+			}]
+		},
+		{
+			id: "retro-wave",
+			name: "Retro wave complete",
+			kind: "effect",
+			family: "retro",
+			role: "wave",
+			use: "A wave or stage cleared.",
+			intensity: "medium",
+			volume: 80,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-wave.mp3",
+				sha256: "187d3fc984c7df76b876bb615379c51c79c9860562e1258683eb22115af833a3",
+				bytes: 6941,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Fanfares/sfx_sounds_fanfare1.wav",
+					sha256: "f66509a79af67f2cc3efd3c524d54809c2be2235bf27562e5d6fd0542c2fcad3"
+				},
+				processing: {
+					gainDb: .2,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .524,
+					peakDb: -7.8,
+					rmsDb: -15.5,
+					attackMs: .1,
+					centroidHz: 2531
+				}
+			}]
+		},
+		{
+			id: "retro-boss",
+			name: "Retro boss appears",
+			kind: "effect",
+			family: "retro",
+			role: "boss",
+			use: "A warning when a boss appears.",
+			intensity: "high",
+			volume: 80,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-boss.mp3",
+				sha256: "89dfdef6d65295d26c5796900dcbcc312662365e9baef61a121415cad56fbfe1",
+				bytes: 12583,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Alarms/Alarms/sfx_alarm_loop4.wav",
+					sha256: "64006c3c198dae694a88a10414b63eb77a4353523cee6979fa068105bb419f76"
+				},
+				processing: {
+					gainDb: -1.2,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .994,
+					peakDb: -7.1,
+					rmsDb: -15.5,
+					attackMs: .1,
+					centroidHz: 4379
+				}
+			}]
+		},
+		{
+			id: "retro-defeat",
+			name: "Retro defeat",
+			kind: "effect",
+			family: "retro",
+			role: "defeat",
+			use: "Game over: a falling, negative cue.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "retro-defeat.mp3",
+				sha256: "9d04c85cc57be3329d69a76540a6e753d3aef81f4433428a45892244f02bb17c",
+				bytes: 18226,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Negative Sounds/sfx_sounds_negative1.wav",
+					sha256: "a6cc77a4d6f7bb201e678ef199caa8b3882e8241ec182e8f8fafa4f8a2b69f0e"
+				},
+				processing: {
+					gainDb: 3.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 1.464,
+					peakDb: -1,
+					rmsDb: -15.5,
+					attackMs: .9,
+					centroidHz: 5257
+				}
+			}]
+		},
+		{
+			id: "retro-select",
+			name: "Retro select",
+			kind: "effect",
+			family: "retro",
+			role: "select",
+			use: "Moving between menu items or choices.",
+			intensity: "low",
+			volume: 55,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "retro-select.mp3",
+				sha256: "f7b02e5d7babe71154d6e65dc838dbe477fcdd165c07f1f15300b33e02ae344e",
+				bytes: 1298,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_move4.wav",
+					sha256: "6662d2033a876fe3764866789f932160f408f3a1958fde82775365b6b42b4fc6"
+				},
+				processing: {
+					gainDb: -1.5,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .053,
+					peakDb: -8.3,
+					rmsDb: -15.9,
+					attackMs: .1,
+					centroidHz: 3160
+				}
+			}]
+		},
+		{
+			id: "retro-confirm",
+			name: "Retro confirm",
+			kind: "effect",
+			family: "retro",
+			role: "confirm",
+			use: "Pressing a button or starting the game.",
+			intensity: "low",
+			volume: 65,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "retro-confirm.mp3",
+				sha256: "ef59b036e9a75dee79b54bcb3200e02ad92db2a081325113e40fdc7d5bb05400",
+				bytes: 5060,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Menu Sounds/sfx_menu_select1.wav",
+					sha256: "a739f6c39b90ba2551d5fd81d8bc2b1cd9b72b3cc1e35d76fc7e2ef6f7e6f392"
+				},
+				processing: {
+					gainDb: -1.8,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .367,
+					peakDb: -9.9,
+					rmsDb: -15.7,
+					attackMs: .1,
+					centroidHz: 3215
+				}
+			}]
+		},
+		{
+			id: "retro-cancel",
+			name: "Retro cancel",
+			kind: "effect",
+			family: "retro",
+			role: "cancel",
+			use: "Back, close or a refused action.",
+			intensity: "low",
+			volume: 60,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "retro-cancel.mp3",
+				sha256: "17ba3e6b1c14296bc02d4d0504cb74ad72f1c807fea6ee891e09559983142883",
+				bytes: 5374,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Pause Sounds/sfx_sounds_pause6_out.wav",
+					sha256: "d1b638b9b648191d5f4e8fcec77b4f964cd800dd0ffb8518d31658f6b443ca8b"
+				},
+				processing: {
+					gainDb: 1.5,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .393,
+					peakDb: -5,
+					rmsDb: -15.7,
+					attackMs: .7,
+					centroidHz: 1255
+				}
+			}]
+		},
+		{
+			id: "retro-transition",
+			name: "Retro transition",
+			kind: "effect",
+			family: "retro",
+			role: "transition",
+			use: "A scene change, portal or screen sweep.",
+			intensity: "medium",
+			volume: 60,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "retro-transition.mp3",
+				sha256: "711db939dfd253c28808d4c7046265f0d361361a037ff1bf9faf9ba6ec2a1009",
+				bytes: 11329,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/Movement/Portals and Transitions/sfx_movement_portal5.wav",
+					sha256: "111478e96320e4a248a8aa2614e5c70a776eb192aebb0214cc05127a2cf1f678"
+				},
+				processing: {
+					gainDb: -.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .889,
+					peakDb: -5,
+					rmsDb: -15.5,
+					attackMs: .5,
+					centroidHz: 6234
+				}
+			}]
+		},
+		{
+			id: "retro-achievement",
+			name: "Retro achievement",
+			kind: "effect",
+			family: "retro",
+			role: "achievement",
+			use: "An achievement or unlock banner.",
+			intensity: "medium",
+			volume: 75,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "retro-achievement.mp3",
+				sha256: "cfc34d2373f5cac798aaafe9982d18d33264dbad9f1c0e23f031c1825c62b261",
+				bytes: 4120,
+				source: {
+					archive: "juhani-512",
+					path: "The Essential Retro Video Game Sound Effects Collection [512 sounds] By Juhani Junkala/General Sounds/Fanfares/sfx_sounds_fanfare3.wav",
+					sha256: "08e8f0377e0a820d158728c0cfdf7a0e6da77888fefb83ff20d40bf40f98ce94"
+				},
+				processing: {
+					gainDb: -.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .288,
+					peakDb: -7.3,
+					rmsDb: -15.5,
+					attackMs: .2,
+					centroidHz: 3536
+				}
+			}]
+		},
+		{
+			id: "neon-dash",
+			name: "Neon dash",
+			kind: "effect",
+			family: "neon",
+			role: "dash",
+			use: "A short electronic sweep for a dash, blink or quick move.",
+			intensity: "low",
+			volume: 60,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-dash.mp3",
+				sha256: "8aee4fea66e98d88c910beae3400971fc7705738f81f5a6d5f0de0cfbf4b6069",
+				bytes: 4747,
+				source: {
+					archive: "kenney-digital",
+					path: "phaseJump1.mp3",
+					sha256: "bf227d8dd70117318e3b4e12c88797fdc4c350fe29211302f539a179a99083c9"
+				},
+				processing: {
+					gainDb: 11,
+					leadingSilenceRemovedMs: 67.3,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .341,
+					peakDb: -4.2,
+					rmsDb: -15.4,
+					attackMs: 4.3,
+					centroidHz: 442
+				}
+			}, {
+				file: "neon-dash-2.mp3",
+				sha256: "a560a58eb354495d9ceba36e2a85241921665c4addfce4c042452832ab06cd44",
+				bytes: 5060,
+				source: {
+					archive: "kenney-digital",
+					path: "phaseJump3.mp3",
+					sha256: "6e231ae655ec686cf3aebbe380c64af43a78d86e0fc833a1be646953740f8d06"
+				},
+				processing: {
+					gainDb: 13.9,
+					leadingSilenceRemovedMs: 17.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .367,
+					peakDb: -2.1,
+					rmsDb: -15.6,
+					attackMs: 2.5,
+					centroidHz: 741
+				}
+			}]
+		},
+		{
+			id: "neon-slash",
+			name: "Neon slash",
+			kind: "effect",
+			family: "neon",
+			role: "slash",
+			use: "A bright zap for a strike or energy blade.",
+			intensity: "medium",
+			volume: 70,
+			channel: "effects",
+			loop: !1,
+			files: [
+				{
+					file: "neon-slash.mp3",
+					sha256: "7d88e937a41633854d813141aada8c11e5f3b216accec4c9f676ca632562291a",
+					bytes: 3806,
+					source: {
+						archive: "kenney-scifi",
+						path: "Audio/laserRetro_000.ogg",
+						sha256: "2a203a007d24cc7e607eb8bec1d86bedba7f551911217ce2c4c1f31393aed32c"
+					},
+					processing: {
+						gainDb: -7.5,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .262,
+						peakDb: -7.1,
+						rmsDb: -15.9,
+						attackMs: 0,
+						centroidHz: 5372
+					}
+				},
+				{
+					file: "neon-slash-2.mp3",
+					sha256: "5b4be25a4e7111ed6e5ee3a4465bde44c6bee670610d650877bf0dccf9f21bee",
+					bytes: 3806,
+					source: {
+						archive: "kenney-scifi",
+						path: "Audio/laserRetro_001.ogg",
+						sha256: "a0a99efaa755594982d5dfebf3d9cecaed5249bdf1f0de29cf26ca9ea24c191a"
+					},
+					processing: {
+						gainDb: -7.6,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .262,
+						peakDb: -7.4,
+						rmsDb: -15.9,
+						attackMs: 0,
+						centroidHz: 4180
+					}
+				},
+				{
+					file: "neon-slash-3.mp3",
+					sha256: "b57d7cbfc0092fcac5a3b086d4c9415235e3461861f78213ea3128a3b3ac6a22",
+					bytes: 3806,
+					source: {
+						archive: "kenney-scifi",
+						path: "Audio/laserRetro_002.ogg",
+						sha256: "df6112dc4eba5444bc28a1c8b80f6ce942bb2696beb466ac8e736b2ebf3e15b9"
+					},
+					processing: {
+						gainDb: -1.5,
+						encoding: "MP3 96 kbps mono 44.1 kHz"
+					},
+					measured: {
+						seconds: .262,
+						peakDb: -1.8,
+						rmsDb: -15.6,
+						attackMs: 0,
+						centroidHz: 6540
+					}
+				}
+			]
+		},
+		{
+			id: "neon-hit",
+			name: "Neon enemy hit",
+			kind: "effect",
+			family: "neon",
+			role: "hit",
+			use: "A dull metallic knock when an attack lands.",
+			intensity: "medium",
+			volume: 80,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-hit.mp3",
+				sha256: "4ea6e01dbef5bccd093509194114afff045f57719bc53ef4005a699c40933c59",
+				bytes: 6627,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/impactMetal_002.ogg",
+					sha256: "0c1bb4db8a4d48b2b8c2e65a175d9056b845f1063837599995d81be1c5957d2c"
+				},
+				processing: {
+					gainDb: 5.4,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .497,
+					peakDb: -1.4,
+					rmsDb: -20,
+					attackMs: .3,
+					centroidHz: 114
+				}
+			}, {
+				file: "neon-hit-2.mp3",
+				sha256: "d42a5508fee2f67d6fc56af6fa50f4dd05c260d672123ff7204fc12e60bdaa79",
+				bytes: 5374,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/impactMetal_004.ogg",
+					sha256: "0032710d1fc88c217946cd54492f275eb4363bb8025a4bc1b7ce08df7b3c60de"
+				},
+				processing: {
+					gainDb: 5.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .393,
+					peakDb: -1.4,
+					rmsDb: -19.7,
+					attackMs: .1,
+					centroidHz: 237
+				}
+			}]
+		},
+		{
+			id: "neon-destroy",
+			name: "Neon destroy",
+			kind: "effect",
+			family: "neon",
+			role: "destroy",
+			use: "A crunchy burst when an enemy is destroyed.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-destroy.mp3",
+				sha256: "7a12eed1b9cec1d22d6fc3e8c66d61886c23512f37d708163b470c7c932cc171",
+				bytes: 10076,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/explosionCrunch_000.ogg",
+					sha256: "4b597d658d0ae101f0a030fbeea5fc3a4292ab85f017470a8254a8e7959cbd69"
+				},
+				processing: {
+					gainDb: -1.2,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .785,
+					peakDb: -2.4,
+					rmsDb: -15.4,
+					attackMs: .5,
+					centroidHz: 3085
+				}
+			}]
+		},
+		{
+			id: "neon-heavy",
+			name: "Neon heavy impact",
+			kind: "effect",
+			family: "neon",
+			role: "heavy",
+			use: "A deep, low boom for a big hit or a boss blow.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-heavy.mp3",
+				sha256: "e64eb8eacd5351914d8022dadca5eaa53947ba2eb48e51362265718c2060a884",
+				bytes: 12897,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/lowFrequency_explosion_001.ogg",
+					sha256: "cdda50600a4928f2f1b8371224d53c171ac799c1cf2c30b11999508985250b3b"
+				},
+				processing: {
+					gainDb: -2.4,
+					leadingSilenceRemovedMs: .6,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 1.02,
+					peakDb: -1.4,
+					rmsDb: -15.7,
+					attackMs: 69.5,
+					centroidHz: 124
+				}
+			}]
+		},
+		{
+			id: "neon-shot",
+			name: "Neon projectile",
+			kind: "effect",
+			family: "neon",
+			role: "shot",
+			use: "A small laser for a shot or projectile.",
+			intensity: "low",
+			volume: 55,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-shot.mp3",
+				sha256: "803bed13921c65d5c7314d878df953c99d93300248a688d7a6dc859444e91ed7",
+				bytes: 3806,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/laserSmall_001.ogg",
+					sha256: "ab87913aba9790a0c5fa173d086267ba521ad522fcad2252271db49988313cf5"
+				},
+				processing: {
+					gainDb: 3.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .262,
+					peakDb: -.6,
+					rmsDb: -18.2,
+					attackMs: .1,
+					centroidHz: 6109
+				}
+			}, {
+				file: "neon-shot-2.mp3",
+				sha256: "c2278faf845a031fefba9602f09179c7dbf4bef05f69fc6092c51bde9d0b2a12",
+				bytes: 5060,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/laserSmall_002.ogg",
+					sha256: "e70139466c3e801358c9041ee17db7ff82c0e9a9cdf44647ad0ea6b9f8458f63"
+				},
+				processing: {
+					gainDb: 4.6,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .367,
+					peakDb: -.7,
+					rmsDb: -16.8,
+					attackMs: .1,
+					centroidHz: 5283
+				}
+			}]
+		},
+		{
+			id: "neon-explosion",
+			name: "Neon explosion",
+			kind: "effect",
+			family: "neon",
+			role: "explosion",
+			use: "A long crunchy explosion for bombs and bosses.",
+			intensity: "high",
+			volume: 90,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-explosion.mp3",
+				sha256: "ea31eb88aed7be1d87de9ff12757d6afa4e39f6c7f858b10286cd5a916f8f819",
+				bytes: 16972,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/explosionCrunch_001.ogg",
+					sha256: "fdd04d6f0032d4d57c134ad37f3587d2d00e58c9572715275bd8cf4f43593576"
+				},
+				processing: {
+					gainDb: -3,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 1.359,
+					peakDb: -4.2,
+					rmsDb: -15.4,
+					attackMs: .3,
+					centroidHz: 3760
+				}
+			}, {
+				file: "neon-explosion-2.mp3",
+				sha256: "e63c80aa0eec4e20ccb40c723220da280fa19dda1918d0a1fece0c547ae21b88",
+				bytes: 19480,
+				source: {
+					archive: "kenney-scifi",
+					path: "Audio/explosionCrunch_003.ogg",
+					sha256: "8c7197bb3a1c504690319c3abe0e62a5423ee246dd70caab57963d0b7aa8144f"
+				},
+				processing: {
+					gainDb: -1.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 1.568,
+					peakDb: -2.5,
+					rmsDb: -15.5,
+					attackMs: 1,
+					centroidHz: 3968
+				}
+			}]
+		},
+		{
+			id: "neon-damage",
+			name: "Neon player damage",
+			kind: "effect",
+			family: "neon",
+			role: "damage",
+			use: "The player is hurt: a low falling tone.",
+			intensity: "high",
+			volume: 90,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-damage.mp3",
+				sha256: "c23831a897a81ac0b371285789bc32b752553dc90b759d600206b73c28c013eb",
+				bytes: 8508,
+				source: {
+					archive: "kenney-digital",
+					path: "lowDown.mp3",
+					sha256: "7cb72968216a27079304ecc78d1993ddee2dc88fd6a0bba3c76617745889f233"
+				},
+				processing: {
+					gainDb: 5.8,
+					leadingSilenceRemovedMs: 82,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .654,
+					peakDb: -7.2,
+					rmsDb: -15.5,
+					attackMs: 18.7,
+					centroidHz: 276
+				}
+			}]
+		},
+		{
+			id: "neon-collect",
+			name: "Neon collect",
+			kind: "effect",
+			family: "neon",
+			role: "collect",
+			use: "A coin, gem or pickup.",
+			intensity: "low",
+			volume: 65,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-collect.mp3",
+				sha256: "52f71891683fef1032a8f928ae529ff43ad06e0e37fe283e8fc0d1d86b179e91",
+				bytes: 5374,
+				source: {
+					archive: "kenney-digital",
+					path: "powerUp7.mp3",
+					sha256: "bb230abdd050ce2ada95439a61ca8333c1a6b4185e3989603e0b6d9725102afe"
+				},
+				processing: {
+					gainDb: 15.5,
+					leadingSilenceRemovedMs: 51.3,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .393,
+					peakDb: -3,
+					rmsDb: -15.5,
+					attackMs: 6.3,
+					centroidHz: 3363
+				}
+			}]
+		},
+		{
+			id: "neon-powerup",
+			name: "Neon power-up",
+			kind: "effect",
+			family: "neon",
+			role: "powerup",
+			use: "A power-up or upgrade.",
+			intensity: "medium",
+			volume: 75,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-powerup.mp3",
+				sha256: "f571439b2acd2639345be8d9e0c371d3eb524e8f4eea498254ca967993e5be01",
+				bytes: 12583,
+				source: {
+					archive: "kenney-digital",
+					path: "powerUp3.mp3",
+					sha256: "1f1092292b31a41a2bb0e4338ab53e5665f37771b3d3de101ac1433ebfa40a23"
+				},
+				processing: {
+					gainDb: 16,
+					leadingSilenceRemovedMs: 87.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .994,
+					peakDb: -1.3,
+					rmsDb: -15.6,
+					attackMs: 2.7,
+					centroidHz: 4726
+				}
+			}]
+		},
+		{
+			id: "neon-milestone",
+			name: "Neon combo milestone",
+			kind: "effect",
+			family: "neon",
+			role: "milestone",
+			use: "A combo milestone or streak reward.",
+			intensity: "medium",
+			volume: 70,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-milestone.mp3",
+				sha256: "7e2d4a6ecafc9db4bb948047ecbf7aef576c20fe133ac3130922d639b4b1296d",
+				bytes: 3806,
+				source: {
+					archive: "kenney-jingles",
+					path: "OGG/jingles_HIT/jingles_HIT00.ogg",
+					sha256: "e23d8c9e971a4e34484bc834a3ec1d560811ec6f5edd5efa2c61e583c18c504a"
+				},
+				processing: {
+					gainDb: -2.9,
+					leadingSilenceRemovedMs: 17,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .262,
+					peakDb: -4.4,
+					rmsDb: -15.8,
+					attackMs: 7.3,
+					centroidHz: 2334
+				}
+			}]
+		},
+		{
+			id: "neon-wave",
+			name: "Neon wave complete",
+			kind: "effect",
+			family: "neon",
+			role: "wave",
+			use: "A wave or stage cleared.",
+			intensity: "medium",
+			volume: 80,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-wave.mp3",
+				sha256: "3ed1e073361e66850ebd7ff31e0f24221256118811b563e96713b4b8a462d5f4",
+				bytes: 9135,
+				source: {
+					archive: "kenney-jingles",
+					path: "OGG/jingles_HIT/jingles_HIT03.ogg",
+					sha256: "889d4c2b76c7edd63138b3a976c3f7337aaba3de90019d19bca70ec958c93014"
+				},
+				processing: {
+					gainDb: -2.4,
+					leadingSilenceRemovedMs: 16.9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .706,
+					peakDb: -3.6,
+					rmsDb: -15.5,
+					attackMs: 7.6,
+					centroidHz: 2092
+				}
+			}]
+		},
+		{
+			id: "neon-boss",
+			name: "Neon boss appears",
+			kind: "effect",
+			family: "neon",
+			role: "boss",
+			use: "A low, ominous three-tone warning for a boss.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-boss.mp3",
+				sha256: "320104a7253047e11c4036c850ae3c1a021d83fd55c3f8415cc370e566817655",
+				bytes: 11956,
+				source: {
+					archive: "kenney-digital",
+					path: "lowThreeTone.mp3",
+					sha256: "d9d30d3b2b34e3f05f489813a59b15745150f41b0c07c1dd93912c89ce338fc1"
+				},
+				processing: {
+					gainDb: 6.3,
+					leadingSilenceRemovedMs: 43.8,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .941,
+					peakDb: -6,
+					rmsDb: -15.5,
+					attackMs: 13.7,
+					centroidHz: 262
+				}
+			}]
+		},
+		{
+			id: "neon-defeat",
+			name: "Neon defeat",
+			kind: "effect",
+			family: "neon",
+			role: "defeat",
+			use: "Game over: a falling sweep.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "neon-defeat.mp3",
+				sha256: "ac5cc016cef70bb504847a65950acc222d411f62adb3107b684b57aab3b5ee4c",
+				bytes: 6e3,
+				source: {
+					archive: "kenney-digital",
+					path: "phaserDown3.mp3",
+					sha256: "9182448e3248e2ed699566c286a821709060cf5906cde194ed8248dce41d6498"
+				},
+				processing: {
+					gainDb: 12.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .445,
+					peakDb: -4.3,
+					rmsDb: -15.6,
+					attackMs: 35.3,
+					centroidHz: 1550
+				}
+			}]
+		},
+		{
+			id: "neon-select",
+			name: "Neon select",
+			kind: "effect",
+			family: "neon",
+			role: "select",
+			use: "Moving between menu items or choices.",
+			intensity: "low",
+			volume: 55,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "neon-select.mp3",
+				sha256: "cbd90a75e31e11cbe62f79d6297c432227dd97c9a62917b5360fe94c3c0e6286",
+				bytes: 1298,
+				source: {
+					archive: "kenney-interface",
+					path: "Audio/select_001.ogg",
+					sha256: "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a"
+				},
+				processing: {
+					gainDb: -.7,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .053,
+					peakDb: -1.2,
+					rmsDb: -18.4,
+					attackMs: .1,
+					centroidHz: 3229
+				}
+			}]
+		},
+		{
+			id: "neon-confirm",
+			name: "Neon confirm",
+			kind: "effect",
+			family: "neon",
+			role: "confirm",
+			use: "Pressing a button or starting the game.",
+			intensity: "low",
+			volume: 65,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "neon-confirm.mp3",
+				sha256: "5a81242d336bd06fbfc54b0ff4d80ee0adce48b5823f1155203febb33afce0c1",
+				bytes: 4433,
+				source: {
+					archive: "kenney-interface",
+					path: "Audio/confirmation_001.ogg",
+					sha256: "063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a"
+				},
+				processing: {
+					gainDb: -3.7,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .315,
+					peakDb: -5.1,
+					rmsDb: -15.8,
+					attackMs: .2,
+					centroidHz: 459
+				}
+			}]
+		},
+		{
+			id: "neon-cancel",
+			name: "Neon cancel",
+			kind: "effect",
+			family: "neon",
+			role: "cancel",
+			use: "Back, close or a refused action.",
+			intensity: "low",
+			volume: 60,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "neon-cancel.mp3",
+				sha256: "95090f3e98e39ee5c7c0d45aa1e3c9685c33c02740eb7756bc4cef90ae92f680",
+				bytes: 1612,
+				source: {
+					archive: "kenney-interface",
+					path: "Audio/back_002.ogg",
+					sha256: "61581c58194e3f19f531072edabbc344204c7e0a2887b8ededce4357bcf09195"
+				},
+				processing: {
+					gainDb: .9,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .079,
+					peakDb: -1.3,
+					rmsDb: -16.3,
+					attackMs: .3,
+					centroidHz: 1840
+				}
+			}]
+		},
+		{
+			id: "neon-transition",
+			name: "Neon transition",
+			kind: "effect",
+			family: "neon",
+			role: "transition",
+			use: "A scene change or screen sweep.",
+			intensity: "medium",
+			volume: 60,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "neon-transition.mp3",
+				sha256: "b9de03e6189684a80a985d5e0a3de2f8d1f1c5a1564758e4ae87633ad2ba608c",
+				bytes: 3806,
+				source: {
+					archive: "kenney-interface",
+					path: "Audio/maximize_002.ogg",
+					sha256: "cc51162cb4506158b953b121bf479aad070056533ade5c5cd2f980183127ceb4"
+				},
+				processing: {
+					gainDb: -4.3,
+					leadingSilenceRemovedMs: 1.4,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .262,
+					peakDb: -6.5,
+					rmsDb: -15.6,
+					attackMs: 130.1,
+					centroidHz: 3244
+				}
+			}]
+		},
+		{
+			id: "neon-achievement",
+			name: "Neon achievement",
+			kind: "effect",
+			family: "neon",
+			role: "achievement",
+			use: "An achievement or unlock banner.",
+			intensity: "medium",
+			volume: 75,
+			channel: "ui",
+			loop: !1,
+			files: [{
+				file: "neon-achievement.mp3",
+				sha256: "70fdd168a4e1331e9acc910669095d3f89429bfd2fb6877b78275f73344ea0ab",
+				bytes: 7254,
+				source: {
+					archive: "kenney-interface",
+					path: "Audio/confirmation_002.ogg",
+					sha256: "33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c"
+				},
+				processing: {
+					gainDb: -.1,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .55,
+					peakDb: -1.5,
+					rmsDb: -15.5,
+					attackMs: .1,
+					centroidHz: 1362
+				}
+			}]
+		},
+		{
+			id: "jingle-victory",
+			name: "Victory jingle",
+			kind: "effect",
+			family: "cue",
+			role: "victory",
+			use: "A short winning tune for a level, run or boss won.",
+			intensity: "high",
+			volume: 85,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "jingle-victory.mp3",
+				sha256: "998620df861ceaa39e14bd5e21475514e343895b417bbba970a3c358d806dbf7",
+				bytes: 12897,
+				source: {
+					archive: "kenney-jingles",
+					path: "OGG/jingles_NES/jingles_NES13.ogg",
+					sha256: "da3b3d2334dcd7713f06dd3c0af28e224d1df8ee8792d9907f5a77c1630807d7"
+				},
+				processing: {
+					gainDb: -4.7,
+					leadingSilenceRemovedMs: 30.8,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 1.02,
+					peakDb: -6.3,
+					rmsDb: -15.4,
+					attackMs: 18.2,
+					centroidHz: 4971
+				}
+			}]
+		},
+		{
+			id: "jingle-defeat",
+			name: "Defeat jingle",
+			kind: "effect",
+			family: "cue",
+			role: "defeat",
+			use: "A short losing tune for game over.",
+			intensity: "high",
+			volume: 80,
+			channel: "effects",
+			loop: !1,
+			files: [{
+				file: "jingle-defeat.mp3",
+				sha256: "e69102ae7edf49184f282c526bdbdc54c8f77aec1608943aab4e7f1d196725eb",
+				bytes: 9135,
+				source: {
+					archive: "kenney-jingles",
+					path: "OGG/jingles_NES/jingles_NES06.ogg",
+					sha256: "7b54cb3d789b6f8451ca1a81649ec5d43a4ef87c8be81e6811980dca3d3302d8"
+				},
+				processing: {
+					gainDb: -2.4,
+					leadingSilenceRemovedMs: 40.6,
+					encoding: "MP3 96 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: .706,
+					peakDb: -5.9,
+					rmsDb: -15.5,
+					attackMs: 16.6,
+					centroidHz: 5234
+				}
+			}]
+		},
+		{
+			id: "music-menu",
+			name: "Menu (sporty chiptune)",
+			kind: "music",
+			family: "music",
+			role: "menu",
+			use: "Title screen and menus: bright and short.",
+			intensity: "medium",
+			volume: 100,
+			channel: "music",
+			loop: !0,
+			loopPoints: {
+				start: 0,
+				end: 21.333356,
+				length: 21.333356,
+				delay: .025057
+			},
+			files: [{
+				file: "music-menu.mp3",
+				sha256: "2ff9cc69526d97b785f22d14d3555516f084683fd0fe43f3023ef687b186926b",
+				bytes: 213988,
+				source: {
+					archive: "juhani-loops",
+					path: "384 [Misc Extras] bgm_menu_title_6_sporty.ogg",
+					sha256: "44ea128d2c052cd365c8d6a7dc24a87a74f43a9434c8042d423ceafb8f1796af"
+				},
+				processing: {
+					gainDb: -7.1,
+					encoding: "MP3 80 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 21.343,
+					peakDb: -2.9,
+					rmsDb: -16.6,
+					attackMs: .2,
+					centroidHz: 7066,
+					lufs: -16.6
+				}
+			}]
+		},
+		{
+			id: "music-calm",
+			name: "Calm (storytime)",
+			kind: "music",
+			family: "music",
+			role: "calm",
+			use: "Calm moments, tutorials, between waves.",
+			intensity: "low",
+			volume: 100,
+			channel: "music",
+			loop: !0,
+			loopPoints: {
+				start: 0,
+				end: 68.571451,
+				length: 68.571451,
+				delay: .025057
+			},
+			files: [{
+				file: "music-calm.mp3",
+				sha256: "bfb0ebbd8a13dc41568ff2a8693596bb6041a2b2a5f7d3aa51bf32d110b939ec",
+				bytes: 686543,
+				source: {
+					archive: "juhani-loops",
+					path: "399 [Misc Extras] bgm_storytime.ogg",
+					sha256: "00ef40d2a71130b3872f189a09a1f88a8c1e89edb951cebc91785655f3c7f9de"
+				},
+				processing: {
+					gainDb: 1,
+					encoding: "MP3 80 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 68.599,
+					peakDb: -1.2,
+					rmsDb: -14.7,
+					attackMs: .5,
+					centroidHz: 1342,
+					lufs: -16.9
+				}
+			}]
+		},
+		{
+			id: "music-energetic",
+			name: "Energetic (action stage)",
+			kind: "music",
+			family: "music",
+			role: "energetic",
+			use: "Normal play in a fast arcade game.",
+			intensity: "medium",
+			volume: 100,
+			channel: "music",
+			loop: !0,
+			loopPoints: {
+				start: 0,
+				end: 55.384626,
+				length: 55.384626,
+				delay: .025057
+			},
+			files: [{
+				file: "music-energetic.mp3",
+				sha256: "bd0a99988d597c84abbfbbb4a7a8f55a26ceb6a3442278bc63d0e6faff8b01ce",
+				bytes: 554625,
+				source: {
+					archive: "juhani-loops",
+					path: "215 [Super Action Chiptunes] bgm_stage_6.ogg",
+					sha256: "f9f460512b6e22075c97f2aa7a70e09dcb67781306fcee488e8cb631143197d5"
+				},
+				processing: {
+					gainDb: -7.4,
+					encoding: "MP3 80 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 55.407,
+					peakDb: -3.1,
+					rmsDb: -14,
+					attackMs: 4.3,
+					centroidHz: 2998,
+					lufs: -16.4
+				}
+			}]
+		},
+		{
+			id: "music-intense",
+			name: "Intense (dangerous encounter)",
+			kind: "music",
+			family: "music",
+			role: "intense",
+			use: "High pressure: late waves, low health, a timer running out.",
+			intensity: "high",
+			volume: 100,
+			channel: "music",
+			loop: !0,
+			loopPoints: {
+				start: 0,
+				end: 19.692336,
+				length: 19.692336,
+				delay: .025057
+			},
+			files: [{
+				file: "music-intense.mp3",
+				sha256: "09c4104b084780690990dbec4c0e0935aed8d197f02ac81fe61b1493a8a3a26f",
+				bytes: 197531,
+				source: {
+					archive: "juhani-loops",
+					path: "316 [Chiptune Heroes] bgm_dangerous_encounter_A (faster).ogg",
+					sha256: "fc10fa7b1da13c6615a860407c36237f7214916d400594e1c5d022e29388bdef"
+				},
+				processing: {
+					gainDb: -3.7,
+					encoding: "MP3 80 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 19.697,
+					peakDb: -.8,
+					rmsDb: -14.5,
+					attackMs: 1.3,
+					centroidHz: 2708,
+					lufs: -16.5
+				}
+			}]
+		},
+		{
+			id: "music-boss",
+			name: "Boss (epic battle)",
+			kind: "music",
+			family: "music",
+			role: "boss",
+			use: "A boss fight.",
+			intensity: "high",
+			volume: 100,
+			channel: "music",
+			loop: !0,
+			loopPoints: {
+				start: 0,
+				end: 123.428594,
+				length: 123.428594,
+				delay: .025057
+			},
+			files: [{
+				file: "music-boss.mp3",
+				sha256: "5153b942e19d8ccd9c43f6a8159c17cdabd01475e63dea4f5d60466507834ce2",
+				bytes: 1235114,
+				source: {
+					archive: "juhani-boss",
+					path: "Juhani Junkala - Epic Boss Battle [Seamlessly Looping].wav",
+					sha256: "35f75b4381dfbb053992876f7dfc567d9fd959d61b73954d5b1cd519753e7df1"
+				},
+				processing: {
+					gainDb: -7,
+					encoding: "MP3 80 kbps mono 44.1 kHz"
+				},
+				measured: {
+					seconds: 123.456,
+					peakDb: -3.5,
+					rmsDb: -14.4,
+					attackMs: 0,
+					centroidHz: 3588,
+					lufs: -16.5
+				}
+			}]
+		}
+	]
+}, t = {
+	about: "Audio profiles (milestone 2, increment A2): a coherent set of sounds for a game's moments plus mix settings, applied in one step by set_audio_profile. 'sounds' answer the engine's own moments and the feedback action (meta.audio.sounds); 'roles' are the other sounds of the set, stored too, for a game's rules (a wave cleared, a boss appearing); 'music' suggests a piece per situation. Any of them can be overridden. Nobody has rated these by listening yet.",
+	profiles: [
+		{
+			id: "retro-arcade",
+			name: "Retro arcade",
+			about: "8-bit sound effects (Juhani Junkala, CC0) and chiptune music: crisp, short and bright. Fits fast pixel or minimal arcade games.",
+			mix: {
+				music: 55,
+				effects: 100,
+				ui: 70,
+				duck: !0,
+				vary: 10,
+				crossfade: .8
+			},
+			sounds: {
+				dash: "arcade:retro-dash",
+				attack: "arcade:retro-slash",
+				hit: "arcade:retro-hit",
+				damage: "arcade:retro-damage",
+				collect: "arcade:retro-collect",
+				interact: "arcade:retro-confirm",
+				destroy: "arcade:retro-destroy",
+				death: "arcade:retro-defeat",
+				victory: "arcade:jingle-victory",
+				button: "arcade:retro-confirm",
+				achievement: "arcade:retro-achievement"
+			},
+			roles: {
+				heavy: "arcade:retro-heavy",
+				shot: "arcade:retro-shot",
+				explosion: "arcade:retro-explosion",
+				powerup: "arcade:retro-powerup",
+				milestone: "arcade:retro-milestone",
+				wave: "arcade:retro-wave",
+				boss: "arcade:retro-boss",
+				defeat: "arcade:jingle-defeat",
+				select: "arcade:retro-select",
+				cancel: "arcade:retro-cancel",
+				transition: "arcade:retro-transition"
+			},
+			music: {
+				menu: "arcade:music-menu",
+				calm: "arcade:music-calm",
+				play: "arcade:music-energetic",
+				intense: "arcade:music-intense",
+				boss: "arcade:music-boss"
+			}
+		},
+		{
+			id: "neon-arcade",
+			name: "Neon arcade",
+			about: "Electronic and sci-fi sound effects (Kenney, CC0): zaps, metallic knocks, deep booms and clean interface blips, with the same chiptune music. Fits neon, space and abstract action games.",
+			mix: {
+				music: 55,
+				effects: 100,
+				ui: 70,
+				duck: !0,
+				vary: 8,
+				crossfade: .8
+			},
+			sounds: {
+				dash: "arcade:neon-dash",
+				attack: "arcade:neon-slash",
+				hit: "arcade:neon-hit",
+				damage: "arcade:neon-damage",
+				collect: "arcade:neon-collect",
+				interact: "arcade:neon-confirm",
+				destroy: "arcade:neon-destroy",
+				death: "arcade:neon-defeat",
+				victory: "arcade:jingle-victory",
+				button: "arcade:neon-confirm",
+				achievement: "arcade:neon-achievement"
+			},
+			roles: {
+				heavy: "arcade:neon-heavy",
+				shot: "arcade:neon-shot",
+				explosion: "arcade:neon-explosion",
+				powerup: "arcade:neon-powerup",
+				milestone: "arcade:neon-milestone",
+				wave: "arcade:neon-wave",
+				boss: "arcade:neon-boss",
+				defeat: "arcade:jingle-defeat",
+				select: "arcade:neon-select",
+				cancel: "arcade:neon-cancel",
+				transition: "arcade:neon-transition"
+			},
+			music: {
+				menu: "arcade:music-menu",
+				calm: "arcade:music-calm",
+				play: "arcade:music-energetic",
+				intense: "arcade:music-intense",
+				boss: "arcade:music-boss"
+			}
+		},
+		{
+			id: "minimal-electronic",
+			name: "Minimal electronic",
+			about: "The engine's own synthesised sounds and music, mapped to the moments with a quieter, tidier mix. No files are added, so the game stays small.",
+			mix: {
+				music: 50,
+				effects: 90,
+				ui: 60,
+				duck: !0,
+				vary: 6,
+				crossfade: 1.2
+			},
+			sounds: {
+				attack: "slash",
+				hit: "hit",
+				dash: "whoosh",
+				damage: "thud",
+				collect: "coin",
+				interact: "click",
+				destroy: "pop",
+				death: "lose",
+				victory: "win",
+				button: "click",
+				achievement: "powerup"
+			},
+			roles: {
+				heavy: "clang",
+				shot: "laser",
+				explosion: "boom",
+				powerup: "powerup",
+				milestone: "powerup",
+				wave: "win",
+				boss: "boom",
+				defeat: "lose",
+				select: "click",
+				cancel: "click",
+				transition: "whoosh"
+			},
+			music: {
+				menu: "music:calm",
+				calm: "music:calm",
+				play: "music:orbit",
+				intense: "music:tense",
+				boss: "music:dungeon"
+			}
+		}
+	]
+}, n = [
+	"music:happy",
+	"music:adventure",
+	"music:calm",
+	"music:tense",
+	"music:mystery",
+	"music:dungeon",
+	"music:orbit",
+	"music:forest"
+], r = (e) => n.includes(e ?? ""), i = [
+	"jump",
+	"coin",
+	"hit",
+	"win",
+	"lose",
+	"click",
+	"pop",
+	"laser",
+	"boom",
+	"powerup",
+	"bounce",
+	"tick",
+	"knock",
+	"clang",
+	"thud",
+	"shatter",
+	"squeak",
+	"slash",
+	"whoosh",
+	"puff"
+], a = 22050, o = [
+	0,
+	2,
+	4,
+	5,
+	7,
+	9,
+	11
+], s = [
+	0,
+	2,
+	3,
+	5,
+	7,
+	8,
+	10
+], c = {
+	"music:happy": {
+		bpm: 128,
+		root: 60,
+		minor: !1,
+		chords: [
+			0,
+			4,
+			5,
+			3
+		],
+		lead: "square",
+		drums: "full",
+		bed: "arp",
+		seed: 3
+	},
+	"music:adventure": {
+		bpm: 140,
+		root: 62,
+		minor: !0,
+		chords: [
+			0,
+			5,
+			2,
+			6
+		],
+		lead: "saw",
+		drums: "full",
+		bed: "arp",
+		seed: 11
+	},
+	"music:calm": {
+		bpm: 84,
+		root: 65,
+		minor: !1,
+		chords: [
+			0,
+			3,
+			5,
+			4
+		],
+		lead: "triangle",
+		drums: "soft",
+		bed: "pad",
+		seed: 5
+	},
+	"music:tense": {
+		bpm: 152,
+		root: 57,
+		minor: !0,
+		chords: [
+			0,
+			0,
+			5,
+			4
+		],
+		lead: "square",
+		drums: "full",
+		bed: "arp",
+		seed: 17
+	},
+	"music:dungeon": {
+		bpm: 76,
+		root: 50,
+		minor: !0,
+		chords: [
+			0,
+			1,
+			5,
+			4
+		],
+		lead: "triangle",
+		drums: "sparse",
+		bed: "arp",
+		seed: 31
+	},
+	"music:orbit": {
+		bpm: 144,
+		root: 64,
+		minor: !0,
+		chords: [
+			0,
+			2,
+			6,
+			3
+		],
+		lead: "sine",
+		drums: "full",
+		bed: "arp",
+		seed: 37
+	},
+	"music:forest": {
+		bpm: 96,
+		root: 67,
+		minor: !1,
+		chords: [
+			0,
+			3,
+			1,
+			4
+		],
+		lead: "triangle",
+		drums: "soft",
+		bed: "pad",
+		seed: 41
+	},
+	"music:mystery": {
+		bpm: 90,
+		root: 59,
+		minor: !0,
+		chords: [
+			0,
+			5,
+			3,
+			4
+		],
+		lead: "triangle",
+		drums: "sparse",
+		bed: "pad",
+		seed: 23
+	}
+}, l = /* @__PURE__ */ new Map();
+function u(e) {
+	if (!r(e) || !c[e]) return null;
+	let t = l.get(e);
+	return t || (t = _(m(c[e])), l.set(e, t)), t;
+}
+function d(e) {
+	let t = e * 2654435761;
+	return () => (t = (t ^ t << 13) >>> 0, t = (t ^ t >>> 17) >>> 0, t = (t ^ t << 5) >>> 0, t / 4294967296);
+}
+var f = (e) => 440 * 2 ** ((e - 69) / 12);
+function p(e, t) {
+	let n = t - Math.floor(t);
+	switch (e) {
+		case "sine": return Math.sin(2 * Math.PI * n);
+		case "square": return n < .5 ? .7 : -.7;
+		case "triangle": return 4 * Math.abs(n - .5) - 1;
+		case "saw": return (2 * n - 1) * .6;
+	}
+}
+function m(e) {
+	let { bed: t, drums: n, lead: r } = ee(e), i = new Float32Array(t.length);
+	for (let e = 0; e < i.length; e++) i[e] = t[e] + n[e] + r[e];
+	return i;
+}
+function h(e) {
+	return r(e) && c[e] ? ee(c[e]) : null;
+}
+var g = (e) => Math.tanh(e * 1.3) * .85;
+function ee(e) {
+	let t = d(e.seed), n = 60 / e.bpm / 4, r = Math.round(128 * n * a), i = new Float32Array(r), c = new Float32Array(r), l = new Float32Array(r), u = i, m = e.minor ? s : o, h = (t) => e.root + m[(t % 7 + 7) % 7] + 12 * Math.floor(t / 7), g = (e, t, i, o, s, c = .005) => {
+		let l = Math.round(e * n * a), d = Math.round(t * n * a), f = Math.min(d, Math.round(.06 * a));
+		for (let e = 0; e < d && l + e < r; e++) {
+			let t = Math.min(1, e / (c * a)) * Math.min(1, (d - e) / f);
+			u[l + e] += p(o, i * e / a) * s * t;
+		}
+	}, ee = d(e.seed + 99), _ = (e, t, i) => {
+		let o = Math.round(e * n * a), s = Math.round((t === "kick" ? .16 : t === "snare" ? .14 : .04) * a), l = 0, u = 0;
+		for (let e = 0; e < s && o + e < r; e++) {
+			let n = e / a, r = Math.exp(-n * (t === "kick" ? 22 : t === "snare" ? 30 : 90)), s;
+			if (t === "kick") l += (45 + 110 * Math.exp(-n * 30)) / a, s = Math.sin(2 * Math.PI * l);
+			else {
+				let e = ee() * 2 - 1;
+				s = t === "hat" ? e - u : e * .8 + Math.sin(2 * Math.PI * 185 * n) * .4, u = e;
+			}
+			c[o + e] += s * r * i;
+		}
+	}, v = (n) => {
+		let r = [], i = n;
+		for (let n = 0; n < 32;) {
+			let a = [
+				2,
+				2,
+				2,
+				4,
+				1,
+				1,
+				3
+			][Math.floor(t() * 7)], o = e.chords[Math.floor(n / 16) % e.chords.length];
+			i = n % 8 == 0 ? o + [
+				0,
+				2,
+				4
+			][Math.floor(t() * 3)] : i + [
+				-2,
+				-1,
+				-1,
+				1,
+				1,
+				2
+			][Math.floor(t() * 6)], i = Math.max(-2, Math.min(9, i)), (t() > .18 || n % 8 == 0) && r.push({
+				at: n,
+				steps: Math.min(a, 32 - n),
+				degree: i
+			}), n += a;
+		}
+		return r;
+	}, y = v(4), te = v(6), b = [
+		y,
+		y.map((t, n) => n === y.length - 1 ? {
+			...t,
+			degree: e.chords[0] + 7
+		} : t),
+		te,
+		y
+	];
+	u = l, b.forEach((t, n) => t.forEach((t) => g(n * 32 + t.at, t.steps * .9, f(h(t.degree) + 12), e.lead, e.lead === "triangle" ? .16 : .09))), u = i;
+	for (let t = 0; t < 8; t++) {
+		let n = e.chords[t % e.chords.length], r = t * 16;
+		for (let t = 0; t < 16; t += e.bpm > 110 ? 2 : 4) g(r + t, (e.bpm > 110 ? 2 : 4) * .85, f(h(n + (t % 8 == 4 ? 4 : 0)) - 24), "triangle", .3);
+		if (e.bed === "arp") for (let e = 0; e < 16; e++) g(r + e, .9, f(h(n + [
+			0,
+			2,
+			4,
+			2
+		][e % 4])), "square", .035);
+		else for (let e of [
+			0,
+			2,
+			4
+		]) g(r, 16, f(h(n + e)), "sine", .06, .4);
+		for (let n = 0; n < 16; n++) e.drums === "full" ? ((n === 0 || n === 8 || n === 10 && t % 2 == 1) && _(r + n, "kick", .55), (n === 4 || n === 12) && _(r + n, "snare", .22), n % 2 == 0 && _(r + n, "hat", .06)) : e.drums === "soft" ? n % 4 == 2 && _(r + n, "hat", .04) : e.drums === "sparse" && (n === 0 && _(r + n, "kick", .4), n === 10 && _(r + n, "hat", .05));
+	}
+	return {
+		rate: a,
+		bed: i,
+		drums: c,
+		lead: l
+	};
+}
+function _(e) {
+	let t = new Uint8Array(44 + e.length * 2), n = new DataView(t.buffer), r = (e, t) => [...t].forEach((t, r) => n.setUint8(e + r, t.charCodeAt(0)));
+	r(0, "RIFF"), n.setUint32(4, 36 + e.length * 2, !0), r(8, "WAVE"), r(12, "fmt "), n.setUint32(16, 16, !0), n.setUint16(20, 1, !0), n.setUint16(22, 1, !0), n.setUint32(24, a, !0), n.setUint32(28, a * 2, !0), n.setUint16(32, 2, !0), n.setUint16(34, 16, !0), r(36, "data"), n.setUint32(40, e.length * 2, !0);
+	for (let t = 0; t < e.length; t++) n.setInt16(44 + t * 2, g(e[t]) * 32767, !0);
+	let i = "";
+	for (let e = 0; e < t.length; e += 32768) i += String.fromCharCode(...t.subarray(e, e + 32768));
+	return `data:audio/wav;base64,${btoa(i)}`;
+}
+// src/runtime/sound.ts
+var v = (e, t, n, r, i = 1) => ({
+	wave: e,
+	from: t,
+	at: n,
+	seconds: r,
+	gain: i
+}), y = {
+	jump: [{
+		wave: "square",
+		from: 280,
+		to: 720,
+		seconds: .16,
+		gain: .5,
+		soften: 2600
+	}, {
+		wave: "sine",
+		from: 140,
+		to: 360,
+		seconds: .14,
+		gain: .7
+	}],
+	coin: [
+		v("square", 988, 0, .08, .35),
+		v("square", 1319, .07, .28, .35),
+		{
+			wave: "sine",
+			from: 2638,
+			at: .07,
+			seconds: .22,
+			gain: .25
+		}
+	],
+	hit: [{
+		wave: "noise",
+		from: 1400,
+		to: 300,
+		seconds: .12,
+		gain: .9
+	}, {
+		wave: "triangle",
+		from: 190,
+		to: 70,
+		seconds: .16,
+		gain: .8
+	}],
+	win: [
+		523,
+		659,
+		784
+	].map((e, t) => v("triangle", e, t * .1, .18, .8)).concat([
+		v("triangle", 1047, .3, .5, .9),
+		v("sine", 2093, .3, .45, .25),
+		v("square", 523, .3, .45, .12)
+	]),
+	lose: [
+		392,
+		330,
+		262
+	].map((e, t) => ({
+		...v("triangle", e, t * .16, .2, .8),
+		soften: 1800
+	})).concat([{
+		wave: "sawtooth",
+		from: 196,
+		to: 98,
+		at: .48,
+		seconds: .55,
+		gain: .35,
+		soften: 900
+	}]),
+	click: [v("sine", 1500, 0, .035, .6), {
+		wave: "noise",
+		from: 6e3,
+		seconds: .02,
+		gain: .25
+	}],
+	pop: [{
+		wave: "sine",
+		from: 380,
+		to: 1300,
+		seconds: .07,
+		gain: .9
+	}, {
+		wave: "noise",
+		from: 3e3,
+		seconds: .03,
+		gain: .2
+	}],
+	laser: [{
+		wave: "square",
+		from: 1800,
+		to: 180,
+		seconds: .2,
+		gain: .35,
+		soften: 3500
+	}, {
+		wave: "sawtooth",
+		from: 1810,
+		to: 190,
+		seconds: .2,
+		gain: .15,
+		soften: 2500
+	}],
+	boom: [{
+		wave: "noise",
+		from: 900,
+		to: 80,
+		seconds: .7,
+		gain: 1
+	}, {
+		wave: "sine",
+		from: 110,
+		to: 35,
+		seconds: .55,
+		gain: 1
+	}],
+	powerup: [
+		523,
+		659,
+		784,
+		1047,
+		1319
+	].map((e, t) => v("square", e, t * .055, .12, .3)).concat([{
+		wave: "triangle",
+		from: 600,
+		to: 2400,
+		seconds: .35,
+		gain: .35
+	}]),
+	bounce: [{
+		wave: "sine",
+		from: 180,
+		to: 520,
+		seconds: .12,
+		gain: .9
+	}, {
+		wave: "triangle",
+		from: 360,
+		to: 1040,
+		seconds: .08,
+		gain: .25
+	}],
+	tick: [v("sine", 1900, 0, .025, .5), {
+		wave: "noise",
+		from: 8e3,
+		seconds: .012,
+		gain: .15
+	}],
+	knock: [{
+		wave: "triangle",
+		from: 420,
+		to: 260,
+		seconds: .09,
+		gain: .9
+	}, {
+		wave: "noise",
+		from: 2200,
+		to: 600,
+		seconds: .05,
+		gain: .45
+	}],
+	clang: [
+		v("square", 820, 0, .35, .18),
+		v("sine", 1230, 0, .5, .35),
+		v("sine", 2050, 0, .3, .2),
+		{
+			wave: "noise",
+			from: 5e3,
+			seconds: .03,
+			gain: .4
+		}
+	],
+	thud: [{
+		wave: "sine",
+		from: 120,
+		to: 50,
+		seconds: .2,
+		gain: 1
+	}, {
+		wave: "noise",
+		from: 500,
+		to: 120,
+		seconds: .12,
+		gain: .7
+	}],
+	shatter: [{
+		wave: "noise",
+		from: 9e3,
+		to: 2500,
+		seconds: .35,
+		gain: .8
+	}, ...[
+		2600,
+		3400,
+		4100,
+		3e3
+	].map((e, t) => v("sine", e, t * .035, .12, .25))],
+	squeak: [{
+		wave: "sine",
+		from: 700,
+		to: 1300,
+		seconds: .1,
+		gain: .5
+	}, {
+		wave: "triangle",
+		from: 300,
+		to: 160,
+		seconds: .1,
+		gain: .5
+	}],
+	slash: [
+		{
+			wave: "noise",
+			from: 7e3,
+			to: 1800,
+			seconds: .13,
+			gain: .85
+		},
+		v("sine", 3100, .01, .22, .12),
+		{
+			wave: "triangle",
+			from: 160,
+			to: 60,
+			at: .05,
+			seconds: .14,
+			gain: .6
+		}
+	],
+	whoosh: [{
+		wave: "noise",
+		from: 600,
+		to: 2600,
+		seconds: .22,
+		gain: .5
+	}, {
+		wave: "noise",
+		from: 2600,
+		to: 500,
+		at: .18,
+		seconds: .16,
+		gain: .35
+	}],
+	puff: [{
+		wave: "noise",
+		from: 1500,
+		to: 200,
+		seconds: .45,
+		gain: .7
+	}, {
+		wave: "sine",
+		from: 160,
+		to: 70,
+		seconds: .25,
+		gain: .5
+	}]
+}, te = (e) => Math.max(...y[e].map((e) => (e.at ?? 0) + e.seconds)), b = null, ne = null, x = null, S = null, C = null, w = null, T = null;
+function E() {
+	if (!b) {
+		let e = globalThis.AudioContext ?? globalThis.webkitAudioContext;
+		if (!e) return null;
+		b = new e();
+	}
+	return b;
+}
+var D = (e) => "resume" in e && !("startRendering" in e);
+function re(e) {
+	D(e) && e.state === "suspended" && !Ne && e.resume().catch(() => {});
+}
+function ie(e) {
+	if (!ne) {
+		let t = e.createDynamicsCompressor();
+		t.threshold.value = -18, t.ratio.value = 6;
+		let n = e.createGain();
+		n.gain.value = .32, n.connect(t).connect(e.destination), ne = n;
+	}
+	return ne;
+}
+var ae = (e, t) => Math.min(100, Math.max(0, e ?? t)) / 100, oe = {
+	music: 60,
+	effects: 100,
+	ui: 80,
+	duck: !0,
+	vary: 8,
+	crossfade: .8
+};
+function O(e) {
+	if (!w) {
+		if (!C) {
+			let t = e.createDynamicsCompressor();
+			t.threshold.value = -14, t.knee.value = 10, t.ratio.value = 4, t.attack.value = .003, t.release.value = .2;
+			let n = e.createDynamicsCompressor();
+			n.threshold.value = -3, n.knee.value = 0, n.ratio.value = 20, n.attack.value = .001, n.release.value = .1;
+			let r = e.createGain();
+			r.gain.value = .89, t.connect(n).connect(r).connect(e.destination), C = t;
+		}
+		let t = (t) => {
+			let n = e.createGain();
+			return n.connect(t), n;
+		}, n = t(C);
+		w = {
+			duck: n,
+			music: t(n),
+			effects: t(C),
+			ui: t(C)
+		};
+	}
+	return k(), w;
+}
+function se(e) {
+	return S ? O(e).music : (T || (T = e.createGain(), T.connect(e.destination)), k(), T);
+}
+function k() {
+	let e = S ? {
+		...oe,
+		...S
+	} : null;
+	w && e && (w.music.gain.value = .55 * ae(e.music, 60) * de, w.effects.gain.value = ae(e.effects, 100) * M, w.ui.gain.value = ae(e.ui, 80) * M), T && (T.gain.value = .6 * de), R && (R.volume = .6 * de);
+}
+function A(e) {
+	S = e ? { ...e } : null, k(), b && ce(b);
+}
+function ce(e) {
+	S ? O(e) : ie(e);
+}
+var j = !1;
+function le() {
+	try {
+		let e = E();
+		if (e && D(e)) {
+			if (e.state !== "running" && e.resume().then(() => {
+				j = e.state === "running";
+			}, () => {}), !j) {
+				let t = e.createBufferSource();
+				t.buffer = e.createBuffer(1, 1, e.sampleRate), t.connect(e.destination), t.start();
+			}
+			j ||= e.state === "running", ce(e);
+		}
+		R?.paused && !Ne && R.play().catch(() => {});
+	} catch {}
+}
+function ue(e) {
+	if (!x) {
+		x = e.createBuffer(1, e.sampleRate, e.sampleRate);
+		let t = x.getChannelData(0);
+		for (let e = 0; e < t.length; e++) t[e] = Math.random() * 2 - 1;
+	}
+	return x;
+}
+var M = 1, de = 1;
+function fe(e, t) {
+	M = Math.min(1, Math.max(0, e)), de = Math.min(1, Math.max(0, t)), k();
+}
+var N = [], pe = 4, me = 24, he = 4, ge = 48, _e = /* @__PURE__ */ new Set([
+	"lose",
+	"win",
+	"boom"
+]), P = () => performance.now() / 1e3;
+function ve(e) {
+	P = e, N = [];
+}
+function ye(e, t) {
+	let n = P();
+	N = N.filter((e) => e.end > n);
+	let r = N.filter((t) => t.name === e);
+	if (S) {
+		if (r.some((e) => e.start > n - .03 && (e.important || !t))) return {
+			ok: !1,
+			why: "merged"
+		};
+		if (r.length >= pe && !t || t && r.filter((e) => e.important).length >= pe) return {
+			ok: !1,
+			why: "limited"
+		};
+	}
+	let i = S ? me + (t ? he : 0) : ge;
+	if (N.length < i && N.length < ge) return {
+		ok: !0,
+		replaced: !1
+	};
+	if (S && t) {
+		let e = N.filter((e) => !e.important).sort((e, t) => e.start - t.start)[0];
+		if (e) return e.stop(), N = N.filter((t) => t !== e), {
+			ok: !0,
+			replaced: !0
+		};
+	}
+	return {
+		ok: !1,
+		why: "limited"
+	};
+}
+function be(e, t) {
+	if (!S || S.duck === !1 || !w) return;
+	let n = w.duck.gain, r = e.currentTime;
+	n.cancelScheduledValues(r), n.setValueAtTime(n.value, r), n.linearRampToValueAtTime(.4, r + .04), n.setValueAtTime(.4, r + Math.max(.1, t)), n.linearRampToValueAtTime(1, r + Math.max(.1, t) + .5);
+}
+function xe(e, t, n = 100, r = {}) {
+	let a = Math.min(100, Math.max(0, n)) / 100 * (S ? 1 : M);
+	if (!a || S && !M) return {
+		played: !1,
+		why: "silent"
+	};
+	if (i.includes(t)) return Ee(t, a, r);
+	let o = e.assets[t];
+	if (o?.type === "sound") {
+		let e = [o.src, ...o.variants ?? []], n = e.length > 1 ? Ce(t, e.length) : 0, i = Me(e[n], a * (o.volume === void 0 ? 1 : o.volume / 100), r, t);
+		return i.played && e.length > 1 ? {
+			...i,
+			variant: n
+		} : i;
+	}
+	return {
+		played: !1,
+		why: "missing"
+	};
+}
+var Se = /* @__PURE__ */ new Map();
+function Ce(e, t) {
+	let n = Se.get(e), r = Math.floor(Math.random() * (n === void 0 ? t : t - 1));
+	return n !== void 0 && r >= n && r++, Se.set(e, r), r;
+}
+function we(e) {
+	let t = (e.vary ?? (S ? S.vary ?? oe.vary : 0)) / 100;
+	return {
+		semitones: Math.max(-24, Math.min(24, e.pitch ?? 0)) + (Math.random() * 2 - 1) * 1.5 * t,
+		quieter: Math.random() * .3 * t
+	};
+}
+function Te(e, t, n) {
+	let r = e.createGain();
+	return r.connect(t), {
+		gain: r,
+		stop: () => {
+			let t = e.currentTime;
+			r.gain.cancelScheduledValues(t), r.gain.setValueAtTime(r.gain.value, t), r.gain.linearRampToValueAtTime(0, t + .02);
+			for (let e of n) try {
+				e.stop(t + .03);
+			} catch {}
+		}
+	};
+}
+function Ee(e, t = 1, n = {}) {
+	try {
+		let r = E();
+		if (!r) return {
+			played: !1,
+			why: "unavailable"
+		};
+		re(r);
+		let i = n.duck ?? (!!S && _e.has(e)), a = ye(e, i);
+		if (!a.ok) return {
+			played: !1,
+			why: a.why
+		};
+		let { semitones: o, quieter: s } = we(n), c = 2 ** (o / 12), l = n.channel ?? "effects", u = S ? O(r)[l] : ie(r), d = S ? .32 : 1, f = [], p = Te(r, u, f), m = r.currentTime + .005;
+		for (let n of y[e]) {
+			let e = m + (n.at ?? 0), i = e + n.seconds, a = r.createGain();
+			a.gain.setValueAtTime(1e-4, e), a.gain.linearRampToValueAtTime(Math.max(2e-4, (n.gain ?? 1) * t * d * (1 - s)), e + Math.min(.006, n.seconds / 4)), a.gain.exponentialRampToValueAtTime(1e-4, i), a.connect(p.gain);
+			let o, l = a;
+			if (n.wave === "noise" || n.soften) {
+				let t = r.createBiquadFilter();
+				t.type = "lowpass";
+				let o = (n.wave === "noise" ? n.from : n.soften) * c;
+				t.frequency.setValueAtTime(o, e), n.wave === "noise" && n.to && t.frequency.exponentialRampToValueAtTime(n.to * c, i), t.connect(a), l = t;
+			}
+			if (n.wave === "noise") {
+				let e = r.createBufferSource();
+				e.buffer = ue(r), o = e;
+			} else {
+				let t = r.createOscillator();
+				t.type = n.wave, t.frequency.setValueAtTime(n.from * c, e), n.to && t.frequency.exponentialRampToValueAtTime(n.to * c, i), o = t;
+			}
+			o.connect(l), o.start(e), o.stop(i + .02), f.push(o);
+		}
+		let h = P();
+		return N.push({
+			name: e,
+			start: h,
+			end: h + te(e),
+			important: i,
+			stop: p.stop
+		}), i && be(r, te(e)), {
+			played: !0,
+			pitch: o,
+			channel: l,
+			duck: i,
+			...a.replaced ? { replaced: !0 } : {}
+		};
+	} catch {
+		return {
+			played: !1,
+			why: "unavailable"
+		};
+	}
+}
+var F = /* @__PURE__ */ new Map(), De = 96, Oe = /* @__PURE__ */ new Set();
+function ke(e) {
+	Oe.add(e);
+	let t = () => Oe.delete(e);
+	return e.then(t, t), e;
+}
+function Ae(e) {
+	let t = F.get(e);
+	if (!t) {
+		let n = E();
+		if (!n) return Promise.reject(/* @__PURE__ */ Error("no audio"));
+		t = ke(fetch(e).then((e) => e.arrayBuffer()).then((e) => n.decodeAudioData(e))), F.set(e, t), F.size > De && F.delete(F.keys().next().value), t.catch(() => F.delete(e));
+	}
+	return t;
+}
+function je(e) {
+	if (!(e.length > Fe * 1.37)) try {
+		Ae(e).catch(() => {});
+	} catch {}
+}
+function Me(e, t = 1, n = {}, r = e) {
+	try {
+		let i = E();
+		if (!i) return {
+			played: !1,
+			why: "unavailable"
+		};
+		let a = n.duck ?? !1, o = ye(r, a);
+		if (!o.ok) return {
+			played: !1,
+			why: o.why
+		};
+		let { semitones: s, quieter: c } = we(n), l = n.channel ?? "effects", u = 2 ** (s / 12), d = P(), f = [], p = Te(i, S ? O(i)[l] : i.destination, f), m = {
+			name: r,
+			start: d,
+			end: d + .5,
+			important: a,
+			stop: p.stop
+		};
+		N.push(m);
+		let h = !1, g = m.stop;
+		return m.stop = () => {
+			h = !0, g();
+		}, Ae(e).then((e) => {
+			if (h) return;
+			re(i);
+			let n = i.createBufferSource();
+			n.buffer = e, n.playbackRate.value = u, f.push(n), p.gain.gain.value = (S ? .4 : .8) * t * (1 - c), n.connect(p.gain), n.start(), m.end = m.start + e.duration / u, a && be(i, e.duration / u);
+		}, () => {
+			if (!D(i)) return;
+			let n = new Audio(e);
+			n.volume = Math.min(1, t), n.play().catch(() => {});
+		}), {
+			played: !0,
+			pitch: s,
+			channel: l,
+			duck: a,
+			...o.replaced ? { replaced: !0 } : {}
+		};
+	} catch {
+		return {
+			played: !1,
+			why: "unavailable"
+		};
+	}
+}
+var I = null, L = 100, Ne = !1, R = null, Pe = /* @__PURE__ */ new Map(), Fe = 4e6, z = null;
+function Ie(e) {
+	if (!z) {
+		z = /* @__PURE__ */ new Float32Array(8193);
+		for (let e = 0; e < z.length; e++) z[e] = g((e / 8192 * 2 - 1) * 4);
+	}
+	let t = e.createWaveShaper();
+	return t.curve = z, t;
+}
+function Le(e, t) {
+	let n = Pe.get(t);
+	return n || (n = new Promise((n, r) => {
+		let i = h(t);
+		if (!i) return r(/* @__PURE__ */ Error(`no music ${t}`));
+		n([
+			i.bed,
+			i.drums,
+			i.lead
+		].map((t) => {
+			let n = e.createBuffer(1, t.length, i.rate), r = n.getChannelData(0);
+			for (let e = 0; e < t.length; e++) r[e] = t[e] / 4;
+			return n;
+		}));
+	}), Pe.set(t, n)), n;
+}
+function Re(e, t) {
+	if (t === 1) return [1];
+	let n = (t) => Math.min(1, Math.max(0, (e - t) / 33));
+	return [
+		1,
+		n(34),
+		n(67)
+	];
+}
+var ze = (e) => 600 * (2e4 / 600) ** (e / 100);
+function Be(e, t) {
+	if (!I) return;
+	let n = e.currentTime, r = Re(L, I.parts.length);
+	I.parts.forEach((e, i) => {
+		e.gain.gain.cancelScheduledValues(n), e.gain.gain.setValueAtTime(e.gain.gain.value, n), e.gain.gain.linearRampToValueAtTime(r[i], n + Math.max(.01, t));
+	}), I.filter && (I.filter.frequency.cancelScheduledValues(n), I.filter.frequency.setValueAtTime(I.filter.frequency.value, n), I.filter.frequency.exponentialRampToValueAtTime(ze(L), n + Math.max(.01, t)));
+}
+function B(e, t = 1) {
+	L = Math.min(100, Math.max(0, e));
+	let n = b;
+	n && Be(n, t);
+}
+var Ve = () => S ? S.crossfade ?? oe.crossfade : 0;
+function He(e, t) {
+	if (!t || !(t.end > t.start)) return;
+	let n = t.length && e.duration - t.length > .005 ? t.delay ?? 0 : 0, r = Math.min(e.duration, t.end + n);
+	return r > t.start + n ? {
+		start: t.start + n,
+		end: r
+	} : void 0;
+}
+function Ue(e, t = e, n = Ve(), i = {}) {
+	let a = t ?? e;
+	if (I && I.id === a || R && a && R.dataset.id === a) return;
+	let o = E();
+	if (Ge(o, n), a && e) {
+		if (!o) return Ke(e, a);
+		try {
+			let t = o.createGain(), s = o.currentTime, c = Math.max(2e-4, (i.volume ?? 100) / 100);
+			t.gain.setValueAtTime(n > 0 ? 0 : c, s);
+			let l = (e) => {
+				n > 0 && t.gain.setValueCurveAtTime(We(c, !0), e, n);
+			}, u = r(a);
+			t.connect(se(o));
+			let d = null, f;
+			u ? (f = Ie(o), f.connect(t)) : (d = o.createBiquadFilter(), d.type = "lowpass", d.frequency.value = ze(L), d.connect(t), f = d);
+			let p = {
+				id: a,
+				gain: t,
+				parts: [],
+				filter: d
+			};
+			if (I = p, !u && D(o) && e.length > Fe * 1.37) {
+				let n = new Audio(e);
+				n.loop = !0, o.createMediaElementSource(n).connect(f), p.element = n, p.parts = [{
+					source: null,
+					gain: t
+				}], l(s), n.play().catch(() => {});
+				return;
+			}
+			(u ? Le(o, a) : Ae(e).then((e) => [e])).then((e) => {
+				if (I !== p) return;
+				let t = Re(L, e.length), n = u ? void 0 : He(e[0], i.loop), r = o.currentTime + .02;
+				p.parts = e.map((e, i) => {
+					let a = o.createGain();
+					a.gain.value = t[i];
+					let s = o.createBufferSource();
+					return s.buffer = e, s.loop = !0, n && (s.loopStart = n.start, s.loopEnd = n.end), s.connect(a).connect(f), s.start(r, n?.start ?? 0), {
+						source: s,
+						gain: a
+					};
+				}), l(r);
+			}, () => {
+				I === p && (I = null, D(o) && Ke(e, a));
+			});
+		} catch {
+			o && D(o) && Ke(e, a);
+		}
+	}
+}
+function We(e, t) {
+	let n = /* @__PURE__ */ new Float32Array(65);
+	for (let r = 0; r <= 64; r++) n[r] = e * (t ? Math.sin(r / 64 * (Math.PI / 2)) : Math.cos(r / 64 * (Math.PI / 2)));
+	return n;
+}
+function Ge(e, t) {
+	let n = I;
+	if (I = null, R &&= (R.pause(), null), !n || !e) return;
+	let r = e.currentTime, i = n.gain.gain, a = r + Math.max(.02, t), o = i.value;
+	try {
+		let e = i.cancelAndHoldAtTime;
+		e ? e.call(i, r) : i.cancelScheduledValues(r), i.setValueCurveAtTime(We(o, !1), r + .003, a - r - .003);
+	} catch {
+		i.cancelScheduledValues(r), i.setValueAtTime(o, r), i.linearRampToValueAtTime(0, a);
+	}
+	for (let e of n.parts) e.source?.stop(a + .05);
+	if (n.element) {
+		let e = n.element;
+		setTimeout(() => e.pause(), (a - r) * 1e3 + 50);
+	}
+}
+function Ke(e, t) {
+	try {
+		R = new Audio(r(t) ? u(t) ?? e : e), R.dataset.id = t, R.loop = !0, k(), R.play().catch(() => {});
+	} catch {
+		R = null;
+	}
+}
+function qe() {
+	let e = P();
+	return {
+		available: !!b || !!R,
+		context: b ? D(b) ? b.state : "offline" : "none",
+		unlocked: j,
+		mix: !!S,
+		music: I?.id ?? R?.dataset.id ?? null,
+		intensity: L,
+		parts: I ? Re(L, Math.max(1, I.parts.length || (r(I.id) ? 3 : 1))) : [],
+		playing: I?.parts.filter((e) => e.source || I?.element).length ?? 0,
+		voices: N.filter((t) => t.end > e).length
+	};
+}
+// src/audition/audition.ts
+var V = e.entries, H = t.profiles, Je = (e) => e.startsWith("arcade:") ? `arcade-${e.slice(7)}` : e, U = {};
+for (let e of V) {
+	let [t, ...n] = e.files.map((e) => `sounds/${e.file}`);
+	U[`arcade-${e.id}`] = {
+		type: "sound",
+		src: t,
+		name: e.name,
+		...n.length ? { variants: n } : {},
+		...e.kind === "effect" && e.volume !== 100 ? { volume: e.volume } : {},
+		...e.loopPoints ? { loop: e.loopPoints } : {}
+	};
+}
+var Ye = { assets: U }, W = {
+	music: 55,
+	effects: 100,
+	ui: 70,
+	duck: !0,
+	vary: 10,
+	crossfade: .8
+}, G = H[0], Xe = 1, Ze = 1;
+ve(() => performance.now() / 1e3), A(W);
+var Qe = document.getElementById("log");
+function K(e) {
+	let t = document.createElement("div");
+	for (t.textContent = `${(performance.now() / 1e3).toFixed(2)}s  ${e}`, Qe.prepend(t); Qe.children.length > 40;) Qe.lastChild.remove();
+}
+function q(e, t = {}) {
+	le();
+	let n = Je(e), r = V.find((e) => `arcade-${e.id}` === n), i = t.channel ?? (r?.channel === "ui" ? "ui" : "effects"), a = xe(Ye, n, t.volume ?? 100, {
+		...t,
+		channel: i
+	});
+	K(`${e}${t.pitch ? ` pitch ${t.pitch > 0 ? "+" : ""}${t.pitch}` : ""} → ${a.played ? `played${"variant" in a && a.variant !== void 0 ? ` (variant ${a.variant + 1})` : ""}${a.duck ? ", ducks music" : ""}` : a.why}`);
+}
+function $e(e, t) {
+	le(), xe({ assets: { one: {
+		type: "sound",
+		src: `sounds/${e.files[t].file}`,
+		name: e.name,
+		volume: e.kind === "effect" ? e.volume : 100
+	} } }, "one", 100, {
+		vary: 0,
+		channel: e.channel === "ui" ? "ui" : "effects"
+	}), K(`${e.id} variant ${t + 1} (${e.files[t].file})`);
+}
+var et = null;
+function J(e, t = W.crossfade ?? .8) {
+	if (le(), et = e, !e) Ue(null, null, t), K("music stopped");
+	else if (e.startsWith("music:")) Ue(e, e, t), K(`music ${e} (built in)`);
+	else {
+		let n = U[Je(e)];
+		Ue(n.src, Je(e), t, {
+			loop: n.loop,
+			volume: n.volume
+		}), K(`music ${e}${t ? `, crossfade ${t}s` : ""}`);
+	}
+	Y();
+}
+function Y() {
+	let e = qe();
+	document.getElementById("state").textContent = `audio ${e.context}, music ${et ?? "none"}, intensity ${e.intensity}, voices ${e.voices}, profile ${G.id}`;
+}
+setInterval(Y, 500);
+var X = (e) => new Promise((t) => setTimeout(t, e)), Z = (e) => G.sounds[e] ?? G.roles[e];
+async function tt(e, t) {
+	for (let n = 0; n < e; n++) q(Z("attack")), await X(t);
+}
+async function nt() {
+	for (let e = 0; e <= 12; e += 1) q(Z("hit"), { pitch: Math.min(12, e) }), await X(180), (e === 5 || e === 10) && (q(Z("milestone")), await X(250));
+}
+async function rt() {
+	let e = G.music;
+	J(e.play, .5), B(30, 0), await X(900);
+	for (let e = 0; e < 3; e++) {
+		B(40 + e * 25, 1.5), K(`intensity → ${40 + e * 25}`);
+		for (let t = 0; t < 4; t++) q(Z("dash")), await X(110), q(Z("attack")), await X(60), q(Z("hit"), { pitch: e * 4 + t }), await X(90), t % 2 && q(Z("destroy")), await X(220), t === 2 && q(Z("collect")), await X(120);
+		e === 1 && (q(Z("damage")), await X(500)), q(Z("milestone")), await X(300), q(Z("wave"), { duck: !0 }), await X(900);
+	}
+	q(Z("boss"), { duck: !0 }), J(e.boss, 1.2), await X(1500);
+	for (let e = 0; e < 3; e++) q(Z("attack")), await X(80), q(Z("heavy")), await X(450);
+	q(Z("explosion"), { duck: !0 }), await X(900), q(Z("victory"), { duck: !0 }), await X(600), J(e.calm, 1.5);
+}
+function Q(e, t, n = "") {
+	let r = document.createElement("button");
+	return r.textContent = e, r.title = n, r.onclick = () => {
+		le(), t();
+	}, r;
+}
+function $(e) {
+	return document.getElementById(e);
+}
+var it = $("profiles");
+for (let e of H) {
+	let t = Q(e.name, () => {
+		G = e, W = { ...e.mix }, A(W), fe(Xe, Ze);
+		for (let e of it.querySelectorAll("button")) e.classList.toggle("on", e === t);
+		document.getElementById("about").textContent = e.about, K(`profile ${e.id}`), Y();
+	}, e.about);
+	it.append(t);
+}
+it.firstChild.classList.add("on"), document.getElementById("about").textContent = H[0].about, $("demos").append(Q("▶ Ten-second fight", () => void rt(), "dash, strike, hits rising with the combo, kills, a pickup, damage, waves, the boss arriving with its music, a victory"), Q("Strike ×8", () => void tt(8, 140), "the same strike eight times: variants and small pitch differences keep it from sounding mechanical"), Q("Strike ×20, fast", () => void tt(20, 45), "faster than the voice limits: repeats merge instead of piling up"), Q("Combo 0 → 12", () => void nt(), "the hit rising a semitone per combo step, with milestone sounds at 5 and 10"), Q("Old engine sounds: same fight", () => {
+	G = H.find((e) => e.id === "minimal-electronic"), A(G.mix), rt();
+}, "the engine's own synthesised sounds and music, for comparison"));
+var at = $("music");
+for (let e of V.filter((e) => e.kind === "music")) at.append(Q(`${e.role}`, () => J(`arcade:${e.id}`), `${e.name}: ${e.use} ${e.files[0].measured.seconds}s, loops`));
+for (let e of n) at.append(Q(e.replace("music:", "built-in "), () => J(e), "the engine's own piece"));
+at.append(Q("■ stop", () => J(null)));
+var ot = document.getElementById("intensity");
+ot.oninput = () => {
+	B(Number(ot.value), .6), document.getElementById("intensityValue").textContent = ot.value;
+}, $("ramps").append(Q("Intensity 0 → 100 over 6 s", () => {
+	B(0, .3), setTimeout(() => B(100, 6), 600), K("intensity 0 → 100 over 6 s");
+}), Q("100 → 20 over 3 s", () => {
+	B(20, 3), K("intensity → 20 over 3 s");
+}));
+var st = document.getElementById("fx"), ct = document.getElementById("mu"), lt = () => {
+	Xe = Number(st.value) / 100, Ze = Number(ct.value) / 100, fe(Xe, Ze);
+};
+st.oninput = lt, ct.oninput = lt, $("duck").append(Q("Explosion over the music (ducks)", () => q(Z("explosion"), { duck: !0 })), Q("Same, ducking off", () => {
+	A({
+		...W,
+		duck: !1
+	}), q(Z("explosion"), { duck: !0 }), setTimeout(() => A(W), 2e3);
+}), Q("Victory jingle (ducks)", () => q(Z("victory"), { duck: !0 })));
+var ut = $("sounds"), dt = [...new Set(V.filter((e) => e.kind === "effect").map((e) => e.family))];
+for (let t of dt) {
+	let n = document.createElement("h3");
+	n.textContent = t === "cue" ? "cues (shared)" : `${t} family`, ut.append(n);
+	for (let n of V.filter((e) => e.kind === "effect" && e.family === t)) {
+		let t = document.createElement("div");
+		t.className = "row";
+		let r = document.createElement("span");
+		r.textContent = `${n.role}`, r.title = `${n.name}: ${n.use} ${n.files[0].measured.seconds}s, intensity ${n.intensity}, volume ${n.volume}, ${e.archives[n.files[0].source.archive].author}, CC0`, t.append(r, Q("▶", () => q(`arcade:${n.id}`), n.use)), n.files.length > 1 && n.files.forEach((e, r) => t.append(Q(`${r + 1}`, () => $e(n, r), `variant ${r + 1}`))), ut.append(t);
+	}
+}
+var ft = document.createElement("h3");
+ft.textContent = "engine built-in sounds", ut.append(ft);
+var pt = document.createElement("div");
+pt.className = "row wrap";
+for (let e of i) pt.append(Q(e, () => q(e)));
+ut.append(pt);
+for (let e of Object.values(U)) e.loop || je(e.src);
+Y();
+</script>
+</body>
+</html>

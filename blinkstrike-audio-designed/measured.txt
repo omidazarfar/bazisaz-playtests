@@ -1,0 +1,5 @@
+whole scene: peak -4.48 dBFS, clipped samples 0, RMS -18.17 dBFS
+music alone at intensity 50: RMS -19.46 dBFS; with the fight on top: -18.17 dBFS
+effects over the music: loudest window -15.14 dBFS at 2.75 s, the music alone there -18.21 dBFS
+kill sound above -60 dB: 0.236 s at pitch 0, 0.130 s an octave up (ratio 1.82; 2.00 expected)
+sounds asked for: {"played":32}
