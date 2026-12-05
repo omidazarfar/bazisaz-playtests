@@ -1,0 +1,95 @@
+IDENTICAL without audio: only audio differs.
+- t-play-go:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- t-w6-go:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- t-w11-go:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- blink-tap:
+    before {"type":"playSound","sound":"whoosh","volume":55} {"type":"playSound","sound":"knock","volume":40}
+    after  (none)
+- blink-foe:
+    before {"type":"playSound","sound":"whoosh","volume":55} {"type":"playSound","sound":"knock","volume":40}
+    after  (none)
+- bomb-dead:
+    before {"type":"playSound","sound":"boom","volume":70}
+    after  {"type":"playSound","sound":"arcade-neon-explosion","volume":90,"duck":true}
+- kill:
+    before {"type":"playSound","sound":"slash","volume":45}
+    after  {"type":"playSound","sound":"arcade-neon-slash","volume":70,"pitch":{"formula":"min(12, max(0, combo - 1))"},"vary":4}
+- combo-10:
+    before {"type":"playSound","sound":"powerup"}
+    after  {"type":"playSound","sound":"arcade-neon-milestone","volume":85}
+- combo-25:
+    before {"type":"playSound","sound":"powerup"}
+    after  {"type":"playSound","sound":"arcade-neon-milestone","volume":90,"pitch":3}
+- combo-50:
+    before {"type":"playSound","sound":"powerup"}
+    after  {"type":"playSound","sound":"arcade-neon-milestone","volume":95,"pitch":7}
+- game-over:
+    before {"type":"playMusic","music":""} {"type":"playSound","sound":"lose"}
+    after  {"type":"playMusic","music":""} {"type":"musicIntensity","level":100,"seconds":0}
+- s-14:
+    before {"type":"playSound","sound":"tick","volume":30}
+    after  {"type":"playSound","sound":"arcade-neon-select","volume":60,"pitch":-5}
+- gunner-fire:
+    before {"type":"playSound","sound":"tick","volume":35} {"type":"playSound","sound":"laser","volume":30}
+    after  {"type":"playSound","sound":"arcade-neon-shot","volume":45}
+- s-17:
+    before {"type":"playSound","sound":"clang","volume":50}
+    after  {"type":"playSound","sound":"arcade-neon-heavy","volume":75}
+- s-18:
+    before {"type":"playSound","sound":"laser","volume":40}
+    after  {"type":"playSound","sound":"arcade-neon-shot","volume":60,"pitch":-5}
+- s-19:
+    before {"type":"playSound","sound":"laser","volume":40}
+    after  {"type":"playSound","sound":"arcade-neon-shot","volume":55,"pitch":-3}
+- s-21:
+    before {"type":"playSound","sound":"powerup","volume":40}
+    after  {"type":"playSound","sound":"arcade-neon-powerup","volume":65}
+- s-31:
+    before {"type":"playSound","sound":"whoosh"}
+    after  {"type":"musicIntensity","level":{"formula":"min(100, 40 + wave * 10)"},"seconds":2} {"type":"playSound","sound":"arcade-neon-transition","volume":70}
+- s-36:
+    before {"type":"playMusic","music":"music:dungeon"}
+    after  {"type":"playSound","sound":"arcade-neon-boss","volume":90,"duck":true} {"type":"playMusic","music":"arcade-music-boss","fade":1.2}
+- s-48:
+    before {"type":"playMusic","music":"music:tense"}
+    after  {"type":"playMusic","music":"arcade-music-energetic","fade":1.5}
+- rule-kkstzc:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- rule-1ba8ib:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- rule-tq7gzb:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- rule-j5e760:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- pause-to-menu:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- o-retry-go:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- o-menu-go:
+    before {"type":"playSound","sound":"click"}
+    after  {"type":"playSound","sound":"arcade-neon-confirm","volume":80,"channel":"ui"}
+- s-53:
+    before {"type":"playSound","sound":"win"}
+    after  {"type":"playSound","sound":"arcade-jingle-victory","volume":90}
+- cb-portal:
+    before {"type":"playSound","sound":"puff","volume":25}
+    after  {"type":"playSound","sound":"arcade-neon-transition","volume":40,"pitch":3}
+- elite-dead:
+    before (none)
+    after  {"type":"playSound","sound":"arcade-neon-explosion","volume":95,"duck":true} {"type":"playSound","sound":"arcade-jingle-victory","volume":90,"duck":true}
+scene music: title music:calm → arcade-music-menu; arena music:tense → arcade-music-energetic; over music:mystery → arcade-music-calm
+meta.audio before: {"music":60,"effects":100,"ui":80,"duck":true,"vary":8,"crossfade":0.8}
+meta.audio after:  {"music":55,"effects":100,"ui":70,"duck":true,"vary":8,"crossfade":0.8,"profile":"neon-arcade","sounds":{"dash":"arcade-neon-dash @70","attack":"arcade-neon-slash","hit":"arcade-neon-hit @75","damage":"arcade-neon-damage @100","collect":"arcade-neon-collect","interact":"arcade-neon-confirm","destroy":"arcade-neon-destroy @60","death":"arcade-jingle-defeat","victory":"arcade-neon-wave","button":"arcade-neon-confirm","achievement":"arcade-neon-achievement"}}
+sound assets: 0 → 23; rules with changed audio: 30

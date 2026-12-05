@@ -9,7 +9,14 @@ Official Bazisaz game benchmarks and playtests
 |---|---|
 | [needle-run](needle-run/) | Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating 3/100. Kept unchanged. |
 | [needle-run-improved](needle-run-improved/) | The same brief rebuilt with the Good-by-default capabilities. A demonstration by the agent that built them, not the independent experiment. |
-| [blinkstrike](blinkstrike/) | Independent game-making experiment: a one-thumb arena slasher made from a blank project with the official tools only. Not yet rated by the owner. |
+| [blinkstrike](blinkstrike/) | Independent game-making experiment: a one-thumb arena slasher made from a blank project with the official tools only. Owner rating 48/100 (audio 0/10). Kept unchanged. |
+| [blinkstrike-engine-a](blinkstrike-engine-a/) | The same game, design unchanged, on the engine of milestone 2 increment A (sound mix, boss music fix). Owner: audio 0/10, no difference heard. |
+| [blinkstrike-audio-designed](blinkstrike-audio-designed/) | The same game with **only its audio changed** (increment A2): recorded CC0 library sounds and music, neon-arcade profile, redesigned sound actions. Proven identical to engine-a apart from audio. Not yet listened to. |
+| [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
+
+Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
+- <https://omidazarfar.github.io/bazisaz-playtests/audio-audition/>
+- <https://omidazarfar.github.io/bazisaz-playtests/blinkstrike-audio-designed/>
 
 ## Publishing
 
@@ -29,3 +36,9 @@ The `blinkstrike/` files were exported locally from engine commit `cdae381` with
 `export-game.mjs --press Enter --expect-scene arena` (the workflow exports only projects that live in the engine
 repository, which this experiment was not allowed to change); `verification.json` and `local-http-check.json` record
 the checks.
+
+The `blinkstrike-audio-designed/` files were exported locally with
+`export-game.mjs --press Enter --expect-scene arena` from the engine commit recorded in its `verification.json`;
+its project is made by `design-audio.mjs` and checked by `check-audio-only.mjs` (see its README). The
+`audio-audition/` page is built by the engine's `node scripts/audio-library/audition.mjs audio-audition`; its
+`sounds/` are the library's CC0 files (`CREDITS.md`, with sha256 in the engine's `src/format/audio-library.json`).
