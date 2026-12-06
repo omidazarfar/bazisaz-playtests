@@ -104,5 +104,17 @@
    "Every change": "../blinkstrike-encounters/diff-redesigned.txt",
    "Verification": "verification.json"
   }
+ },
+ {
+  "slug": "narrow-ways-navigation",
+  "title": "Narrow Ways — size-aware navigation demo (B2)",
+  "about": "Demonstration of milestone 2 increment B2 (chase.fit), built with the official tools by the agent that made the feature, not an independent experiment. Small imps slip through 70 px gaps; big brutes go round by the wide passage and wait by the gold door while it is shut (lab reason: too big for the way), then go through when it opens. Lab check: no object pushed into a wall, no brute ever in a narrow gap.",
+  "orientation": "portrait",
+  "zip": "narrow-ways-navigation-web.zip",
+  "links": {
+   "What it shows": "README.md",
+   "Verification": "verification.json",
+   "Lab check": "lab-check.json"
+  }
  }
 ]

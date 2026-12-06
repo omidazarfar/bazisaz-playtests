@@ -1,0 +1,29 @@
+{
+  "game": "Narrow Ways",
+  "slug": "narrow-ways-navigation",
+  "build": {
+    "engineCommit": "9b9e5c057839f6fc5009ff463e857aea4cac1904",
+    "playerSha256": "851ce29c33f3468dad4455df4464ed3c20862d9d1ba53dbba466c5cfb13662c8",
+    "editorSha256": "ed67aae1d78beba83eef8dc1832aff332867647a42bc54194ff589e7242aa256"
+  },
+  "export": {
+    "htmlSha256": "1ca55066a91ae525132a5729b2584f145be8bd1891a5de4f4637847f034a7bbf",
+    "zipSha256": "6d1b5d3cfe514d01aaae3205a34485ec2545e835eaa3637f4a6f15f28238ed50",
+    "bytes": {
+      "html": 1808567,
+      "zip": 1808685
+    },
+    "projectSha256": "438d371631971aedec49756b41f4a293f8e87ebdbbdf38672cdf0aea3a0a5aef"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-06T10:54:59.325Z"
+}
