@@ -116,5 +116,29 @@
    "Verification": "verification.json",
    "Lab check": "lab-check.json"
   }
+ },
+ {
+  "slug": "spark-courier-a",
+  "title": "Spark Courier A — minimal onboarding (C)",
+  "about": "Increment C comparison 1/2: one line of instructions that fades after 5 s, as games had before C. Same game as B otherwise, including the door and boss-entrance sequences. Built with the official tools by the agent that made the feature; not yet played by a person. Play A first.",
+  "orientation": "portrait",
+  "zip": "spark-courier-a-web.zip",
+  "links": {
+   "What it shows": "../spark-courier/README.md",
+   "Verification": "verification.json",
+   "Bot check": "check.json"
+  }
+ },
+ {
+  "slug": "spark-courier-b",
+  "title": "Spark Courier B — step-by-step tutorial (C)",
+  "about": "Increment C comparison 2/2: a first-play tutorial (move, collect, zap, PULSE, a combined challenge) drawn by the engine, with Skip; the same game as A otherwise. Bot check on the exported page: all 7 steps in order, both sequences finish, no errors. Not yet played by a person.",
+  "orientation": "portrait",
+  "zip": "spark-courier-b-web.zip",
+  "links": {
+   "What it shows": "../spark-courier/README.md",
+   "Verification": "verification.json",
+   "Bot check": "check.json"
+  }
  }
 ]

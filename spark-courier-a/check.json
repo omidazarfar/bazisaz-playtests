@@ -1,0 +1,35 @@
+{
+ "build": "spark-courier-a/index.html (the exported page)",
+ "tutorialSteps": [],
+ "tutorialEnded": null,
+ "sequencesEnded": [
+  {
+   "id": "door-open",
+   "how": "finished",
+   "reason": "all its steps were done",
+   "scene": "yard",
+   "at": 6.87
+  },
+  {
+   "id": "core-intro",
+   "how": "finished",
+   "reason": "all its steps were done",
+   "scene": "core",
+   "at": 12.37
+  }
+ ],
+ "scenes": [
+  "start",
+  "yard",
+  "core",
+  "start"
+ ],
+ "zaps": 27,
+ "pulses": 0,
+ "coreBeaten": true,
+ "frames": 982,
+ "seconds": 16.4,
+ "lastScene": "start",
+ "best": 280,
+ "pageErrors": []
+}
