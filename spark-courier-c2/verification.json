@@ -2,16 +2,16 @@
   "game": "Spark Courier (safe reading)",
   "slug": "spark-courier-c2",
   "build": {
-    "engineCommit": "f4098190a95fa89f9b78459bdb9c3d434bda9456",
-    "playerSha256": "138f7ccc97482998e5457efeb19ed81704a2127b9266b2ca809bb358b00e2304",
-    "editorSha256": "7d6657a8dc429eaf47186169cf79d1a70f1612005f98c3625e491bc0d09a93fc"
+    "engineCommit": "7d186ce2045c06e72520df42c62861508fb51257",
+    "playerSha256": "23b9473af3bdc8ba4b7128f2a41ad486a207c14ffd8044702c9e222574931678",
+    "editorSha256": "87fda31f8a9a0aa94e500a3db5d5f5706ba01b1952be646d900c34edf6e4e422"
   },
   "export": {
-    "htmlSha256": "87bef7a5435e70ab214e72c735c357b4240f28863197c7f9cd1e35748a703928",
-    "zipSha256": "1f1d257536cb7da218a054c4ce2c965a41e2c11e014e7047eb586c37bf78a3f7",
+    "htmlSha256": "09352741f7307caf34a424a71cdd5ff4991487121d6e37ae33c05abb4ef38ea7",
+    "zipSha256": "d09c53ed4a2ec6920186c692bb3b7e32f27853bdd8f6928b817ca183eb5d9faa",
     "bytes": {
-      "html": 1894663,
-      "zip": 1894781
+      "html": 1894813,
+      "zip": 1894931
     },
     "projectSha256": "dca16bf10e67245e31c24b842a059c64aa0c3ea9171ba264ae3d11b9d5b7ae67"
   },
@@ -25,5 +25,5 @@
   ],
   "errors": [],
   "outsideRequests": [],
-  "testedAt": "2026-12-06T22:12:27.737Z"
+  "testedAt": "2026-12-06T22:35:10.031Z"
 }
