@@ -1,0 +1,29 @@
+{
+  "game": "Spark Courier (contextual onboarding)",
+  "slug": "spark-courier-c",
+  "build": {
+    "engineCommit": "a88dd79e80224973a12af4400d575c876ad57607",
+    "playerSha256": "87c406417970a3694bc4c56786e22097f55619533645ac4740ce7c765f73d678",
+    "editorSha256": "2c8211b0d1d18bf2fa22750be83d08010deb89046d19ccf303d06cce568b5b03"
+  },
+  "export": {
+    "htmlSha256": "bd8f268f00de474c192f8cf8c2e38b0ad208ba72883a6ea9d03f1fa701feacdd",
+    "zipSha256": "6a622d22c9f5054de24e0a4dd55fdc8d75b397eb6e7a43fdbf414b32b644cae8",
+    "bytes": {
+      "html": 1886563,
+      "zip": 1886681
+    },
+    "projectSha256": "70eb935c4a86158da99eef1a9501b046ad6c5b21d3d5ff7b05cdccd4c45c315b"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene yard",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-06T20:05:40.499Z"
+}
