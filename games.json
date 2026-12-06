@@ -152,5 +152,19 @@
    "Verification": "verification.json",
    "Bot check": "check.json"
   }
+ },
+ {
+  "slug": "spark-courier-c2",
+  "title": "Spark Courier C2 — safe reading (C final 2)",
+  "about": "Increment C final 2, made after the owner's feedback on C (\"the game does not stop during the tutorial… I lost during the tutorial because I was reading the text\"; \"I did not see a Skip button\"). Each lesson card now stops the game while you read it, with a Continue button and a Skip button inside the card; you practise after Continue. Training costs no life, the GOAL line names the whole mission in three stages, and the Core's drones come after its lesson. Bot checks on the exported page: a slow reader (30 s on every card) and a player who skips both win with no life lost. Not yet played by a person.",
+  "orientation": "portrait",
+  "zip": "spark-courier-c2-web.zip",
+  "links": {
+   "What it shows": "../spark-courier/README.md",
+   "Verification": "verification.json",
+   "Bot check": "check.json",
+   "Slow reader": "check-slow-reader.json",
+   "Skip path": "check-skip.json"
+  }
  }
 ]

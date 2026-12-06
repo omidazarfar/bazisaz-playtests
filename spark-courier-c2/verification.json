@@ -1,0 +1,29 @@
+{
+  "game": "Spark Courier (safe reading)",
+  "slug": "spark-courier-c2",
+  "build": {
+    "engineCommit": "f4098190a95fa89f9b78459bdb9c3d434bda9456",
+    "playerSha256": "138f7ccc97482998e5457efeb19ed81704a2127b9266b2ca809bb358b00e2304",
+    "editorSha256": "7d6657a8dc429eaf47186169cf79d1a70f1612005f98c3625e491bc0d09a93fc"
+  },
+  "export": {
+    "htmlSha256": "87bef7a5435e70ab214e72c735c357b4240f28863197c7f9cd1e35748a703928",
+    "zipSha256": "1f1d257536cb7da218a054c4ce2c965a41e2c11e014e7047eb586c37bf78a3f7",
+    "bytes": {
+      "html": 1894663,
+      "zip": 1894781
+    },
+    "projectSha256": "dca16bf10e67245e31c24b842a059c64aa0c3ea9171ba264ae3d11b9d5b7ae67"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene yard",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-06T22:12:27.737Z"
+}
