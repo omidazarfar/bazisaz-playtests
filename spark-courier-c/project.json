@@ -1,0 +1,2195 @@
+{
+  "formatVersion": 3,
+  "lists": [],
+  "meta": {
+    "name": "Spark Courier (contextual onboarding)",
+    "orientation": "portrait",
+    "width": 720,
+    "height": 1280,
+    "background": "#10162a",
+    "fontFamily": "Fredoka",
+    "transition": "fade",
+    "feedback": "responsive",
+    "audio": {
+      "music": 60,
+      "effects": 100,
+      "ui": 80,
+      "duck": true,
+      "vary": 8,
+      "crossfade": 0.8
+    }
+  },
+  "app": {
+    "appId": "com.bazisaz.sparkcourierc",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "icon": null
+  },
+  "ads": {
+    "enabled": false,
+    "testMode": true,
+    "banner": false,
+    "appId": "",
+    "bannerId": "",
+    "interstitialId": "",
+    "rewardedId": ""
+  },
+  "sound": true,
+  "assets": {},
+  "variables": [
+    {
+      "name": "score",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "sparks",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "charge",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "ready",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "open",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "fight",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "corehp",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "taught",
+      "initial": 0,
+      "saved": true
+    },
+    {
+      "name": "lives",
+      "initial": 3,
+      "saved": false
+    },
+    {
+      "name": "best",
+      "initial": 0,
+      "saved": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "name": "Start",
+      "width": 720,
+      "height": 1280,
+      "background": "#10162a",
+      "music": "music:happy",
+      "gravity": 0,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "title",
+          "name": "title",
+          "x": 360,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "SPARK COURIER",
+            "color": "#ffd23f",
+            "size": 78,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "sub",
+          "name": "sub",
+          "x": 360,
+          "y": 410,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Carry the sparks. Open the door. Beat the Core.",
+            "color": "#b3e5fc",
+            "size": 28,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "play",
+          "name": "play",
+          "x": 210,
+          "y": 640,
+          "width": 300,
+          "height": 120,
+          "visual": {
+            "kind": "rect",
+            "color": "#43a047",
+            "radius": 30,
+            "shade": true
+          },
+          "tags": [
+            "btn-play"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "play-word",
+          "name": "play-word",
+          "x": 360,
+          "y": 672,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "PLAY",
+            "color": "#ffffff",
+            "size": 56,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [
+            "btn-play"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "best-text",
+          "name": "best-text",
+          "x": 360,
+          "y": 860,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Best {best}",
+            "color": "#b0bec5",
+            "size": 34,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "go",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "btn-play"
+            },
+            "key": "Enter"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "playSound",
+              "sound": "click"
+            },
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "yard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yard",
+      "name": "Yard",
+      "width": 720,
+      "height": 1280,
+      "background": "#18223a",
+      "music": "music:happy",
+      "gravity": 0,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "wall-l",
+          "name": "wall-l",
+          "x": 0,
+          "y": 260,
+          "width": 250,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#455a64",
+            "radius": 6,
+            "shade": true
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "wall-r",
+          "name": "wall-r",
+          "x": 470,
+          "y": 260,
+          "width": 250,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#455a64",
+            "radius": 6,
+            "shade": true
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "door",
+          "name": "door",
+          "x": 250,
+          "y": 260,
+          "width": 220,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#ffb300",
+            "radius": 6,
+            "shade": true
+          },
+          "tags": [
+            "wall",
+            "door"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "exit",
+          "name": "exit",
+          "x": 290,
+          "y": 120,
+          "width": 140,
+          "height": 90,
+          "visual": {
+            "kind": "rect",
+            "color": "#7cfc8a",
+            "radius": 20,
+            "shade": true
+          },
+          "tags": [
+            "exit"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "spawn-l",
+          "name": "spawn-l",
+          "x": 40,
+          "y": 330,
+          "width": 10,
+          "height": 10,
+          "visual": {
+            "kind": "rect",
+            "color": "#000000",
+            "radius": 0,
+            "shade": true
+          },
+          "tags": [
+            "portal"
+          ],
+          "visible": false,
+          "behaviors": []
+        },
+        {
+          "id": "spawn-r",
+          "name": "spawn-r",
+          "x": 660,
+          "y": 330,
+          "width": 10,
+          "height": 10,
+          "visual": {
+            "kind": "rect",
+            "color": "#000000",
+            "radius": 0,
+            "shade": true
+          },
+          "tags": [
+            "portal"
+          ],
+          "visible": false,
+          "behaviors": []
+        },
+        {
+          "id": "spark1",
+          "name": "spark1",
+          "x": 150,
+          "y": 860,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "spark2",
+          "name": "spark2",
+          "x": 520,
+          "y": 700,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "spark3",
+          "name": "spark3",
+          "x": 140,
+          "y": 560,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "spark4",
+          "name": "spark4",
+          "x": 560,
+          "y": 980,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "spark5",
+          "name": "spark5",
+          "x": 330,
+          "y": 470,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "spark6",
+          "name": "spark6",
+          "x": 600,
+          "y": 420,
+          "width": 54,
+          "height": 54,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe066",
+            "outline": "#ffb300",
+            "shade": true
+          },
+          "tags": [
+            "spark"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.12,
+              "seconds": 0.9
+            }
+          ]
+        },
+        {
+          "id": "dummy",
+          "name": "dummy",
+          "x": 470,
+          "y": 820,
+          "width": 70,
+          "height": 70,
+          "visual": {
+            "kind": "rect",
+            "color": "#ef5350",
+            "radius": 18,
+            "shade": true
+          },
+          "tags": [
+            "drone"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 1
+        },
+        {
+          "id": "player",
+          "name": "player",
+          "x": 320,
+          "y": 1040,
+          "width": 76,
+          "height": 76,
+          "visual": {
+            "kind": "rect",
+            "color": "#42a5f5",
+            "radius": 22,
+            "shade": true
+          },
+          "tags": [
+            "player"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "body",
+              "gravity": false,
+              "solidTag": "wall",
+              "bounce": 0,
+              "edges": "stop",
+              "oneWay": false
+            },
+            {
+              "type": "steer",
+              "speed": 330,
+              "control": "stick",
+              "upTag": "",
+              "downTag": "",
+              "leftTag": "",
+              "rightTag": "",
+              "face": false
+            }
+          ]
+        },
+        {
+          "id": "pulse-btn",
+          "name": "pulse-btn",
+          "x": 520,
+          "y": 1130,
+          "width": 170,
+          "height": 110,
+          "visual": {
+            "kind": "rect",
+            "color": "#7e57c2",
+            "radius": 28,
+            "shade": true
+          },
+          "tags": [
+            "pulse"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "pulse-word",
+          "name": "pulse-word",
+          "x": 605,
+          "y": 1150,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "PULSE {charge}/3",
+            "color": "#ffffff",
+            "size": 30,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [
+            "pulse"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "score-text",
+          "name": "score-text",
+          "x": 24,
+          "y": 24,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Sparks {sparks}/6",
+            "color": "#ffe066",
+            "size": 34,
+            "weight": "bold",
+            "align": "left",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "lives-text",
+          "name": "lives-text",
+          "x": 24,
+          "y": 70,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Lives {lives}",
+            "color": "#ff8a80",
+            "size": 30,
+            "weight": "bold",
+            "align": "left",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "goal-text",
+          "name": "goal-text",
+          "x": 24,
+          "y": 112,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "GOAL: 6 sparks open the door",
+            "color": "#ffffff",
+            "size": 26,
+            "weight": "bold",
+            "align": "left",
+            "outline": "#000000"
+          },
+          "tags": [
+            "objective"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [
+        {
+          "id": "drone",
+          "name": "drone",
+          "x": 0,
+          "y": 0,
+          "width": 64,
+          "height": 64,
+          "visual": {
+            "kind": "rect",
+            "color": "#ef5350",
+            "radius": 18,
+            "shade": true
+          },
+          "tags": [
+            "drone"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "body",
+              "gravity": false,
+              "solidTag": "wall",
+              "bounce": 0,
+              "edges": "stop",
+              "oneWay": false
+            },
+            {
+              "type": "chase",
+              "targetTag": "player",
+              "speed": 95,
+              "avoidTag": "wall",
+              "space": 10
+            }
+          ],
+          "health": 1
+        }
+      ],
+      "rules": [
+        {
+          "id": "collect",
+          "when": {
+            "type": "touch",
+            "a": {
+              "by": "id",
+              "id": "player"
+            },
+            "b": {
+              "by": "tag",
+              "tag": "spark"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "destroy",
+              "target": "second"
+            },
+            {
+              "type": "setVariable",
+              "name": "sparks",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 10
+            },
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "feedback",
+              "event": "collect",
+              "target": "second"
+            },
+            {
+              "type": "floatText",
+              "target": {
+                "by": "id",
+                "id": "player"
+              },
+              "text": "+10",
+              "color": "#ffe066",
+              "size": 40
+            }
+          ]
+        },
+        {
+          "id": "charge-cap",
+          "when": {
+            "type": "variable",
+            "name": "charge",
+            "op": ">",
+            "value": 3
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "set",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "zap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "drone"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "burst",
+              "target": "first",
+              "color": "#ff8a80",
+              "count": 14
+            },
+            {
+              "type": "damage",
+              "target": "first",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 5
+            },
+            {
+              "type": "playSound",
+              "sound": "hit"
+            }
+          ]
+        },
+        {
+          "id": "pulse",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "pulse"
+            }
+          },
+          "condition": {
+            "name": "charge",
+            "op": ">=",
+            "value": 3
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "set",
+              "amount": 0
+            },
+            {
+              "type": "shockwave",
+              "at": {
+                "by": "id",
+                "id": "player"
+              },
+              "size": 520
+            },
+            {
+              "type": "zoomPunch",
+              "amount": 1.08,
+              "seconds": 0.3
+            },
+            {
+              "type": "destroy",
+              "target": {
+                "by": "tag",
+                "tag": "drone"
+              }
+            },
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "id": "hurt",
+          "when": {
+            "type": "touch",
+            "a": {
+              "by": "id",
+              "id": "player"
+            },
+            "b": {
+              "by": "tag",
+              "tag": "drone"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "destroy",
+              "target": "second"
+            },
+            {
+              "type": "setVariable",
+              "name": "lives",
+              "op": "add",
+              "amount": -1
+            },
+            {
+              "type": "shake",
+              "strength": 14
+            },
+            {
+              "type": "flash",
+              "target": {
+                "by": "id",
+                "id": "player"
+              },
+              "color": "#ff5252",
+              "seconds": 0.25
+            }
+          ]
+        },
+        {
+          "id": "waves",
+          "when": {
+            "type": "every",
+            "seconds": 4
+          },
+          "condition": {
+            "name": "ready",
+            "op": "==",
+            "value": 1
+          },
+          "then": [
+            {
+              "type": "spawn",
+              "prefab": "drone",
+              "at": {
+                "by": "tag",
+                "tag": "portal"
+              },
+              "maxAlive": 4
+            }
+          ]
+        },
+        {
+          "id": "all-sparks",
+          "when": {
+            "type": "variable",
+            "name": "sparks",
+            "op": ">=",
+            "value": 6
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "sequence",
+              "name": "door-open",
+              "op": "start"
+            }
+          ]
+        },
+        {
+          "id": "leave",
+          "when": {
+            "type": "touch",
+            "a": {
+              "by": "id",
+              "id": "player"
+            },
+            "b": {
+              "by": "id",
+              "id": "exit"
+            }
+          },
+          "condition": {
+            "name": "open",
+            "op": "==",
+            "value": 1
+          },
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "core"
+            }
+          ]
+        },
+        {
+          "id": "record",
+          "when": {
+            "type": "every",
+            "seconds": 0.25
+          },
+          "condition": {
+            "name": "score",
+            "op": ">",
+            "value": {
+              "variable": "best"
+            }
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "best",
+              "op": "set",
+              "amount": {
+                "variable": "score"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost",
+          "when": {
+            "type": "variable",
+            "name": "lives",
+            "op": "<=",
+            "value": 0
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "start"
+            }
+          ]
+        },
+        {
+          "id": "begin",
+          "when": {
+            "type": "tutorialDone",
+            "name": "courier-basics",
+            "how": "any"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "ready",
+              "op": "set",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "later-plays",
+          "when": {
+            "type": "start"
+          },
+          "condition": {
+            "name": "taught",
+            "op": "==",
+            "value": 1
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "ready",
+              "op": "set",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "goal-door",
+          "when": {
+            "type": "sequenceDone",
+            "name": "door-open",
+            "how": "finished"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setText",
+              "target": {
+                "by": "id",
+                "id": "goal-text"
+              },
+              "text": "GOAL: Go through the open door"
+            },
+            {
+              "type": "flash",
+              "target": {
+                "by": "id",
+                "id": "goal-text"
+              },
+              "color": "#7cfc8a",
+              "seconds": 0.4
+            },
+            {
+              "type": "tutorial",
+              "name": "door-lesson",
+              "op": "start"
+            }
+          ]
+        },
+        {
+          "id": "teach-stuck",
+          "when": {
+            "type": "after",
+            "seconds": 12
+          },
+          "condition": {
+            "name": "sparks",
+            "op": "==",
+            "value": 0
+          },
+          "then": [
+            {
+              "type": "tutorial",
+              "name": "nudge-move",
+              "op": "start"
+            }
+          ]
+        }
+      ],
+      "sequences": [
+        {
+          "id": "door-open",
+          "block": [
+            "move"
+          ],
+          "steps": [
+            {
+              "do": [
+                {
+                  "type": "focus",
+                  "target": {
+                    "by": "id",
+                    "id": "door"
+                  },
+                  "seconds": 0.6
+                },
+                {
+                  "type": "shake",
+                  "strength": 8
+                }
+              ]
+            },
+            {
+              "wait": 0.6
+            },
+            {
+              "do": [
+                {
+                  "type": "glide",
+                  "target": {
+                    "by": "id",
+                    "id": "door"
+                  },
+                  "x": 250,
+                  "y": -80,
+                  "seconds": 0.8
+                },
+                {
+                  "type": "floatText",
+                  "target": {
+                    "by": "id",
+                    "id": "exit"
+                  },
+                  "text": "DOOR OPEN",
+                  "color": "#7cfc8a",
+                  "size": 48
+                }
+              ]
+            },
+            {
+              "wait": 0.9
+            },
+            {
+              "do": [
+                {
+                  "type": "setVariable",
+                  "name": "open",
+                  "op": "set",
+                  "amount": 1
+                },
+                {
+                  "type": "focus",
+                  "target": {
+                    "by": "id",
+                    "id": "player"
+                  },
+                  "seconds": 0.5
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tutorials": [
+        {
+          "id": "courier-basics",
+          "version": 1,
+          "finish": [
+            {
+              "type": "setVariable",
+              "name": "taught",
+              "op": "set",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "set",
+              "amount": 0
+            }
+          ],
+          "steps": [
+            {
+              "id": "welcome",
+              "text": "Your goal: carry 6 sparks to open the door",
+              "why": "The door leads to the Hive Core",
+              "target": {
+                "by": "id",
+                "id": "goal-text"
+              }
+            },
+            {
+              "id": "move",
+              "text": "Drag anywhere (or use the arrow keys) to reach this spark",
+              "why": "Sparks charge your PULSE",
+              "target": {
+                "by": "id",
+                "id": "spark1"
+              },
+              "gesture": "drag",
+              "block": [
+                "tap"
+              ],
+              "when": {
+                "type": "touch",
+                "a": {
+                  "by": "id",
+                  "id": "player"
+                },
+                "b": {
+                  "by": "id",
+                  "id": "spark1"
+                }
+              }
+            },
+            {
+              "id": "collect",
+              "text": "Collect two more sparks",
+              "why": "Watch the count: Sparks 3/6",
+              "target": {
+                "by": "tag",
+                "tag": "spark"
+              },
+              "gesture": "arrow",
+              "condition": {
+                "name": "sparks",
+                "op": ">=",
+                "value": 3
+              }
+            },
+            {
+              "id": "zap",
+              "text": "A drone! Tap it to zap it",
+              "why": "Drones take a life if they touch you",
+              "target": {
+                "by": "id",
+                "id": "dummy"
+              },
+              "gesture": "tap",
+              "block": [
+                "move"
+              ],
+              "when": {
+                "type": "tapObject",
+                "target": {
+                  "by": "id",
+                  "id": "dummy"
+                }
+              },
+              "ifGone": "next"
+            },
+            {
+              "id": "pulse",
+              "text": "PULSE is charged: tap it",
+              "why": "It clears every drone at once",
+              "do": [
+                {
+                  "type": "setVariable",
+                  "name": "charge",
+                  "op": "set",
+                  "amount": 3
+                },
+                {
+                  "type": "spawn",
+                  "prefab": "drone",
+                  "at": {
+                    "by": "id",
+                    "id": "spawn-l"
+                  }
+                },
+                {
+                  "type": "spawn",
+                  "prefab": "drone",
+                  "at": {
+                    "by": "id",
+                    "id": "spawn-r"
+                  }
+                }
+              ],
+              "target": {
+                "by": "id",
+                "id": "pulse-btn"
+              },
+              "gesture": "tap",
+              "block": [
+                "move"
+              ],
+              "when": {
+                "type": "tapObject",
+                "target": {
+                  "by": "id",
+                  "id": "pulse-btn"
+                }
+              }
+            },
+            {
+              "id": "together",
+              "text": "Now grab the next spark while drones chase you",
+              "why": "Keep moving: drones are slow",
+              "do": [
+                {
+                  "type": "spawn",
+                  "prefab": "drone",
+                  "at": {
+                    "by": "id",
+                    "id": "spawn-r"
+                  }
+                }
+              ],
+              "target": {
+                "by": "tag",
+                "tag": "spark"
+              },
+              "gesture": "arrow",
+              "condition": {
+                "name": "sparks",
+                "op": ">=",
+                "value": 4
+              },
+              "timeout": 25,
+              "ifTimeout": "next"
+            },
+            {
+              "id": "go",
+              "text": "Take every spark to open the door. Good luck!",
+              "why": "Your count is at the top left",
+              "target": {
+                "by": "id",
+                "id": "goal-text"
+              }
+            }
+          ]
+        },
+        {
+          "id": "door-lesson",
+          "start": "action",
+          "version": 1,
+          "steps": [
+            {
+              "id": "open",
+              "text": "New: the door is open! Go through it",
+              "why": "The Hive Core is waiting",
+              "target": {
+                "by": "id",
+                "id": "exit"
+              },
+              "gesture": "arrow",
+              "wait": 2.5
+            }
+          ]
+        },
+        {
+          "id": "nudge-move",
+          "start": "action",
+          "style": "hint",
+          "steps": [
+            {
+              "id": "go",
+              "text": "Drag anywhere to move to a spark",
+              "target": {
+                "by": "tag",
+                "tag": "spark"
+              },
+              "gesture": "drag",
+              "condition": {
+                "name": "sparks",
+                "op": ">=",
+                "value": 1
+              },
+              "timeout": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Core",
+      "width": 720,
+      "height": 1280,
+      "background": "#1a1030",
+      "music": "music:happy",
+      "gravity": 0,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "player",
+          "name": "player",
+          "x": 320,
+          "y": 1040,
+          "width": 76,
+          "height": 76,
+          "visual": {
+            "kind": "rect",
+            "color": "#42a5f5",
+            "radius": 22,
+            "shade": true
+          },
+          "tags": [
+            "player"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "body",
+              "gravity": false,
+              "solidTag": "wall",
+              "bounce": 0,
+              "edges": "stop",
+              "oneWay": false
+            },
+            {
+              "type": "steer",
+              "speed": 330,
+              "control": "stick",
+              "upTag": "",
+              "downTag": "",
+              "leftTag": "",
+              "rightTag": "",
+              "face": false
+            }
+          ]
+        },
+        {
+          "id": "core",
+          "name": "core",
+          "x": 260,
+          "y": -260,
+          "width": 200,
+          "height": 200,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#e040fb",
+            "outline": "#7b1fa2",
+            "shade": true
+          },
+          "tags": [
+            "boss"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "pulse",
+              "amount": 0.08,
+              "seconds": 1.2
+            }
+          ],
+          "health": 12
+        },
+        {
+          "id": "pillar-l",
+          "name": "pillar-l",
+          "x": 120,
+          "y": 640,
+          "width": 90,
+          "height": 90,
+          "visual": {
+            "kind": "rect",
+            "color": "#455a64",
+            "radius": 12,
+            "shade": true
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "pillar-r",
+          "name": "pillar-r",
+          "x": 510,
+          "y": 640,
+          "width": 90,
+          "height": 90,
+          "visual": {
+            "kind": "rect",
+            "color": "#455a64",
+            "radius": 12,
+            "shade": true
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "spawn-l",
+          "name": "spawn-l",
+          "x": 40,
+          "y": 420,
+          "width": 10,
+          "height": 10,
+          "visual": {
+            "kind": "rect",
+            "color": "#000000",
+            "radius": 0,
+            "shade": true
+          },
+          "tags": [
+            "portal"
+          ],
+          "visible": false,
+          "behaviors": []
+        },
+        {
+          "id": "spawn-r",
+          "name": "spawn-r",
+          "x": 660,
+          "y": 420,
+          "width": 10,
+          "height": 10,
+          "visual": {
+            "kind": "rect",
+            "color": "#000000",
+            "radius": 0,
+            "shade": true
+          },
+          "tags": [
+            "portal"
+          ],
+          "visible": false,
+          "behaviors": []
+        },
+        {
+          "id": "pulse-btn",
+          "name": "pulse-btn",
+          "x": 520,
+          "y": 1130,
+          "width": 170,
+          "height": 110,
+          "visual": {
+            "kind": "rect",
+            "color": "#7e57c2",
+            "radius": 28,
+            "shade": true
+          },
+          "tags": [
+            "pulse"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "pulse-word",
+          "name": "pulse-word",
+          "x": 605,
+          "y": 1150,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "PULSE {charge}/3",
+            "color": "#ffffff",
+            "size": 30,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [
+            "pulse"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "lives-text",
+          "name": "lives-text",
+          "x": 24,
+          "y": 70,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Lives {lives}",
+            "color": "#ff8a80",
+            "size": 30,
+            "weight": "bold",
+            "align": "left",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "core-hp",
+          "name": "core-hp",
+          "x": 360,
+          "y": 24,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Core {corehp}",
+            "color": "#e040fb",
+            "size": 34,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "boss-title",
+          "name": "boss-title",
+          "x": 360,
+          "y": 520,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "THE HIVE CORE",
+            "color": "#e040fb",
+            "size": 72,
+            "weight": "bold",
+            "align": "center",
+            "outline": "#000000"
+          },
+          "tags": [],
+          "visible": false,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "goal-text",
+          "name": "goal-text",
+          "x": 24,
+          "y": 112,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "GOAL: Destroy the Hive Core",
+            "color": "#ffffff",
+            "size": 26,
+            "weight": "bold",
+            "align": "left",
+            "outline": "#000000"
+          },
+          "tags": [
+            "objective"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [
+        {
+          "id": "drone",
+          "name": "drone",
+          "x": 0,
+          "y": 0,
+          "width": 64,
+          "height": 64,
+          "visual": {
+            "kind": "rect",
+            "color": "#ef5350",
+            "radius": 18,
+            "shade": true
+          },
+          "tags": [
+            "drone"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "body",
+              "gravity": false,
+              "solidTag": "wall",
+              "bounce": 0,
+              "edges": "stop",
+              "oneWay": false
+            },
+            {
+              "type": "chase",
+              "targetTag": "player",
+              "speed": 95,
+              "avoidTag": "wall",
+              "space": 10
+            }
+          ],
+          "health": 1
+        }
+      ],
+      "rules": [
+        {
+          "id": "hp",
+          "when": {
+            "type": "start"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "corehp",
+              "op": "set",
+              "amount": 12
+            }
+          ]
+        },
+        {
+          "id": "charge-cap",
+          "when": {
+            "type": "variable",
+            "name": "charge",
+            "op": ">",
+            "value": 3
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "set",
+              "amount": 3
+            }
+          ]
+        },
+        {
+          "id": "zap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "drone"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "burst",
+              "target": "first",
+              "color": "#ff8a80",
+              "count": 14
+            },
+            {
+              "type": "damage",
+              "target": "first",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 5
+            },
+            {
+              "type": "playSound",
+              "sound": "hit"
+            }
+          ]
+        },
+        {
+          "id": "pulse",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "pulse"
+            }
+          },
+          "condition": {
+            "name": "charge",
+            "op": ">=",
+            "value": 3
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "set",
+              "amount": 0
+            },
+            {
+              "type": "shockwave",
+              "at": {
+                "by": "id",
+                "id": "player"
+              },
+              "size": 520
+            },
+            {
+              "type": "zoomPunch",
+              "amount": 1.08,
+              "seconds": 0.3
+            },
+            {
+              "type": "destroy",
+              "target": {
+                "by": "tag",
+                "tag": "drone"
+              }
+            },
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "id": "hurt",
+          "when": {
+            "type": "touch",
+            "a": {
+              "by": "id",
+              "id": "player"
+            },
+            "b": {
+              "by": "tag",
+              "tag": "drone"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "destroy",
+              "target": "second"
+            },
+            {
+              "type": "setVariable",
+              "name": "lives",
+              "op": "add",
+              "amount": -1
+            },
+            {
+              "type": "shake",
+              "strength": 14
+            },
+            {
+              "type": "flash",
+              "target": {
+                "by": "id",
+                "id": "player"
+              },
+              "color": "#ff5252",
+              "seconds": 0.25
+            }
+          ]
+        },
+        {
+          "id": "record",
+          "when": {
+            "type": "every",
+            "seconds": 0.25
+          },
+          "condition": {
+            "name": "score",
+            "op": ">",
+            "value": {
+              "variable": "best"
+            }
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "best",
+              "op": "set",
+              "amount": {
+                "variable": "score"
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost",
+          "when": {
+            "type": "variable",
+            "name": "lives",
+            "op": "<=",
+            "value": 0
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "start"
+            }
+          ]
+        },
+        {
+          "id": "core-hit",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "core"
+            }
+          },
+          "condition": {
+            "name": "fight",
+            "op": "==",
+            "value": 1
+          },
+          "then": [
+            {
+              "type": "damage",
+              "target": {
+                "by": "id",
+                "id": "core"
+              },
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "corehp",
+              "op": "add",
+              "amount": -1
+            },
+            {
+              "type": "setVariable",
+              "name": "charge",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "flash",
+              "target": {
+                "by": "id",
+                "id": "core"
+              },
+              "color": "#ffffff",
+              "seconds": 0.15
+            },
+            {
+              "type": "playSound",
+              "sound": "hit"
+            }
+          ]
+        },
+        {
+          "id": "core-waves",
+          "when": {
+            "type": "every",
+            "seconds": 3
+          },
+          "condition": {
+            "name": "fight",
+            "op": "==",
+            "value": 1
+          },
+          "then": [
+            {
+              "type": "spawn",
+              "prefab": "drone",
+              "at": {
+                "by": "tag",
+                "tag": "portal"
+              },
+              "maxAlive": 5
+            }
+          ]
+        },
+        {
+          "id": "won",
+          "when": {
+            "type": "variable",
+            "name": "corehp",
+            "op": "<=",
+            "value": 0
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "score",
+              "op": "add",
+              "amount": 100
+            },
+            {
+              "type": "slowMotion",
+              "amount": 0.3,
+              "seconds": 1
+            },
+            {
+              "type": "wait",
+              "seconds": 1.2
+            },
+            {
+              "type": "goToScene",
+              "scene": "start"
+            }
+          ]
+        },
+        {
+          "id": "teach-core",
+          "when": {
+            "type": "sequenceDone",
+            "name": "core-intro",
+            "how": "any"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "tutorial",
+              "name": "core-lesson",
+              "op": "start"
+            }
+          ]
+        },
+        {
+          "id": "goal-won",
+          "when": {
+            "type": "variable",
+            "name": "corehp",
+            "op": "<=",
+            "value": 0
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setText",
+              "target": {
+                "by": "id",
+                "id": "goal-text"
+              },
+              "text": "GOAL COMPLETE!"
+            }
+          ]
+        }
+      ],
+      "sequences": [
+        {
+          "id": "core-intro",
+          "autoStart": true,
+          "block": [
+            "move",
+            "tap"
+          ],
+          "steps": [
+            {
+              "wait": 0.4
+            },
+            {
+              "do": [
+                {
+                  "type": "shake",
+                  "strength": 10
+                },
+                {
+                  "type": "glide",
+                  "target": {
+                    "by": "id",
+                    "id": "core"
+                  },
+                  "x": 260,
+                  "y": 180,
+                  "seconds": 1.4
+                }
+              ]
+            },
+            {
+              "wait": 1.4
+            },
+            {
+              "do": [
+                {
+                  "type": "show",
+                  "target": {
+                    "by": "id",
+                    "id": "boss-title"
+                  }
+                },
+                {
+                  "type": "zoomPunch",
+                  "amount": 1.1,
+                  "seconds": 0.4
+                },
+                {
+                  "type": "shake",
+                  "strength": 16
+                }
+              ]
+            },
+            {
+              "wait": 1.5
+            },
+            {
+              "do": [
+                {
+                  "type": "hide",
+                  "target": {
+                    "by": "id",
+                    "id": "boss-title"
+                  }
+                },
+                {
+                  "type": "setVariable",
+                  "name": "fight",
+                  "op": "set",
+                  "amount": 1
+                },
+                {
+                  "type": "floatText",
+                  "target": {
+                    "by": "id",
+                    "id": "player"
+                  },
+                  "text": "Tap the Core!",
+                  "color": "#ffffff",
+                  "size": 44
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tutorials": [
+        {
+          "id": "core-lesson",
+          "start": "action",
+          "version": 1,
+          "steps": [
+            {
+              "id": "hit",
+              "text": "Tap the Core to hit it",
+              "why": "Each hit also charges your PULSE",
+              "target": {
+                "by": "id",
+                "id": "core"
+              },
+              "gesture": "tap",
+              "when": {
+                "type": "tapObject",
+                "target": {
+                  "by": "id",
+                  "id": "core"
+                }
+              },
+              "ifGone": "next",
+              "done": [
+                {
+                  "type": "feedback",
+                  "event": "collect",
+                  "target": {
+                    "by": "id",
+                    "id": "core"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "pulse",
+              "text": "Drones keep coming: PULSE when it is charged",
+              "why": "Core 0 wins the game",
+              "target": {
+                "by": "id",
+                "id": "pulse-btn"
+              },
+              "when": {
+                "type": "tapObject",
+                "target": {
+                  "by": "id",
+                  "id": "pulse-btn"
+                }
+              },
+              "condition": {
+                "name": "charge",
+                "op": ">=",
+                "value": 3
+              },
+              "timeout": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "startScene": "start"
+}

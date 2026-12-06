@@ -140,5 +140,17 @@
    "Verification": "verification.json",
    "Bot check": "check.json"
   }
+ },
+ {
+  "slug": "spark-courier-c",
+  "title": "Spark Courier C — contextual onboarding (C final)",
+  "about": "Increment C final, made after the owner's feedback on B: the tutorial's words sit next to what they point at, each step enters visibly, a GOAL line on the screen changes at each stage, and new things get their own short lesson (the open door, the Hive Core), plus a hint if the player does not move. Same game as A and B otherwise. Bot check on the exported page: all 10 steps placed beside their target covering no button or HUD, the game is won, no errors. Not yet played by a person.",
+  "orientation": "portrait",
+  "zip": "spark-courier-c-web.zip",
+  "links": {
+   "What it shows": "../spark-courier/README.md",
+   "Verification": "verification.json",
+   "Bot check": "check.json"
+  }
  }
 ]

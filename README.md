@@ -17,6 +17,7 @@ Official Bazisaz game benchmarks and playtests
 | [blinkstrike-encounters-redesigned](blinkstrike-encounters-redesigned/) | Comparison 3/3: plus warned, coordinated melee attacks (at most 2 at once). Audio and visuals identical. How the three differ: [blinkstrike-encounters/](blinkstrike-encounters/README.md). |
 | [spark-courier-a](spark-courier-a/) | Onboarding (increment C), comparison 1/2: a one-line hint that fades, as before C. Door and boss-entrance sequences. |
 | [spark-courier-b](spark-courier-b/) | Comparison 2/2: the same game with a first-play step-by-step tutorial (C) drawn by the engine, with Skip. How they differ: [spark-courier/](spark-courier/README.md). |
+| [spark-courier-c](spark-courier-c/) | C final, after the owner's feedback on B: words next to what they point at, a visible change at each step, a GOAL line on the screen, and a short lesson for each new thing (the door, the Hive Core). Same game. |
 | [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
 
 Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
@@ -53,7 +54,9 @@ The three `blinkstrike-encounters-*` builds were exported locally with `export-g
 `blinkstrike-encounters/design-encounters.mjs` from `blinkstrike-audio-designed/project.json` and checked by
 `blinkstrike-encounters/compare-projects.mjs` (no audio or visual field changed). No earlier build was changed.
 
-The two `spark-courier-*` builds were exported locally with `export-game.mjs --press Enter --expect-scene yard` from
+The `spark-courier-a`/`-b`/`-c` builds were exported locally with `export-game.mjs --press Enter --expect-scene yard` from
 the engine commit in each `verification.json`; their projects are made by the engine's
 `docs/milestones/demos/make-spark-courier.mjs` (which also checks that only the onboarding differs), and
-`check.json` is the bot play of the exported page by `verify-spark-courier.mjs`. No earlier build was changed.
+`check.json` is the bot play of the exported page by `verify-spark-courier.mjs`. `spark-courier-c` was added later
+(C final); A and B rebuilt from the same engine commit are identical to the published ones, which were not changed.
+No earlier build was changed.
