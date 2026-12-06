@@ -1,0 +1,29 @@
+{
+  "game": "Spark Courier (tutorial)",
+  "slug": "spark-courier-b",
+  "build": {
+    "engineCommit": "34398a29eaf95e4b36fff4effa9c03a97ee8a4a6",
+    "playerSha256": "0e871ade173150199401faafe951ef7f4acfb9fcd4f328e2a84a2b6bc488cc3c",
+    "editorSha256": "22bbc26ccfd9fe44d9aba3af142f42194d2af9f42881b6f14fbb6c0c37ebf34c"
+  },
+  "export": {
+    "htmlSha256": "676c8d6e1edaa97cae17ecd22dfc20c8727aa88afa138f64efe6f1b0c0ff5fcb",
+    "zipSha256": "74820f500c1dd1c3a1a7659c2cd85a44e06714926ca51c8f99114c7f8f5f7913",
+    "bytes": {
+      "html": 1869971,
+      "zip": 1870089
+    },
+    "projectSha256": "55bc9376ee658a4d1a1519280b85d40ea1b90d135d4e105c2ee58f9e0ed73ac2"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene yard",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-06T15:53:07.453Z"
+}

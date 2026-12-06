@@ -15,6 +15,8 @@ Official Bazisaz game benchmarks and playtests
 | [blinkstrike-encounters-baseline](blinkstrike-encounters-baseline/) | Encounters (increment B), comparison 1/3: the audio-designed game unchanged, on the increment-B engine. |
 | [blinkstrike-encounters-minimal](blinkstrike-encounters-minimal/) | Comparison 2/3: the new engine defaults only (enemies never pile up, portal spawns kept apart). Audio and visuals identical. |
 | [blinkstrike-encounters-redesigned](blinkstrike-encounters-redesigned/) | Comparison 3/3: plus warned, coordinated melee attacks (at most 2 at once). Audio and visuals identical. How the three differ: [blinkstrike-encounters/](blinkstrike-encounters/README.md). |
+| [spark-courier-a](spark-courier-a/) | Onboarding (increment C), comparison 1/2: a one-line hint that fades, as before C. Door and boss-entrance sequences. |
+| [spark-courier-b](spark-courier-b/) | Comparison 2/2: the same game with a first-play step-by-step tutorial (C) drawn by the engine, with Skip. How they differ: [spark-courier/](spark-courier/README.md). |
 | [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
 
 Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
@@ -50,3 +52,8 @@ The three `blinkstrike-encounters-*` builds were exported locally with `export-g
 --expect-scene arena` from the engine commit in each `verification.json`. Their projects are made by
 `blinkstrike-encounters/design-encounters.mjs` from `blinkstrike-audio-designed/project.json` and checked by
 `blinkstrike-encounters/compare-projects.mjs` (no audio or visual field changed). No earlier build was changed.
+
+The two `spark-courier-*` builds were exported locally with `export-game.mjs --press Enter --expect-scene yard` from
+the engine commit in each `verification.json`; their projects are made by the engine's
+`docs/milestones/demos/make-spark-courier.mjs` (which also checks that only the onboarding differs), and
+`check.json` is the bot play of the exported page by `verify-spark-courier.mjs`. No earlier build was changed.
