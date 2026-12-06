@@ -1,0 +1,119 @@
+{
+ "build": "spark-courier-b/index.html (the exported page)",
+ "tutorialSteps": [
+  {
+   "stepId": "welcome",
+   "at": 0.87,
+   "waitingFor": "tap to continue",
+   "completion": "a tap anywhere",
+   "target": "none",
+   "blocks": [],
+   "skippable": true,
+   "overlayObjects": 6
+  },
+  {
+   "stepId": "move",
+   "at": 1.47,
+   "waitingFor": "event",
+   "completion": "trigger {\"type\":\"touch\",\"a\":{\"by\":\"id\",\"id\":\"player\"},\"b\":{\"by\":\"id\",\"id\":\"spark1\"}}",
+   "target": "shown",
+   "blocks": [
+    "tap"
+   ],
+   "skippable": true,
+   "overlayObjects": 7
+  },
+  {
+   "stepId": "collect",
+   "at": 2.07,
+   "waitingFor": "condition",
+   "completion": "condition {\"name\":\"sparks\",\"op\":\">=\",\"value\":3}",
+   "target": "shown",
+   "blocks": [],
+   "skippable": true,
+   "overlayObjects": 7
+  },
+  {
+   "stepId": "zap",
+   "at": 3.67,
+   "waitingFor": "input",
+   "completion": "trigger {\"type\":\"tapObject\",\"target\":{\"by\":\"id\",\"id\":\"dummy\"}}",
+   "target": "shown",
+   "blocks": [
+    "move"
+   ],
+   "skippable": true,
+   "overlayObjects": 7
+  },
+  {
+   "stepId": "pulse",
+   "at": 3.87,
+   "waitingFor": "input",
+   "completion": "trigger {\"type\":\"tapObject\",\"target\":{\"by\":\"id\",\"id\":\"pulse-btn\"}}",
+   "target": "shown",
+   "blocks": [
+    "move"
+   ],
+   "skippable": true,
+   "overlayObjects": 7
+  },
+  {
+   "stepId": "together",
+   "at": 4.07,
+   "waitingFor": "condition",
+   "completion": "condition {\"name\":\"sparks\",\"op\":\">=\",\"value\":4}",
+   "target": "shown",
+   "blocks": [],
+   "skippable": true,
+   "overlayObjects": 7
+  },
+  {
+   "stepId": "go",
+   "at": 4.97,
+   "waitingFor": "tap to continue",
+   "completion": "a tap anywhere",
+   "target": "none",
+   "blocks": [],
+   "skippable": true,
+   "overlayObjects": 7
+  }
+ ],
+ "tutorialEnded": {
+  "id": "courier-basics",
+  "how": "completed",
+  "at": 4.628333333333353,
+  "step": 8,
+  "reason": "all its steps were done",
+  "seenAt": 5.57
+ },
+ "sequencesEnded": [
+  {
+   "id": "door-open",
+   "how": "finished",
+   "reason": "all its steps were done",
+   "scene": "yard",
+   "at": 9.47
+  },
+  {
+   "id": "core-intro",
+   "how": "finished",
+   "reason": "all its steps were done",
+   "scene": "core",
+   "at": 14.07
+  }
+ ],
+ "scenes": [
+  "start",
+  "yard",
+  "core",
+  "start"
+ ],
+ "zaps": 25,
+ "pulses": 1,
+ "coreBeaten": true,
+ "frames": 1084,
+ "seconds": 18.1,
+ "lastScene": "start",
+ "best": 300,
+ "pageErrors": []
+}
