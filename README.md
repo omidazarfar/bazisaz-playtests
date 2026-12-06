@@ -61,3 +61,6 @@ the engine commit in each `verification.json`; their projects are made by the en
 `check.json` is the bot play of the exported page by `verify-spark-courier.mjs`. `spark-courier-c` was added later
 (C final); A and B rebuilt from the same engine commit are identical to the published ones, which were not changed.
 No earlier build was changed.
+`spark-courier-c2` was added in C final 2, exported from the engine commit in its `verification.json`; its
+`check-slow-reader.json` and `check-skip.json` are the same bot as a slow reader (`--read 30`) and as a player who
+skips (`--skip`). A, B and C were not re-exported.
