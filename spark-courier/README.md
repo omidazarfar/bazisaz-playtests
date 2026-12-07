@@ -16,15 +16,31 @@ sequence) and is beaten by tapping it twelve times.
 | [`spark-courier-a/`](../spark-courier-a/) | **Minimal**: one line of instructions that disappears after 5 s (what a game had before C). Drones come at once. | <https://omidazarfar.github.io/bazisaz-playtests/spark-courier-a/> |
 | [`spark-courier-b/`](../spark-courier-b/) | **Tutorial**: welcome → move to the ringed spark → collect two more → zap the drone (movement held) → PULSE (movement held) → grab a spark while a drone chases → good luck. Skip at any time; shown on the first play only (this browser remembers it). Drones come when it ends. | <https://omidazarfar.github.io/bazisaz-playtests/spark-courier-b/> |
 | [`spark-courier-c/`](../spark-courier-c/) | **C final** (made after the owner's feedback on B): the same lessons, but each card sits **next to what it points at** with a pointer, and enters visibly (fade and grow, a dot per step, a tick when a step is done). Each card has a short **why** line. A **GOAL** line on the screen changes at each stage (6 sparks → go through the door → destroy the Core → complete). New things get their own short lesson when they appear: the open door, and the Hive Core after its entrance. A hint appears if the player does not move for a few seconds. First play only, Skip at any time. | <https://omidazarfar.github.io/bazisaz-playtests/spark-courier-c/> |
+| [`spark-courier-c2/`](../spark-courier-c2/) | **C final 2** (made after the owner's feedback on C): every lesson card **stops the game while you read it**; the card has a yellow **Continue** button and a **Skip** button inside it (finger-sized). A step that asks you to do something starts its practice after Continue. Training is safe: until the first tutorial is over, a drone that touches you costs no life ("Training: no life lost"). The GOAL line says the whole mission: GOAL 1/3 (6 sparks open the door), 2/3 (go through the door), 3/3 (destroy the Hive Core), GOAL COMPLETE. | <https://omidazarfar.github.io/bazisaz-playtests/spark-courier-c2/> |
 
-Apart from onboarding the three games are identical (`make-spark-courier.mjs --check a b c`). Play A first, then B,
-then C. To see a tutorial again, use a private window or clear the site's data.
+Apart from onboarding A, B and C are identical (`make-spark-courier.mjs --check a b c`). Play A first, then B,
+then C, then C2. To see a tutorial again, use a private window or clear the site's data.
 
 **What the owner said about B** (verbatim): "The A doesn'thave any tutorial at all, so nothing from that, but the
 tutorial on B was not that good, it was ok at pointing and showing something, but the text must come near the pointing
 area, I didn't notice that the text is changing. Also it just was the guide for level1, I didn'tknow what to do in next
 level, for new things it must say something". Objective understanding: A 1/5, B 1/5; the other criteria were not
-rated. C is the answer to that feedback; it has not been rated yet.
+rated. C is the answer to that feedback.
+
+**What the owner said about C** (verbatim, Persian): "من اسکیپی ندیدم که بزنم، اما موقع آموزش بازی استاپ نمیشه، باید
+استاپ بشه که متن رو بخونم، موقع اموزش شکست خوردم چون داشتم متن رو میخوندم، اما بهتر بود و اوکیه" — "I did not see a
+Skip button to press. The game does not stop during the tutorial, but it should stop so I can read the text. I lost
+during the tutorial because I was reading the text. However, it was better and generally okay." Ratings for C:
+objective understanding 3/5, instruction proximity 4/5, noticeability of step changes 4/5, second stage 4/5, timely
+new mechanics 2/5, Skip/control 1/5. C2 is the answer to that feedback; it has not been played by a person yet.
+
+**C2: what changed in the game, not only in the words** (each one documented in `make-spark-courier.mjs`):
+the PULSE lesson no longer holds you still while its two drones come (in C this cost two lives to a slow reader);
+the practice drone is a target only (walking into it no longer removes it, so the zap lesson is always shown);
+until the first tutorial ends a drone's touch costs no life; the door's cut-scene (which holds you still) clears the
+drones first and none come until it is over; the door lesson is not shown if the door is not open at its turn; at the
+Hive Core the drones come only after its lesson, which now explains PULSE before them (on a later play, at once).
+Everything else (level, art, audio, numbers) is C's.
 
 Checks (`check.json` in each folder, made by `docs/milestones/demos/verify-spark-courier.mjs` on the exported page): a
 bot plays from the title to the Core's defeat with the real 3 lives: both sequences finish, B shows all 7 tutorial steps
@@ -32,6 +48,12 @@ in order and completes, no page errors. C: all 10 steps (7 basics, the door less
 beside the target (27 px away) covering no button, HUD line or Skip; the GOAL line goes through its 4 stages; the game
 is won in 19.2 s of game time; nothing (gates, sequences, pointers) is left after play. Known: the bot goes through the
 door within 2.5 s, so the door lesson ends "stopped" by the scene change and would be shown again next time.
+
+C2 (`check.json`, `check-slow-reader.json`, `check-skip.json`, the same bot on the exported page with the real 3
+lives): all 10 cards shown and placed beside their target covering nothing; a **slow reader** who waits 30 s on every
+card before doing anything loses no life and the game clock does not move while any card is read (0.00 s on each);
+a player who presses **Skip** on the first card also wins with no life lost; no page errors, no outside requests,
+nothing left after play. These are bot checks (synthetic taps in headless Chromium), not a person on a phone.
 
 Files per build: `index.html` (the exported page), `*-web.zip` (for itch.io), `project.json`, `verification.json`
 (engine commit, hashes, export checks), `visitor.png`, `check.json`.
