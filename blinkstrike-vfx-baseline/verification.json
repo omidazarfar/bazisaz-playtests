@@ -1,0 +1,29 @@
+{
+  "game": "Blinkstrike",
+  "slug": "blinkstrike-vfx-baseline",
+  "build": {
+    "engineCommit": "837e635769887dd40db508d79f9147417f12125d",
+    "playerSha256": "1f13ab3808fbcd5422ea9eed883d0386f07b0d10a5f9a0405ee83e9b94dedc84",
+    "editorSha256": "7de3ed5c4117709ad04e04a8ee65c914a85a651756ebdcbc8f8423a7f6b995d2"
+  },
+  "export": {
+    "htmlSha256": "14aff55d028506c9cfa6993c01c7e234b9b6ca86efb5348077bd440240a17bba",
+    "zipSha256": "538b1f50f4dd52cf18108b3930b6bfd53cfeb844e8afafd7f2a870a876a0d832",
+    "bytes": {
+      "html": 6353254,
+      "zip": 6353372
+    },
+    "projectSha256": "b9243a4cc99d9c83c427c1114d0f8e585f7e24d0861ce3825eb04b9130d9084f"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-07T15:16:07.511Z"
+}
