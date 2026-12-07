@@ -1,0 +1,28 @@
+{
+  "game": "Bazisaz effects showcase",
+  "slug": "vfx-showcase",
+  "build": {
+    "engineCommit": "837e635769887dd40db508d79f9147417f12125d",
+    "playerSha256": "1f13ab3808fbcd5422ea9eed883d0386f07b0d10a5f9a0405ee83e9b94dedc84",
+    "editorSha256": "7de3ed5c4117709ad04e04a8ee65c914a85a651756ebdcbc8f8423a7f6b995d2"
+  },
+  "export": {
+    "htmlSha256": "7a96838aa6ce7e4de6205903df741481f87e4b1f35197ec8a3e3c0ac7fe7b33c",
+    "zipSha256": "6f75e57673eed44ea8e573c4fe2a8a1089ad503556296986846296bbde7bf081",
+    "bytes": {
+      "html": 2025388,
+      "zip": 2025506
+    },
+    "projectSha256": "70fca86e45b0ab242a32ef498b93eb4c7edea909ee82676308febcdbb1234e7e"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-07T15:16:26.496Z"
+}

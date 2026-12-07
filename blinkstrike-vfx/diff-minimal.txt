@@ -1,0 +1,3 @@
+.meta.vfx: ∅ → "neon"
+
+1 changes; all are visual effects (no audio, asset, size, timing or logic change).

@@ -62,6 +62,51 @@
   }
  },
  {
+  "slug": "blinkstrike-vfx-baseline",
+  "title": "Blinkstrike — visual effects D: baseline",
+  "about": "Visual-effects comparison 1 of 3: the encounters-redesigned Blinkstrike, unchanged (its project is byte-identical), exported with the increment-D engine. Old games look as before. Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-vfx-baseline-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-vfx/README.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-vfx-minimal",
+  "title": "Blinkstrike — visual effects D: minimal",
+  "about": "Comparison 2 of 3: one field, the neon effects style. The engine's own moments (dash, monster defeat, damage, victory) now play the library's effects. Audio, rules and pictures identical. Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-vfx-minimal-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-vfx/README.md",
+   "Every change": "../blinkstrike-vfx/diff-minimal.txt",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-vfx-designed",
+  "title": "Blinkstrike — visual effects D: designed",
+  "about": "Comparison 3 of 3: minimal plus effects placed by hand: a ribbon of light and afterimages on the hero, a beam along each blink, a slash on every strike, red breaks, impacts, warnings on every telegraph, big impacts for bombs and the Warden, growing combo milestones. Audio, rules and pictures identical. Not yet rated.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-vfx-designed-web.zip",
+  "links": {
+   "Comparison": "../blinkstrike-vfx/README.md",
+   "Every change": "../blinkstrike-vfx/diff-designed.txt",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "vfx-showcase",
+  "title": "Visual effects showcase (increment D)",
+  "about": "Every library effect (hit, slash, defeat, warning, impact…) on a dummy, in each of the six styles (clean, neon, retro, minimal, fantasy, pixel): tap a button to play it, \"Next style\" to compare. The hero wears a ribbon and afterimages as it patrols.",
+  "orientation": "portrait",
+  "zip": "vfx-showcase-web.zip",
+  "links": {
+   "Verification": "verification.json"
+  }
+ },
+ {
   "slug": "audio-audition",
   "kind": "page",
   "title": "Audio audition (A2)",

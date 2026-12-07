@@ -19,6 +19,10 @@ Official Bazisaz game benchmarks and playtests
 | [spark-courier-b](spark-courier-b/) | Comparison 2/2: the same game with a first-play step-by-step tutorial (C) drawn by the engine, with Skip. How they differ: [spark-courier/](spark-courier/README.md). |
 | [spark-courier-c](spark-courier-c/) | C final, after the owner's feedback on B: words next to what they point at, a visible change at each step, a GOAL line on the screen, and a short lesson for each new thing (the door, the Hive Core). Same game. |
 | [spark-courier-c2](spark-courier-c2/) | C final 2, after the owner's feedback on C: each lesson card stops the game while it is read, with **Continue** and **Skip** in the card; practice after Continue; training costs no life; GOAL 1/3–3/3. Encounter changes listed in [spark-courier/](spark-courier/README.md). |
+| [blinkstrike-vfx-baseline](blinkstrike-vfx-baseline/) | Visual effects (increment D), comparison 1/3: the encounters-redesigned game unchanged, on the increment-D engine. |
+| [blinkstrike-vfx-minimal](blinkstrike-vfx-minimal/) | Comparison 2/3: one field, the neon effects style (the engine's own moments play library effects). Audio and rules identical. |
+| [blinkstrike-vfx-designed](blinkstrike-vfx-designed/) | Comparison 3/3: plus hand-placed effects (ribbon and afterimages on the blink, slashes, impacts, warnings, growing combos). How the three differ: [blinkstrike-vfx/](blinkstrike-vfx/README.md). |
+| [vfx-showcase](vfx-showcase/) | **Effects page** (increment D): every library effect on a dummy, in each of the six styles. |
 | [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
 
 Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
@@ -64,3 +68,9 @@ No earlier build was changed.
 `spark-courier-c2` was added in C final 2, exported from the engine commit in its `verification.json`; its
 `check-slow-reader.json` and `check-skip.json` are the same bot as a slow reader (`--read 30`) and as a player who
 skips (`--skip`). A, B and C were not re-exported.
+
+The three `blinkstrike-vfx-*` builds and `vfx-showcase` were exported locally with `export-game.mjs` (the BLINKSTRIKE
+ones with `--press Enter --expect-scene arena`) from the engine commit in each `verification.json`. The BLINKSTRIKE
+projects are made by `blinkstrike-vfx/design-vfx.mjs` from `blinkstrike-encounters-redesigned/project.json` and
+checked by `blinkstrike-vfx/compare-vfx.mjs` (only visual effects differ); the showcase by the engine's
+`scripts/vfx/showcase.mjs`. No earlier build was changed.
