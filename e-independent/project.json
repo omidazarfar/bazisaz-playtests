@@ -1,0 +1,1226 @@
+{
+  "formatVersion": 3,
+  "meta": {
+    "name": "Firefly Post",
+    "orientation": "portrait",
+    "width": 720,
+    "height": 1280,
+    "background": "#142637",
+    "fontFamily": "Fredoka",
+    "style": "classic",
+    "feedback": "subtle",
+    "reducedMotion": true,
+    "transition": "none",
+    "audio": {
+      "music": 60,
+      "effects": 100,
+      "ui": 80,
+      "duck": true,
+      "vary": 8,
+      "crossfade": 0.8
+    }
+  },
+  "app": {
+    "appId": "com.example.fireflypost",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "icon": null
+  },
+  "ads": {
+    "enabled": false,
+    "testMode": true,
+    "banner": false,
+    "appId": "",
+    "bannerId": "",
+    "interstitialId": "",
+    "rewardedId": ""
+  },
+  "sound": true,
+  "assets": {},
+  "variables": [
+    {
+      "name": "flights",
+      "initial": 7,
+      "saved": false
+    },
+    {
+      "name": "delivered",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "busy",
+      "initial": 0,
+      "saved": false
+    }
+  ],
+  "lists": [],
+  "scenes": [
+    {
+      "id": "title",
+      "name": "Firefly Post",
+      "width": 720,
+      "height": 1280,
+      "background": "#142637",
+      "sky": "night",
+      "music": "music:happy",
+      "gravity": 0,
+      "objects": [
+        {
+          "id": "title",
+          "name": "Title",
+          "x": 360,
+          "y": 260,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "FIREFLY POST",
+            "color": "#fff0cc",
+            "size": 66,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "tagline",
+          "name": "Tagline",
+          "x": 360,
+          "y": 380,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Six lanterns. Seven flights.",
+            "color": "#fff0cc",
+            "size": 36,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "hint1",
+          "name": "Hint1",
+          "x": 360,
+          "y": 500,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Hold the blue courier.",
+            "color": "#fff0cc",
+            "size": 36,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "hint2",
+          "name": "Hint2",
+          "x": 360,
+          "y": 555,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Drag toward a lantern. Release.",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "hint3",
+          "name": "Hint3",
+          "x": 360,
+          "y": 625,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Amber walls stop your flight.",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "hint4",
+          "name": "Hint4",
+          "x": 360,
+          "y": 695,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Find a route. Light them all.",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "play",
+          "name": "Play",
+          "x": 150,
+          "y": 860,
+          "width": 420,
+          "height": 100,
+          "visual": {
+            "kind": "rect",
+            "color": "#e0ad4a",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "minSize": 48
+          },
+          "fixed": true,
+          "enter": {
+            "kind": "pop",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "play-label",
+          "name": "Play Label",
+          "x": 360,
+          "y": 885,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "START DELIVERY",
+            "color": "#142637",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": null
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "play-tap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "play"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "route"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "name": "Lantern Garden",
+      "width": 720,
+      "height": 1280,
+      "background": "#142637",
+      "sky": "night",
+      "music": "music:happy",
+      "gravity": 0,
+      "objects": [
+        {
+          "id": "garden",
+          "name": "Garden",
+          "x": 45,
+          "y": 220,
+          "width": 630,
+          "height": 760,
+          "visual": {
+            "kind": "rect",
+            "color": "#244353",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "hud",
+          "name": "Hud",
+          "x": 360,
+          "y": 65,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "LANTERNS {delivered}/6",
+            "color": "#fff0cc",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "flights",
+          "name": "Flights",
+          "x": 360,
+          "y": 125,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "FLIGHTS {flights}",
+            "color": "#fff0cc",
+            "size": 36,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "guide",
+          "name": "Guide",
+          "x": 360,
+          "y": 1040,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Hold blue. Drag. Release.",
+            "color": "#fff0cc",
+            "size": 36,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "tip",
+          "name": "Tip",
+          "x": 360,
+          "y": 1095,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "One flight can light several.",
+            "color": "#fff0cc",
+            "size": 32,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "wall-across",
+          "name": "Wall Across",
+          "x": 210,
+          "y": 465,
+          "width": 300,
+          "height": 24,
+          "visual": {
+            "kind": "rect",
+            "color": "#c38d44",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "wall-down",
+          "name": "Wall Down",
+          "x": 430,
+          "y": 630,
+          "width": 24,
+          "height": 220,
+          "visual": {
+            "kind": "rect",
+            "color": "#c38d44",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "lantern-1",
+          "name": "Lantern 1",
+          "x": 100,
+          "y": 670,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 1
+          }
+        },
+        {
+          "id": "lantern-2",
+          "name": "Lantern 2",
+          "x": 100,
+          "y": 365,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 2
+          }
+        },
+        {
+          "id": "lantern-3",
+          "name": "Lantern 3",
+          "x": 340,
+          "y": 300,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 3
+          }
+        },
+        {
+          "id": "lantern-4",
+          "name": "Lantern 4",
+          "x": 570,
+          "y": 400,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 4
+          }
+        },
+        {
+          "id": "lantern-5",
+          "name": "Lantern 5",
+          "x": 570,
+          "y": 730,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 5
+          }
+        },
+        {
+          "id": "lantern-6",
+          "name": "Lantern 6",
+          "x": 350,
+          "y": 870,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#ffe39a",
+            "shade": true,
+            "outline": "#ba813d"
+          },
+          "tags": [
+            "lantern"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "glow": "#ffd36d",
+          "values": {
+            "address": 6
+          }
+        },
+        {
+          "id": "courier",
+          "name": "Courier",
+          "x": 98,
+          "y": 858,
+          "width": 44,
+          "height": 44,
+          "visual": {
+            "kind": "ellipse",
+            "color": "#68ddf0",
+            "shade": true,
+            "outline": "#e3fbff"
+          },
+          "tags": [
+            "player",
+            "بازیکن"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "padding": 10,
+            "minSize": 56
+          },
+          "glow": "#5bd6ed",
+          "values": {
+            "launches": 0,
+            "cancelled": 0,
+            "blocked": 0,
+            "deliveries": 0
+          }
+        },
+        {
+          "id": "retry",
+          "name": "Retry",
+          "x": 150,
+          "y": 1160,
+          "width": 420,
+          "height": 100,
+          "visual": {
+            "kind": "rect",
+            "color": "#e0ad4a",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "minSize": 48
+          },
+          "fixed": true,
+          "enter": {
+            "kind": "pop",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "retry-label",
+          "name": "Retry Label",
+          "x": 360,
+          "y": 1185,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "RETRY ROUTE",
+            "color": "#142637",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": null
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "retry-tap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "retry"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "restartScene"
+            }
+          ]
+        },
+        {
+          "id": "fly",
+          "when": {
+            "type": "pointer",
+            "phase": "up",
+            "target": {
+              "by": "id",
+              "id": "courier"
+            }
+          },
+          "condition": {
+            "name": "flights",
+            "op": ">",
+            "value": 0
+          },
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "busy",
+              "op": "set",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "flights",
+              "op": "subtract",
+              "amount": 1
+            },
+            {
+              "type": "setValue",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "name": "launches",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "glide",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "x": {
+                "formula": "clamp(pointer.x-22,60,616)"
+              },
+              "y": {
+                "formula": "clamp(pointer.y-22,240,928)"
+              },
+              "seconds": 0.18,
+              "ease": "linear",
+              "sweep": {
+                "blockTag": "wall",
+                "hitTag": "lantern",
+                "pierce": true,
+                "onHit": "deliver",
+                "onBlock": "blocked"
+              }
+            },
+            {
+              "type": "wait",
+              "seconds": 0.3
+            },
+            {
+              "type": "setVariable",
+              "name": "busy",
+              "op": "set",
+              "amount": 0
+            }
+          ],
+          "also": [
+            {
+              "name": "busy",
+              "op": "==",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "cancel",
+          "when": {
+            "type": "pointer",
+            "phase": "cancel",
+            "target": {
+              "by": "id",
+              "id": "courier"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setValue",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "name": "cancelled",
+              "op": "add",
+              "amount": 1
+            }
+          ]
+        },
+        {
+          "id": "deliver",
+          "when": {
+            "type": "called",
+            "name": "deliver"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "feedback",
+              "event": "collect",
+              "target": "second",
+              "strength": 0.45
+            },
+            {
+              "type": "setValue",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "name": "deliveries",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "setVariable",
+              "name": "delivered",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "destroy",
+              "target": "second"
+            }
+          ]
+        },
+        {
+          "id": "blocked",
+          "when": {
+            "type": "called",
+            "name": "blocked"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setValue",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "name": "blocked",
+              "op": "add",
+              "amount": 1
+            },
+            {
+              "type": "feedback",
+              "event": "hit",
+              "target": "first",
+              "strength": 0.3
+            }
+          ]
+        },
+        {
+          "id": "win",
+          "when": {
+            "type": "variable",
+            "name": "delivered",
+            "op": ">=",
+            "value": 6
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "wait",
+              "seconds": 0.35
+            },
+            {
+              "type": "goToScene",
+              "scene": "win"
+            }
+          ]
+        },
+        {
+          "id": "out-of-flights",
+          "when": {
+            "type": "every",
+            "seconds": 0.1
+          },
+          "condition": {
+            "name": "flights",
+            "op": "<=",
+            "value": 0
+          },
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "lost"
+            }
+          ],
+          "also": [
+            {
+              "name": "busy",
+              "op": "==",
+              "value": 0
+            },
+            {
+              "name": "delivered",
+              "op": "<",
+              "value": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "name": "All Delivered",
+      "width": 720,
+      "height": 1280,
+      "background": "#142637",
+      "sky": "night",
+      "music": "music:happy",
+      "gravity": 0,
+      "objects": [
+        {
+          "id": "win-title",
+          "name": "Win Title",
+          "x": 360,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "THE GARDEN GLOWS",
+            "color": "#fff0cc",
+            "size": 50,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "win-score",
+          "name": "Win Score",
+          "x": 360,
+          "y": 450,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Six little lights found home.",
+            "color": "#fff0cc",
+            "size": 36,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "win-left",
+          "name": "Win Left",
+          "x": 360,
+          "y": 530,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Flights left: {flights}",
+            "color": "#fff0cc",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "win-challenge",
+          "name": "Win Challenge",
+          "x": 360,
+          "y": 650,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Can you find a shorter route?",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "again",
+          "name": "Again",
+          "x": 150,
+          "y": 850,
+          "width": 420,
+          "height": 100,
+          "visual": {
+            "kind": "rect",
+            "color": "#e0ad4a",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "minSize": 48
+          },
+          "fixed": true,
+          "enter": {
+            "kind": "pop",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "again-label",
+          "name": "Again Label",
+          "x": 360,
+          "y": 875,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "DELIVER AGAIN",
+            "color": "#142637",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": null
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "again-tap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "again"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "route"
+            }
+          ]
+        },
+        {
+          "id": "win-sound",
+          "when": {
+            "type": "start"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "feedback",
+              "event": "victory",
+              "strength": 0.7,
+              "target": {
+                "by": "id",
+                "id": "win-title"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "name": "Try Another Route",
+      "width": 720,
+      "height": 1280,
+      "background": "#142637",
+      "sky": "night",
+      "music": "music:happy",
+      "gravity": 0,
+      "objects": [
+        {
+          "id": "lost-title",
+          "name": "Lost Title",
+          "x": 360,
+          "y": 300,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "OUT OF FLIGHT",
+            "color": "#fff0cc",
+            "size": 58,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "lost-score",
+          "name": "Lost Score",
+          "x": 360,
+          "y": 450,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Lanterns lit: {delivered}/6",
+            "color": "#fff0cc",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "lost-tip",
+          "name": "Lost Tip",
+          "x": 360,
+          "y": 580,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Line up lanterns in one flight.",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "lost-tip2",
+          "name": "Lost Tip2",
+          "x": 360,
+          "y": 640,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "Go around the amber walls.",
+            "color": "#fff0cc",
+            "size": 34,
+            "align": "center",
+            "weight": "bold",
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "try-again",
+          "name": "Try Again",
+          "x": 150,
+          "y": 850,
+          "width": 420,
+          "height": 100,
+          "visual": {
+            "kind": "rect",
+            "color": "#e0ad4a",
+            "radius": 14,
+            "shade": true,
+            "outline": "#142637"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "minSize": 48
+          },
+          "fixed": true,
+          "enter": {
+            "kind": "pop",
+            "seconds": 0.25
+          }
+        },
+        {
+          "id": "try-again-label",
+          "name": "Try Again Label",
+          "x": 360,
+          "y": 875,
+          "width": 0,
+          "height": 0,
+          "visual": {
+            "kind": "text",
+            "text": "TRY AGAIN",
+            "color": "#142637",
+            "size": 40,
+            "align": "center",
+            "weight": "bold",
+            "outline": null
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "try-again-tap",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "try-again"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "route"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "startScene": "title"
+}

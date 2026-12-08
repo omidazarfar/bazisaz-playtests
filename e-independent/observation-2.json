@@ -1,0 +1,51 @@
+{
+  "session": "0655bc01-4873-4c76-8b8c-d7f644fba5a2",
+  "status": "active",
+  "run": 0,
+  "frame": 360,
+  "labSeconds": 6,
+  "settings": {
+    "layout": "design",
+    "fps": 60,
+    "adaptiveGraphics": false
+  },
+  "realElapsedSeconds": 75.242192021,
+  "projectRevision": "f3bf08e89fcc4f77aa618ebe563e835469e61d3b92f7738f5857c017835e2732",
+  "heldKeys": [],
+  "heldPointers": [],
+  "observations": 3,
+  "screenshots": 1,
+  "screenshotBytes": 58806,
+  "pendingInputs": 0,
+  "errors": [],
+  "mode": "summary",
+  "observation": 2,
+  "scene": "lost",
+  "sceneTime": 0.18333333333333332,
+  "gamePaused": false,
+  "debugPaused": false,
+  "camera": {
+    "x": 0,
+    "y": 0
+  },
+  "view": {
+    "width": 720,
+    "height": 1280
+  },
+  "graphicsLightened": false,
+  "variables": {
+    "flights": 0,
+    "delivered": 0
+  },
+  "variablesTruncated": false,
+  "entities": [],
+  "entityCount": 6,
+  "entitiesTruncated": true,
+  "absentInstances": [],
+  "debug": {
+    "recentRules": [],
+    "dialogue": null
+  },
+  "absent": [],
+  "payloadBytes": 826
+}

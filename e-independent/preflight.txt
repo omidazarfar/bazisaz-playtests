@@ -1,0 +1,4 @@
+Browser transport: http
+PASS editor: http://127.0.0.1:43229/editor.html
+PASS player: http://127.0.0.1:35351/index.html
+The editor and player are ready.

@@ -1,0 +1,1 @@
+Wrote an empty game to /workspace/work/bazisaz-playtests/e-independent/blank.json.

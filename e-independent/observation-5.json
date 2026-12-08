@@ -1,0 +1,461 @@
+{
+  "session": "0655bc01-4873-4c76-8b8c-d7f644fba5a2",
+  "status": "active",
+  "run": 0,
+  "frame": 700,
+  "labSeconds": 11.666666666666666,
+  "settings": {
+    "layout": "design",
+    "fps": 60,
+    "adaptiveGraphics": false
+  },
+  "realElapsedSeconds": 95.04900945199999,
+  "projectRevision": "f3bf08e89fcc4f77aa618ebe563e835469e61d3b92f7738f5857c017835e2732",
+  "heldKeys": [],
+  "heldPointers": [],
+  "observations": 6,
+  "screenshots": 2,
+  "screenshotBytes": 126184,
+  "pendingInputs": 0,
+  "errors": [],
+  "mode": "summary",
+  "observation": 5,
+  "scene": "win",
+  "sceneTime": 0.3833333333333337,
+  "gamePaused": false,
+  "debugPaused": false,
+  "camera": {
+    "x": 0,
+    "y": 0
+  },
+  "view": {
+    "width": 720,
+    "height": 1280
+  },
+  "graphicsLightened": false,
+  "variables": {
+    "flights": 1,
+    "delivered": 6
+  },
+  "variablesTruncated": false,
+  "entities": [],
+  "entityCount": 6,
+  "entitiesTruncated": true,
+  "absentInstances": [],
+  "debug": {
+    "recentRules": [
+      {
+        "scene": "route",
+        "rule": "fly",
+        "time": 3.133333333333325,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "out-of-flights",
+        "time": 3.2083333333333246,
+        "ran": false,
+        "count": 1,
+        "status": "condition-failed",
+        "triggerMatched": true,
+        "conditionPassed": false,
+        "actionsExecuted": false,
+        "otherwiseExecuted": false,
+        "reason": "otherwise"
+      },
+      {
+        "scene": "route",
+        "rule": "deliver",
+        "time": 3.2333333333333245,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "out-of-flights",
+        "time": 3.708333333333323,
+        "ran": false,
+        "count": 5,
+        "status": "condition-failed",
+        "triggerMatched": true,
+        "conditionPassed": false,
+        "actionsExecuted": false,
+        "otherwiseExecuted": false,
+        "reason": "otherwise"
+      },
+      {
+        "scene": "route",
+        "rule": "fly",
+        "time": 3.799999999999989,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "out-of-flights",
+        "time": 4.408333333333342,
+        "ran": false,
+        "count": 7,
+        "status": "condition-failed",
+        "triggerMatched": true,
+        "conditionPassed": false,
+        "actionsExecuted": false,
+        "otherwiseExecuted": false,
+        "reason": "otherwise"
+      },
+      {
+        "scene": "route",
+        "rule": "fly",
+        "time": 4.466666666666678,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "out-of-flights",
+        "time": 4.508333333333347,
+        "ran": false,
+        "count": 1,
+        "status": "condition-failed",
+        "triggerMatched": true,
+        "conditionPassed": false,
+        "actionsExecuted": false,
+        "otherwiseExecuted": false,
+        "reason": "otherwise"
+      },
+      {
+        "scene": "route",
+        "rule": "deliver",
+        "time": 4.525000000000015,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "win",
+        "time": 4.525000000000015,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      },
+      {
+        "scene": "route",
+        "rule": "out-of-flights",
+        "time": 4.808333333333362,
+        "ran": false,
+        "count": 3,
+        "status": "condition-failed",
+        "triggerMatched": true,
+        "conditionPassed": false,
+        "actionsExecuted": false,
+        "otherwiseExecuted": false,
+        "reason": "otherwise"
+      },
+      {
+        "scene": "win",
+        "rule": "win-sound",
+        "time": 0.008333333333333333,
+        "ran": true,
+        "count": 1,
+        "status": "actions-executed",
+        "triggerMatched": true,
+        "conditionPassed": true,
+        "actionsExecuted": true,
+        "otherwiseExecuted": false,
+        "reason": "then"
+      }
+    ],
+    "dialogue": null
+  },
+  "rules": {
+    "rules": [
+      {
+        "rule": "blocked",
+        "evaluated": 1234,
+        "matched": 7,
+        "conditionPassed": 7,
+        "conditionFailed": 0,
+        "actionsExecuted": 14,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1234,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "cancel",
+        "evaluated": 1234,
+        "matched": 1,
+        "conditionPassed": 1,
+        "conditionFailed": 0,
+        "actionsExecuted": 1,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1233,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "deliver",
+        "evaluated": 1234,
+        "matched": 6,
+        "conditionPassed": 6,
+        "conditionFailed": 0,
+        "actionsExecuted": 24,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1234,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "fly",
+        "evaluated": 1234,
+        "matched": 13,
+        "conditionPassed": 13,
+        "conditionFailed": 0,
+        "actionsExecuted": 78,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1221,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "out-of-flights",
+        "evaluated": 1234,
+        "matched": 102,
+        "conditionPassed": 1,
+        "conditionFailed": 101,
+        "actionsExecuted": 1,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1132,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "retry-tap",
+        "evaluated": 1234,
+        "matched": 0,
+        "conditionPassed": 0,
+        "conditionFailed": 0,
+        "actionsExecuted": 0,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1234,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "win",
+        "evaluated": 1234,
+        "matched": 1,
+        "conditionPassed": 1,
+        "conditionFailed": 0,
+        "actionsExecuted": 2,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 1233,
+        "blocked": 0,
+        "last": "actionsExecuted",
+        "time": 4.875000000000032
+      },
+      {
+        "rule": "try-again-tap",
+        "evaluated": 71,
+        "matched": 1,
+        "conditionPassed": 1,
+        "conditionFailed": 0,
+        "actionsExecuted": 2,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 70,
+        "blocked": 0,
+        "last": "actionsExecuted",
+        "time": 0.591666666666667
+      },
+      {
+        "rule": "play-tap",
+        "evaluated": 49,
+        "matched": 1,
+        "conditionPassed": 1,
+        "conditionFailed": 0,
+        "actionsExecuted": 2,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 48,
+        "blocked": 0,
+        "last": "actionsExecuted",
+        "time": 0.40833333333333377
+      },
+      {
+        "rule": "again-tap",
+        "evaluated": 46,
+        "matched": 0,
+        "conditionPassed": 0,
+        "conditionFailed": 0,
+        "actionsExecuted": 0,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 46,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 0.3833333333333337
+      },
+      {
+        "rule": "win-sound",
+        "evaluated": 46,
+        "matched": 1,
+        "conditionPassed": 1,
+        "conditionFailed": 0,
+        "actionsExecuted": 1,
+        "otherwiseExecuted": 0,
+        "subEvaluated": 0,
+        "skipped": 45,
+        "blocked": 0,
+        "last": "trigger did not match",
+        "time": 0.3833333333333337
+      }
+    ],
+    "tracked": 11,
+    "truncated": false,
+    "overflow": 0
+  },
+  "gameplay": {
+    "damageAttempts": 0,
+    "confirmedDamage": 0,
+    "playerDamageEvents": 0,
+    "playerDamage": 0,
+    "idleSeconds": 10.28333333333339,
+    "sampledSeconds": 10.28333333333339,
+    "density": {
+      "radius": 160,
+      "enemies": 0,
+      "peak": 0,
+      "time": 5.341666666666722,
+      "truncated": false
+    },
+    "recent": [
+      {
+        "kind": "target",
+        "policy": "rejected",
+        "reason": "no exact/padded eligible hit",
+        "time": 2.2666666666666613
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 2.2666666666666613
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 2.2666666666666613
+      },
+      {
+        "kind": "target",
+        "policy": "rejected",
+        "reason": "no exact/padded eligible hit",
+        "time": 2.9333333333333256
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 2.9333333333333256
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 2.9333333333333256
+      },
+      {
+        "kind": "target",
+        "policy": "rejected",
+        "reason": "no exact/padded eligible hit",
+        "time": 3.59999999999999
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 3.59999999999999
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 3.59999999999999
+      },
+      {
+        "kind": "target",
+        "policy": "rejected",
+        "reason": "no exact/padded eligible hit",
+        "time": 4.266666666666668
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 4.266666666666668
+      },
+      {
+        "kind": "target",
+        "policy": "exact/padded",
+        "target": 44,
+        "time": 4.266666666666668
+      }
+    ],
+    "hitAttempts": 6,
+    "hitCallbacks": 13,
+    "scope": "Declared damage actions, swept hits, player movement and enemy-tag density; not a fun/quality score."
+  },
+  "absent": [],
+  "payloadBytes": 7574
+}

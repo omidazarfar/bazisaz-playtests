@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "operation": "advance",
+      "frames": 24
+    },
+    {
+      "operation": "advance",
+      "frames": 1,
+      "inputs": [
+        {
+          "frame": 24,
+          "type": "tap",
+          "x": 185,
+          "y": 395
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 1,
+      "inputs": [
+        {
+          "frame": 25,
+          "type": "tap",
+          "x": 510,
+          "y": 395
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 1,
+      "inputs": [
+        {
+          "frame": 26,
+          "type": "tap",
+          "x": 225,
+          "y": 700
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "state",
+      "entityIds": [],
+      "variables": [
+        "exact",
+        "padded",
+        "selected"
+      ],
+      "diagnostics": []
+    },
+    {
+      "operation": "assert",
+      "path": "variables.exact",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "operation": "assert",
+      "path": "variables.padded",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "operation": "assert",
+      "path": "variables.selected",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "operation": "advance",
+      "frames": 1,
+      "inputs": [
+        {
+          "frame": 27,
+          "type": "tap",
+          "x": 592,
+          "y": 212
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 24
+    },
+    {
+      "operation": "advance",
+      "frames": 18,
+      "inputs": [
+        {
+          "frame": 52,
+          "type": "tap",
+          "x": 200,
+          "y": 1032
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 10,
+      "inputs": [
+        {
+          "frame": 70,
+          "type": "tap",
+          "x": 520,
+          "y": 1032
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "state",
+      "entityIds": [
+        "dasher"
+      ],
+      "fields": [
+        "x"
+      ],
+      "variables": [
+        "bulletHits",
+        "dashHits",
+        "stops"
+      ],
+      "diagnostics": [
+        "collision"
+      ]
+    },
+    {
+      "operation": "assert",
+      "path": "variables.bulletHits",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "operation": "assert",
+      "path": "variables.dashHits",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "operation": "assert",
+      "path": "variables.stops",
+      "op": "eq",
+      "value": 2
+    },
+    {
+      "operation": "assert",
+      "path": "entities.0.x",
+      "op": "gte",
+      "value": 409
+    },
+    {
+      "operation": "assert",
+      "path": "entities.0.x",
+      "op": "lte",
+      "value": 410
+    },
+    {
+      "operation": "observe",
+      "mode": "screenshot",
+      "entityIds": [
+        "behind-target",
+        "dash-target2"
+      ],
+      "fields": [
+        "health"
+      ],
+      "diagnostics": []
+    },
+    {
+      "operation": "assert",
+      "path": "entities.0.health",
+      "op": "eq",
+      "value": 100
+    },
+    {
+      "operation": "assert",
+      "path": "entities.1.health",
+      "op": "eq",
+      "value": 100
+    },
+    {
+      "operation": "close"
+    }
+  ]
+}

@@ -1,0 +1,2097 @@
+{
+  "formatVersion": 3,
+  "meta": {
+    "name": "Touch & Collision Lab",
+    "orientation": "portrait",
+    "width": 720,
+    "height": 1280,
+    "background": "#101820",
+    "fontFamily": "Fredoka",
+    "transition": "none",
+    "vfx": "clean",
+    "feedback": "minimal"
+  },
+  "app": {
+    "appId": "com.example.encounter",
+    "versionCode": 1,
+    "versionName": "1.0",
+    "icon": null
+  },
+  "ads": {
+    "enabled": false,
+    "testMode": true,
+    "banner": false,
+    "appId": "",
+    "bannerId": "",
+    "interstitialId": "",
+    "rewardedId": ""
+  },
+  "sound": false,
+  "assets": {},
+  "lists": [],
+  "variables": [
+    {
+      "name": "exact",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "padded",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "selected",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "docked",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "swipes",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "duration",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "cancelled",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "bulletHits",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "dashHits",
+      "initial": 0,
+      "saved": false
+    },
+    {
+      "name": "stops",
+      "initial": 0,
+      "saved": false
+    }
+  ],
+  "startScene": "touch",
+  "scenes": [
+    {
+      "id": "touch",
+      "name": "TOUCH & TARGETS",
+      "width": 720,
+      "height": 1280,
+      "gravity": 0,
+      "background": "#101827",
+      "music": null,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "title",
+          "name": "title",
+          "x": 360,
+          "y": 30,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "TOUCH & TARGETS",
+            "color": "#dbeaff",
+            "size": 46,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "subtitle",
+          "name": "subtitle",
+          "x": 360,
+          "y": 100,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Try exact and forgiving targets",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "touch-tab",
+          "name": "touch-tab",
+          "x": 24,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "touch-tab-label",
+          "name": "touch-tab-label",
+          "x": 128,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "TOUCH",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "gesture-tab",
+          "name": "gesture-tab",
+          "x": 256,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "gesture-tab-label",
+          "name": "gesture-tab-label",
+          "x": 360,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "GESTURES",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "collision-tab",
+          "name": "collision-tab",
+          "x": 488,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "collision-tab-label",
+          "name": "collision-tab-label",
+          "x": 592,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "COLLISION",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "reset",
+          "name": "reset",
+          "x": 250,
+          "y": 1170,
+          "width": 220,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "reset-label",
+          "name": "reset-label",
+          "x": 360,
+          "y": 1190,
+          "width": 220,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "RESET",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "exact-title",
+          "name": "exact-title",
+          "x": 185,
+          "y": 285,
+          "width": 270,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "EXACT",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "padded-title",
+          "name": "padded-title",
+          "x": 535,
+          "y": 285,
+          "width": 270,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "PADDED",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "exact",
+          "name": "exact",
+          "x": 175,
+          "y": 385,
+          "width": 20,
+          "height": 20,
+          "visual": {
+            "kind": "rect",
+            "color": "#ffbe66"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "padded",
+          "name": "padded",
+          "x": 525,
+          "y": 385,
+          "width": 20,
+          "height": 20,
+          "visual": {
+            "kind": "rect",
+            "color": "#7dffb1"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "touch": {
+            "minSize": 44,
+            "padding": 4
+          }
+        },
+        {
+          "id": "counts",
+          "name": "counts",
+          "x": 360,
+          "y": 460,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Exact {exact}   Padded {padded}",
+            "color": "#dbeaff",
+            "size": 36,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "select-title",
+          "name": "select-title",
+          "x": 360,
+          "y": 580,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Tap near a dot: nearest lights up",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "dot0",
+          "name": "dot0",
+          "x": 250,
+          "y": 690,
+          "width": 20,
+          "height": 20,
+          "visual": {
+            "kind": "rect",
+            "color": "#ffc66d"
+          },
+          "tags": [
+            "selectable"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "dot1",
+          "name": "dot1",
+          "x": 330,
+          "y": 690,
+          "width": 20,
+          "height": 20,
+          "visual": {
+            "kind": "rect",
+            "color": "#ff8ac6"
+          },
+          "tags": [
+            "selectable"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "dot2",
+          "name": "dot2",
+          "x": 410,
+          "y": 690,
+          "width": 20,
+          "height": 20,
+          "visual": {
+            "kind": "rect",
+            "color": "#a8a0ff"
+          },
+          "tags": [
+            "selectable"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "selected",
+          "name": "selected",
+          "x": 360,
+          "y": 770,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Nearby selections: {selected}",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "move-title",
+          "name": "move-title",
+          "x": 360,
+          "y": 890,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Blank tap: move the blue courier",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "courier",
+          "name": "courier",
+          "x": 344,
+          "y": 1000,
+          "width": 32,
+          "height": 32,
+          "visual": {
+            "kind": "rect",
+            "color": "#64d8ff"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "touch-note",
+          "name": "touch-note",
+          "x": 360,
+          "y": 1090,
+          "width": 640,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Touch padding changes no collision shape",
+            "color": "#dbeaff",
+            "size": 28,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "touch-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "touch-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "touch"
+            }
+          ]
+        },
+        {
+          "id": "gesture-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "gesture-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "gesture"
+            }
+          ]
+        },
+        {
+          "id": "collision-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "collision-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "collision"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "reset"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "touch"
+            }
+          ]
+        },
+        {
+          "id": "exact-hit",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "exact"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "exact",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "flash",
+              "target": "first",
+              "color": "#ffffff",
+              "seconds": 0.2
+            }
+          ]
+        },
+        {
+          "id": "padded-hit",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "padded"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "padded",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "flash",
+              "target": "first",
+              "color": "#ffffff",
+              "seconds": 0.2
+            }
+          ]
+        },
+        {
+          "id": "nearby",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "tag",
+              "tag": "selectable"
+            },
+            "assist": 32
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "selected",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "flash",
+              "target": "first",
+              "color": "#ffffff",
+              "seconds": 0.4
+            },
+            {
+              "type": "vfx",
+              "effect": "spark",
+              "at": "first"
+            }
+          ]
+        },
+        {
+          "id": "move-to-tap",
+          "when": {
+            "type": "tap"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "glide",
+              "target": {
+                "by": "id",
+                "id": "courier"
+              },
+              "x": {
+                "formula": "tap.x-16"
+              },
+              "y": {
+                "formula": "tap.y-16"
+              },
+              "seconds": 0.15,
+              "ease": "out"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gesture",
+      "name": "GESTURE PLAYGROUND",
+      "width": 720,
+      "height": 1280,
+      "gravity": 0,
+      "background": "#101827",
+      "music": null,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "title",
+          "name": "title",
+          "x": 360,
+          "y": 30,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "GESTURE PLAYGROUND",
+            "color": "#dbeaff",
+            "size": 46,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "subtitle",
+          "name": "subtitle",
+          "x": 360,
+          "y": 100,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Drag • swipe • hold and release",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "touch-tab",
+          "name": "touch-tab",
+          "x": 24,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "touch-tab-label",
+          "name": "touch-tab-label",
+          "x": 128,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "TOUCH",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "gesture-tab",
+          "name": "gesture-tab",
+          "x": 256,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "gesture-tab-label",
+          "name": "gesture-tab-label",
+          "x": 360,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "GESTURES",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "collision-tab",
+          "name": "collision-tab",
+          "x": 488,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "collision-tab-label",
+          "name": "collision-tab-label",
+          "x": 592,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "COLLISION",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "reset",
+          "name": "reset",
+          "x": 250,
+          "y": 1170,
+          "width": 220,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "reset-label",
+          "name": "reset-label",
+          "x": 360,
+          "y": 1190,
+          "width": 220,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "RESET",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "drag-title",
+          "name": "drag-title",
+          "x": 360,
+          "y": 290,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Drag the blue block into the green dock",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "piece",
+          "name": "piece",
+          "x": 130,
+          "y": 400,
+          "width": 64,
+          "height": 64,
+          "visual": {
+            "kind": "rect",
+            "color": "#64d8ff"
+          },
+          "tags": [
+            "piece"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "draggable"
+            }
+          ],
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "dock",
+          "name": "dock",
+          "x": 470,
+          "y": 385,
+          "width": 100,
+          "height": 100,
+          "visual": {
+            "kind": "rect",
+            "color": "#265443"
+          },
+          "tags": [
+            "dock"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "docked",
+          "name": "docked",
+          "x": 360,
+          "y": 515,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Dock entries: {docked}",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "swipe-title",
+          "name": "swipe-title",
+          "x": 360,
+          "y": 640,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Swipe right in this open space",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "swipes",
+          "name": "swipes",
+          "x": 360,
+          "y": 720,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Swipes: {swipes}",
+            "color": "#dbeaff",
+            "size": 36,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "charge",
+          "name": "charge",
+          "x": 220,
+          "y": 870,
+          "width": 280,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#61476e"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "charge-label",
+          "name": "charge-label",
+          "x": 360,
+          "y": 890,
+          "width": 280,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "HOLD / RELEASE",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "charge-time",
+          "name": "charge-time",
+          "x": 360,
+          "y": 990,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Held seconds: {duration}",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "gesture-note",
+          "name": "gesture-note",
+          "x": 360,
+          "y": 1080,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Release may finish outside the button",
+            "color": "#dbeaff",
+            "size": 28,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [],
+      "rules": [
+        {
+          "id": "touch-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "touch-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "touch"
+            }
+          ]
+        },
+        {
+          "id": "gesture-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "gesture-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "gesture"
+            }
+          ]
+        },
+        {
+          "id": "collision-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "collision-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "collision"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "reset"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "gesture"
+            }
+          ]
+        },
+        {
+          "id": "dock-enter",
+          "when": {
+            "type": "touch",
+            "a": {
+              "by": "tag",
+              "tag": "piece"
+            },
+            "b": {
+              "by": "tag",
+              "tag": "dock"
+            },
+            "phase": "enter"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "docked",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "vfx",
+              "effect": "reward",
+              "at": {
+                "by": "id",
+                "id": "piece"
+              }
+            }
+          ]
+        },
+        {
+          "id": "swipe-right",
+          "when": {
+            "type": "swipe",
+            "direction": "right"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "swipes",
+              "amount": 1,
+              "op": "add"
+            }
+          ]
+        },
+        {
+          "id": "charge-up",
+          "when": {
+            "type": "pointer",
+            "phase": "up",
+            "target": {
+              "by": "id",
+              "id": "charge"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "duration",
+              "amount": {
+                "formula": "round(pointer.duration*100)/100"
+              },
+              "op": "set"
+            },
+            {
+              "type": "flash",
+              "target": "first",
+              "color": "#a9ffd0",
+              "seconds": 0.3
+            }
+          ]
+        },
+        {
+          "id": "charge-cancel",
+          "when": {
+            "type": "pointer",
+            "phase": "cancel",
+            "target": {
+              "by": "id",
+              "id": "charge"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "cancelled",
+              "amount": 1,
+              "op": "add"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collision",
+      "name": "FAST MOVEMENT",
+      "width": 720,
+      "height": 1280,
+      "gravity": 0,
+      "background": "#101827",
+      "music": null,
+      "sky": "none",
+      "objects": [
+        {
+          "id": "title",
+          "name": "title",
+          "x": 360,
+          "y": 30,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "FAST MOVEMENT",
+            "color": "#dbeaff",
+            "size": 46,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "subtitle",
+          "name": "subtitle",
+          "x": 360,
+          "y": 100,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Real hits; walls block the path",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "touch-tab",
+          "name": "touch-tab",
+          "x": 24,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "touch-tab-label",
+          "name": "touch-tab-label",
+          "x": 128,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "TOUCH",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "gesture-tab",
+          "name": "gesture-tab",
+          "x": 256,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "gesture-tab-label",
+          "name": "gesture-tab-label",
+          "x": 360,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "GESTURES",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "collision-tab",
+          "name": "collision-tab",
+          "x": 488,
+          "y": 170,
+          "width": 208,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "collision-tab-label",
+          "name": "collision-tab-label",
+          "x": 592,
+          "y": 190,
+          "width": 208,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "COLLISION",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "reset",
+          "name": "reset",
+          "x": 250,
+          "y": 1170,
+          "width": 220,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "reset-label",
+          "name": "reset-label",
+          "x": 360,
+          "y": 1190,
+          "width": 220,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "RESET",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "projectile-title",
+          "name": "projectile-title",
+          "x": 360,
+          "y": 285,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "2000-unit/s projectile vs a thin wall",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "muzzle",
+          "name": "muzzle",
+          "x": 70,
+          "y": 405,
+          "width": 16,
+          "height": 16,
+          "visual": {
+            "kind": "rect",
+            "color": "#ffbe66"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "wall-top",
+          "name": "wall-top",
+          "x": 360,
+          "y": 350,
+          "width": 20,
+          "height": 160,
+          "visual": {
+            "kind": "rect",
+            "color": "#8496b0"
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "front-target",
+          "name": "front-target",
+          "x": 245,
+          "y": 405,
+          "width": 24,
+          "height": 24,
+          "visual": {
+            "kind": "rect",
+            "color": "#7dffb1"
+          },
+          "tags": [
+            "bullet-target"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 100
+        },
+        {
+          "id": "behind-target",
+          "name": "behind-target",
+          "x": 525,
+          "y": 405,
+          "width": 24,
+          "height": 24,
+          "visual": {
+            "kind": "rect",
+            "color": "#ff8ac6"
+          },
+          "tags": [
+            "bullet-target"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 100
+        },
+        {
+          "id": "projectile-count",
+          "name": "projectile-count",
+          "x": 360,
+          "y": 530,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Projectile hits: {bulletHits}",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "dash-title",
+          "name": "dash-title",
+          "x": 360,
+          "y": 635,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Dash crosses two targets, then stops",
+            "color": "#dbeaff",
+            "size": 30,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "dasher",
+          "name": "dasher",
+          "x": 80,
+          "y": 745,
+          "width": 40,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#64d8ff"
+          },
+          "tags": [
+            "player"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "dash-wall",
+          "name": "dash-wall",
+          "x": 450,
+          "y": 695,
+          "width": 20,
+          "height": 160,
+          "visual": {
+            "kind": "rect",
+            "color": "#8496b0"
+          },
+          "tags": [
+            "wall"
+          ],
+          "visible": true,
+          "behaviors": []
+        },
+        {
+          "id": "dash-target0",
+          "name": "dash-target0",
+          "x": 230,
+          "y": 745,
+          "width": 24,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#7dffb1"
+          },
+          "tags": [
+            "dash-target"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 100
+        },
+        {
+          "id": "dash-target1",
+          "name": "dash-target1",
+          "x": 320,
+          "y": 745,
+          "width": 24,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#7dffb1"
+          },
+          "tags": [
+            "dash-target"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 100
+        },
+        {
+          "id": "dash-target2",
+          "name": "dash-target2",
+          "x": 560,
+          "y": 745,
+          "width": 24,
+          "height": 40,
+          "visual": {
+            "kind": "rect",
+            "color": "#ff8ac6"
+          },
+          "tags": [
+            "dash-target"
+          ],
+          "visible": true,
+          "behaviors": [],
+          "health": 100
+        },
+        {
+          "id": "dash-count",
+          "name": "dash-count",
+          "x": 360,
+          "y": 875,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "Dash hits: {dashHits}   Stops: {stops}",
+            "color": "#dbeaff",
+            "size": 34,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "fire",
+          "name": "fire",
+          "x": 70,
+          "y": 990,
+          "width": 260,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "fire-label",
+          "name": "fire-label",
+          "x": 200,
+          "y": 1010,
+          "width": 260,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "FIRE",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "dash",
+          "name": "dash",
+          "x": 390,
+          "y": 990,
+          "width": 260,
+          "height": 84,
+          "visual": {
+            "kind": "rect",
+            "color": "#254b70"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true,
+          "touch": {
+            "padding": 4
+          }
+        },
+        {
+          "id": "dash-label",
+          "name": "dash-label",
+          "x": 520,
+          "y": 1010,
+          "width": 260,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "DASH",
+            "color": "#dbeaff",
+            "size": 32,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        },
+        {
+          "id": "collision-note",
+          "name": "collision-note",
+          "x": 360,
+          "y": 1100,
+          "width": 660,
+          "height": 70,
+          "visual": {
+            "kind": "text",
+            "text": "One hit per target per motion",
+            "color": "#dbeaff",
+            "size": 28,
+            "align": "center",
+            "outline": "#101827"
+          },
+          "tags": [],
+          "visible": true,
+          "behaviors": [],
+          "fixed": true
+        }
+      ],
+      "prefabs": [
+        {
+          "id": "projectile",
+          "name": "projectile",
+          "x": 0,
+          "y": 0,
+          "width": 12,
+          "height": 12,
+          "visual": {
+            "kind": "rect",
+            "color": "#ffbe66"
+          },
+          "tags": [
+            "projectile"
+          ],
+          "visible": true,
+          "behaviors": [
+            {
+              "type": "mover",
+              "vx": 2000,
+              "vy": 0,
+              "speedVariable": "",
+              "atEdge": "nothing",
+              "sweep": {
+                "blockTag": "wall",
+                "hitTag": "bullet-target",
+                "pierce": true,
+                "onHit": "bullet-hit",
+                "onBlock": "blocked"
+              }
+            }
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "touch-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "touch-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "touch"
+            }
+          ]
+        },
+        {
+          "id": "gesture-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "gesture-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "gesture"
+            }
+          ]
+        },
+        {
+          "id": "collision-nav",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "collision-tab"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "goToScene",
+              "scene": "collision"
+            }
+          ]
+        },
+        {
+          "id": "reset",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "reset"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "resetVariables"
+            },
+            {
+              "type": "goToScene",
+              "scene": "collision"
+            }
+          ]
+        },
+        {
+          "id": "fire",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "fire"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "destroy",
+              "target": {
+                "by": "tag",
+                "tag": "projectile"
+              }
+            },
+            {
+              "type": "spawn",
+              "prefab": "projectile",
+              "at": {
+                "by": "id",
+                "id": "muzzle"
+              }
+            }
+          ]
+        },
+        {
+          "id": "dash",
+          "when": {
+            "type": "tapObject",
+            "target": {
+              "by": "id",
+              "id": "dash"
+            }
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "moveTo",
+              "target": {
+                "by": "id",
+                "id": "dasher"
+              },
+              "x": 80,
+              "y": 745
+            },
+            {
+              "type": "glide",
+              "target": {
+                "by": "id",
+                "id": "dasher"
+              },
+              "x": 650,
+              "y": 745,
+              "seconds": 0.07,
+              "ease": "linear",
+              "sweep": {
+                "blockTag": "wall",
+                "hitTag": "dash-target",
+                "pierce": true,
+                "onHit": "dash-hit",
+                "onBlock": "blocked"
+              }
+            },
+            {
+              "type": "vfx",
+              "effect": "blink",
+              "at": {
+                "by": "id",
+                "id": "dasher"
+              }
+            }
+          ]
+        },
+        {
+          "id": "bullet-hit",
+          "when": {
+            "type": "called",
+            "name": "bullet-hit"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "bulletHits",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "damage",
+              "target": "second",
+              "amount": 1
+            },
+            {
+              "type": "flash",
+              "target": "second",
+              "color": "#ffffff",
+              "seconds": 0.3
+            },
+            {
+              "type": "vfx",
+              "effect": "hit",
+              "at": "second"
+            }
+          ]
+        },
+        {
+          "id": "dash-hit",
+          "when": {
+            "type": "called",
+            "name": "dash-hit"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "dashHits",
+              "amount": 1,
+              "op": "add"
+            },
+            {
+              "type": "damage",
+              "target": "second",
+              "amount": 1
+            },
+            {
+              "type": "flash",
+              "target": "second",
+              "color": "#ffffff",
+              "seconds": 0.3
+            },
+            {
+              "type": "vfx",
+              "effect": "hit",
+              "at": "second"
+            }
+          ]
+        },
+        {
+          "id": "blocked",
+          "when": {
+            "type": "called",
+            "name": "blocked"
+          },
+          "condition": null,
+          "then": [
+            {
+              "type": "setVariable",
+              "name": "stops",
+              "amount": 1,
+              "op": "add"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

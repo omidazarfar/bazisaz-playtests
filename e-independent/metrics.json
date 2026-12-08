@@ -1,0 +1,65 @@
+{
+  "cliLaunches": {
+    "help": 1,
+    "preflight": 1,
+    "new_blank": 1,
+    "check_restricted": 2,
+    "playtest": 1
+  },
+  "labOperationsIncludingImplicitStart": 18,
+  "successfulObservations": 6,
+  "rejectedObservations": 2,
+  "normalizedInputs": 162,
+  "frames": 700,
+  "runs": 1,
+  "screenshots": 2,
+  "screenshotBytes": 126184,
+  "observationPayloadBytes": [
+    3478,
+    1332,
+    826,
+    2136,
+    1401,
+    7574
+  ],
+  "observationHistoryBytes": 16747,
+  "recordingFileBytes": 68405,
+  "projectFileBytes": 28439,
+  "savedCliOutputBytes": {
+    "check-1.txt": 298,
+    "preflight.txt": 152,
+    "cli-help.txt": 4056,
+    "check-2.txt": 314,
+    "new.txt": 83
+  },
+  "trialProjectRevision": "f3bf08e89fcc4f77aa618ebe563e835469e61d3b92f7738f5857c017835e2732",
+  "trialProjectFile": "project-trial.json",
+  "presentationRepair": {
+    "projectRevision": "f220df39aa0429c54ec95685aeea504e4f815d50a178878d84efed71185b4435",
+    "projectFileBytes": 28419,
+    "changedObjects": [
+      {
+        "id": "play-label",
+        "oldOutline": "#142637",
+        "newOutline": null
+      },
+      {
+        "id": "retry-label",
+        "oldOutline": "#142637",
+        "newOutline": null
+      },
+      {
+        "id": "again-label",
+        "oldOutline": "#142637",
+        "newOutline": null
+      },
+      {
+        "id": "try-again-label",
+        "oldOutline": "#142637",
+        "newOutline": null
+      }
+    ],
+    "scope": "Only button-label visual.outline changed from #142637 to null. No gameplay/input/collision changes. Parent will validate and re-export; no new trial/browser performed.",
+    "parentVerification": "Strict-valid; exact four visual-only leaves; official standalone export/visitor passed and parent viewed corrected label; no second gameplay trial."
+  }
+}
