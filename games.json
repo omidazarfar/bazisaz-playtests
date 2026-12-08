@@ -1,5 +1,49 @@
 [
  {
+  "slug": "ember-blink",
+  "title": "Ember Blink — independent original",
+  "about": "Original independent-agent game preserved and exported on the corrected D engine; not a new independent game. Human re-evaluation pending. Draft review build.",
+  "orientation": "portrait",
+  "zip": "ember-blink-web.zip",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Export verification": "verification.json"
+  }
+ },
+ {
+  "slug": "vfx-showcase-final",
+  "title": "D Final — Contact and Warning Lab",
+  "about": "Focused previous/final slash and heavy slash comparison, live locked-direction warning, quiet alternative and cosmetic saturation. Human re-evaluation pending. Draft review build.",
+  "orientation": "portrait",
+  "zip": "vfx-showcase-final-web.zip",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Export verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-vfx-minimal-final",
+  "title": "BLINKSTRIKE — Minimal Final",
+  "about": "Same one-field neon-style comparison, rebuilt with useful actual-phase encounter defaults. Human re-evaluation pending. Draft review build.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-vfx-minimal-final-web.zip",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Export verification": "verification.json"
+  }
+ },
+ {
+  "slug": "blinkstrike-vfx-designed-final",
+  "title": "BLINKSTRIKE — Designed Final",
+  "about": "Contact slash and actual-phase warnings; original gameplay, art and audio preserved. Human re-evaluation pending. Draft review build.",
+  "orientation": "portrait",
+  "zip": "blinkstrike-vfx-designed-final-web.zip",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Export verification": "verification.json"
+  }
+ },
+ {
   "slug": "needle-run",
   "title": "Needle Run — Relay Crossing (original)",
   "about": "Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating: 3/100. Kept unchanged for comparison.",

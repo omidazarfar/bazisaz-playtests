@@ -1,0 +1,29 @@
+{
+  "game": "Ember Blink",
+  "slug": "ember-blink",
+  "build": {
+    "engineCommit": "10557c018f05f7a01c88628fb4c6acc82dc950ae",
+    "playerSha256": "30066d2e9d5279795061381c7aaf076b89ad0d09bb1e0402a77a9c01c1b84b17",
+    "editorSha256": "3aa19481828192480f5772b56741436c52cd2cb0368013400ab7933275662091"
+  },
+  "export": {
+    "htmlSha256": "d0420ee702e9aabce2c2e6330e07c7f96fe513e979b4e4dcb6cc89c062accfa2",
+    "zipSha256": "16b30b9cabb0aa8688fd589098126a80400a8a8333c349cd4ef7298e44351a46",
+    "bytes": {
+      "html": 1958478,
+      "zip": 1958596
+    },
+    "projectSha256": "13803d769ba6b017a0bd401b856f7d93ef7c5e0dde1d66d7e01d65dee4086218"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-08T14:45:13.696Z"
+}

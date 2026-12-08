@@ -1,0 +1,28 @@
+{
+  "game": "D Final — Contact and Warning Lab",
+  "slug": "vfx-showcase-final",
+  "build": {
+    "engineCommit": "10557c018f05f7a01c88628fb4c6acc82dc950ae",
+    "playerSha256": "30066d2e9d5279795061381c7aaf076b89ad0d09bb1e0402a77a9c01c1b84b17",
+    "editorSha256": "3aa19481828192480f5772b56741436c52cd2cb0368013400ab7933275662091"
+  },
+  "export": {
+    "htmlSha256": "80dbbc6a871cfab0fc6b8168115eb70b5da9ba7468daa8b9189458c9451336ae",
+    "zipSha256": "e209a1972c6228a959b01887da63a64889541a25c61836652116819c50672cef",
+    "bytes": {
+      "html": 1953620,
+      "zip": 1953738
+    },
+    "projectSha256": "0536b82088a1b2d720e98bc058593c89e20653146f9014299d2e2b8f17f48a81"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-08T14:43:53.832Z"
+}
