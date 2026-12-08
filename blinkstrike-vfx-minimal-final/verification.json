@@ -1,0 +1,29 @@
+{
+  "game": "BLINKSTRIKE — Minimal Final",
+  "slug": "blinkstrike-vfx-minimal-final",
+  "build": {
+    "engineCommit": "a47f65e3b85a88f41cb76c87317c0faf5e180f98",
+    "playerSha256": "d82f5268dd93284e6ea856db8af560cb7e93521fe6cb040c075e38dfc68b553d",
+    "editorSha256": "f075bc5b39bc2edec28732bba0decdfa12422f8b44b995b0936ec75aca3dfd31"
+  },
+  "export": {
+    "htmlSha256": "2e58dcdfa07e65499ac6becec351172b48b46cd0c512341c0c2ac4dce0d30b67",
+    "zipSha256": "24a65cd5c2fb66af198a15367db2278607c092360b4a5a77661bbff6625b9610",
+    "bytes": {
+      "html": 6363366,
+      "zip": 6363484
+    },
+    "projectSha256": "e473f852f6d6b546b80c5c0378b61385294a35604e573332e54f5a631e317ad6"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-07T21:22:07.452Z"
+}

@@ -1,0 +1,29 @@
+{
+  "game": "BLINKSTRIKE — Designed Final",
+  "slug": "blinkstrike-vfx-designed-final",
+  "build": {
+    "engineCommit": "a47f65e3b85a88f41cb76c87317c0faf5e180f98",
+    "playerSha256": "d82f5268dd93284e6ea856db8af560cb7e93521fe6cb040c075e38dfc68b553d",
+    "editorSha256": "f075bc5b39bc2edec28732bba0decdfa12422f8b44b995b0936ec75aca3dfd31"
+  },
+  "export": {
+    "htmlSha256": "f74086b2f404e632dd8f95ac6c5d5a41f5e12d90b9d485f947ed714ba85145ba",
+    "zipSha256": "7057e6d67f371759d1c169bbee1ab1a0309fd05a94a07b82a5c163c41fed7274",
+    "bytes": {
+      "html": 6366262,
+      "zip": 6366380
+    },
+    "projectSha256": "62c0f284fd754db26d7674c1e3657a6ebdd60eeadf7e04317498e3c2e49b5054"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene arena",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-07T21:20:42.176Z"
+}
