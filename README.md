@@ -77,4 +77,4 @@ checked by `blinkstrike-vfx/compare-vfx.mjs` (only visual effects differ); the s
 
 ## D-Final draft review builds
 
-New directories `blinkstrike-vfx-designed-final/`, `blinkstrike-vfx-minimal-final/`, `vfx-showcase-final/`, `ember-blink/` preserve all historical exports. Engine a47f65e; official export verification is beside every build. These are draft PR artifacts; no new public deployment or human scores are claimed. See each README for controls and the seven-question owner checklist.
+New directories `blinkstrike-vfx-designed-final/`, `blinkstrike-vfx-minimal-final/`, `vfx-showcase-final/`, `ember-blink/` preserve all historical exports. Engine10557c0 (runtime identical to6d16428); official export verification is beside every build. These are draft PR artifacts; no new public deployment or human scores are claimed. See each README for controls and the seven-question owner checklist.

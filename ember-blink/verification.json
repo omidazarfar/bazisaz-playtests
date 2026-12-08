@@ -2,16 +2,16 @@
   "game": "Ember Blink",
   "slug": "ember-blink",
   "build": {
-    "engineCommit": "a47f65e3b85a88f41cb76c87317c0faf5e180f98",
-    "playerSha256": "d82f5268dd93284e6ea856db8af560cb7e93521fe6cb040c075e38dfc68b553d",
-    "editorSha256": "f075bc5b39bc2edec28732bba0decdfa12422f8b44b995b0936ec75aca3dfd31"
+    "engineCommit": "10557c018f05f7a01c88628fb4c6acc82dc950ae",
+    "playerSha256": "30066d2e9d5279795061381c7aaf076b89ad0d09bb1e0402a77a9c01c1b84b17",
+    "editorSha256": "3aa19481828192480f5772b56741436c52cd2cb0368013400ab7933275662091"
   },
   "export": {
-    "htmlSha256": "6779a50ffefddd0f17c4eba1284e42222986c3e2b64464c5a9f55217ca7f6bb3",
-    "zipSha256": "44f4e01a7137a597d96c93cd5bc1dc6b6cbd4db4930fe92f935928ddc0437b20",
+    "htmlSha256": "d0420ee702e9aabce2c2e6330e07c7f96fe513e979b4e4dcb6cc89c062accfa2",
+    "zipSha256": "16b30b9cabb0aa8688fd589098126a80400a8a8333c349cd4ef7298e44351a46",
     "bytes": {
-      "html": 1958446,
-      "zip": 1958564
+      "html": 1958478,
+      "zip": 1958596
     },
     "projectSha256": "13803d769ba6b017a0bd401b856f7d93ef7c5e0dde1d66d7e01d65dee4086218"
   },
@@ -25,5 +25,5 @@
   ],
   "errors": [],
   "outsideRequests": [],
-  "testedAt": "2026-12-07T21:23:51.655Z"
+  "testedAt": "2026-12-08T14:45:13.696Z"
 }

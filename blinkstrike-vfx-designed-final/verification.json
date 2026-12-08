@@ -2,16 +2,16 @@
   "game": "BLINKSTRIKE — Designed Final",
   "slug": "blinkstrike-vfx-designed-final",
   "build": {
-    "engineCommit": "a47f65e3b85a88f41cb76c87317c0faf5e180f98",
-    "playerSha256": "d82f5268dd93284e6ea856db8af560cb7e93521fe6cb040c075e38dfc68b553d",
-    "editorSha256": "f075bc5b39bc2edec28732bba0decdfa12422f8b44b995b0936ec75aca3dfd31"
+    "engineCommit": "10557c018f05f7a01c88628fb4c6acc82dc950ae",
+    "playerSha256": "30066d2e9d5279795061381c7aaf076b89ad0d09bb1e0402a77a9c01c1b84b17",
+    "editorSha256": "3aa19481828192480f5772b56741436c52cd2cb0368013400ab7933275662091"
   },
   "export": {
-    "htmlSha256": "f74086b2f404e632dd8f95ac6c5d5a41f5e12d90b9d485f947ed714ba85145ba",
-    "zipSha256": "7057e6d67f371759d1c169bbee1ab1a0309fd05a94a07b82a5c163c41fed7274",
+    "htmlSha256": "1ee4fb553e5eeed30c5bf6cfd10b4a6537848011a579805f6675924e358c1fe3",
+    "zipSha256": "b938b266f56afc92c86cee8a245593b00502e1ece6ec32abd453b9696003dc59",
     "bytes": {
-      "html": 6366262,
-      "zip": 6366380
+      "html": 6366294,
+      "zip": 6366412
     },
     "projectSha256": "62c0f284fd754db26d7674c1e3657a6ebdd60eeadf7e04317498e3c2e49b5054"
   },
@@ -25,5 +25,5 @@
   ],
   "errors": [],
   "outsideRequests": [],
-  "testedAt": "2026-12-07T21:20:42.176Z"
+  "testedAt": "2026-12-08T14:42:06.014Z"
 }
