@@ -9,6 +9,7 @@ Official Bazisaz game benchmarks and playtests
 |---|---|
 | [needle-run](needle-run/) | Phase 1A benchmark, made by an agent before the Good-by-default milestone. Owner rating 3/100. Kept unchanged. |
 | [needle-run-improved](needle-run-improved/) | The same brief rebuilt with the Good-by-default capabilities. A demonstration by the agent that built them, not the independent experiment. |
+| [wispherd](wispherd/) | Independent original (2026-12-09): designed and built by an agent with Bazisaz tools only. Lead wisps home by lantern light. Not yet rated. |
 | [blinkstrike](blinkstrike/) | Independent game-making experiment: a one-thumb arena slasher made from a blank project with the official tools only. Owner rating 48/100 (audio 0/10). Kept unchanged. |
 | [blinkstrike-engine-a](blinkstrike-engine-a/) | The same game, design unchanged, on the engine of milestone 2 increment A (sound mix, boss music fix). Owner: audio 0/10, no difference heard. |
 | [blinkstrike-audio-designed](blinkstrike-audio-designed/) | The same game with **only its audio changed** (increment A2): recorded CC0 library sounds and music, neon-arcade profile, redesigned sound actions. Proven identical to engine-a apart from audio. Not yet listened to. |

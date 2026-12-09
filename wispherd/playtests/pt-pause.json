@@ -1,0 +1,13 @@
+{"version":1,"steps":[
+ {"operation":"advance","frames":60,"inputs":[{"frame":30,"type":"tap","x":360,"y":890}]},
+ {"operation":"advance","frames":60},
+ {"operation":"observe","mode":"state","variables":["oil"],"diagnostics":["onboarding"]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":130,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":190,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":250,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"advance","frames":30,"inputs":[{"frame":300,"type":"tap","x":644,"y":76}]},
+ {"operation":"observe","mode":"screenshot","variables":["oil"]},
+ {"operation":"advance","frames":120},
+ {"operation":"observe","mode":"state","variables":["oil"]},
+ {"operation":"close"}
+]}
