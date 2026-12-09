@@ -1,0 +1,12 @@
+{"version":1,"steps":[
+ {"operation":"advance","frames":30},
+ {"operation":"advance","frames":60,"inputs":[{"frame":30,"type":"tap","x":360,"y":890}]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":100,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"observe","mode":"state","diagnostics":["onboarding"],"variables":["oil"]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":160,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"advance","frames":60,"inputs":[{"frame":220,"type":"hold","code":"Space","frames":2}]},
+ {"operation":"observe","mode":"screenshot","variables":["oil","delivered","score","hearts"]},
+ {"operation":"advance","frames":50,"inputs":[{"frame":270,"type":"hold","code":"ArrowUp","frames":50}]},
+ {"operation":"observe","mode":"screenshot","tags":["wisp","player","shadow"],"fields":["x","y"],"variables":["oil","delivered","score","hearts"]},
+ {"operation":"close"}
+]}

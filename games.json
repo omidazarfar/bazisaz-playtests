@@ -1,5 +1,16 @@
 [
  {
+  "slug": "wispherd",
+  "title": "Wispherd — independent original",
+  "about": "Original game designed and built by an independent agent with Bazisaz tools only (no code). Lead lost wisps home by lantern light across three nights. Human rating pending.",
+  "orientation": "portrait",
+  "zip": "wispherd-web.zip",
+  "links": {
+   "How to play and findings": "README.md",
+   "Export verification": "verification.json"
+  }
+ },
+ {
   "slug": "ember-blink",
   "title": "Ember Blink — independent original",
   "about": "Original independent-agent game preserved and exported on the corrected D engine; not a new independent game. Human re-evaluation pending. Draft review build.",

@@ -1,0 +1,7 @@
+{"version":1,"steps":[
+ {"operation":"advance","frames":30},
+ {"operation":"observe","mode":"screenshot"},
+ {"operation":"advance","frames":60,"inputs":[{"frame":30,"type":"tap","x":360,"y":890}]},
+ {"operation":"observe","mode":"screenshot","variables":["score","oil","delivered","hearts"]},
+ {"operation":"close"}
+]}

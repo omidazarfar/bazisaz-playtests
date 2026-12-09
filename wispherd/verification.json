@@ -1,0 +1,29 @@
+{
+  "game": "Wispherd",
+  "slug": "wispherd",
+  "build": {
+    "engineCommit": "7a55273ec8cf497ddc4de34a1f9226bfe61a871a",
+    "playerSha256": "960311348be0b9bb1edca77b85e451442957c2af9f0f7dfb61b204c261a1a367",
+    "editorSha256": "8c44ee0d8df289267764c7892f211aa0d101fa3ccf0ea5f28ef802d85fb1b074"
+  },
+  "export": {
+    "htmlSha256": "563426ee4cd0672013c47cf8d50184c8c6c9969ae7a1db2ea356aab4afbfe573",
+    "zipSha256": "b58cb4bcfb506b565ee6662bf5d9a4e6e900420e336e1b5ed920b0199b59dcdf",
+    "bytes": {
+      "html": 6686448,
+      "zip": 6686566
+    },
+    "projectSha256": "dfa6f35f82f9ed28a4a4f09874f0729e272139c5b5fc1965e868d738bd9d4304"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "pressing Enter starts scene night-1",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-09T16:21:38.177Z"
+}
