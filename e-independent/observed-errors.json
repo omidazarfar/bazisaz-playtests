@@ -1,0 +1,33 @@
+{
+  "validation": "It cannot run:\n  - scene \"win\" (\"All Delivered\"): rule \"win-sound\", then[0]: action feedback has no \"target\", which it needs. Its fields: event (required), target (required), strength, color. Fix: add \"target\"; search_catalogue {\"block\": \"feedback\"} (or docs/agents/catalogue.md) shows an example.\n",
+  "labErrors": [
+    {
+      "operation": "observe",
+      "mode": "state",
+      "fields": [
+        "position",
+        "values.cancelled",
+        "values.launches"
+      ],
+      "response": {
+        "ok": false,
+        "error": "fields must be declared object fields or values.<name>; unrestricted internals are unavailable."
+      },
+      "repair": "Use x and y as separate fields."
+    },
+    {
+      "operation": "observe",
+      "mode": "state",
+      "fields": [
+        "position",
+        "values.blocked",
+        "values.launches"
+      ],
+      "response": {
+        "ok": false,
+        "error": "fields must be declared object fields or values.<name>; unrestricted internals are unavailable."
+      },
+      "repair": "Use x and y as separate fields."
+    }
+  ]
+}

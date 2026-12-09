@@ -1,0 +1,28 @@
+{
+  "game": "Firefly Post",
+  "slug": "e-independent",
+  "build": {
+    "engineCommit": "d27b0879843ff9508a6c3c555f948a247ed1bce7",
+    "playerSha256": "4d2513abafa77cddc4adc5f9d7d89c49c08dcee543b1d215b642034114aa191b",
+    "editorSha256": "afa1d1dba05c2ca55c0c18c21ad83bcd0fc4d4ebad84577183870d0f1c067a50"
+  },
+  "export": {
+    "htmlSha256": "312397891675c20c7639f476a63c14965c63d2feb62dffeaacad7a3c2f9b1471",
+    "zipSha256": "0719c582fc2d117bd1643d4e8e3057b77f58903f6465a58c1339279f7093701f",
+    "bytes": {
+      "html": 1987172,
+      "zip": 1987290
+    },
+    "projectSha256": "f220df39aa0429c54ec95685aeea504e4f815d50a178878d84efed71185b4435"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-08T20:49:16.334Z"
+}

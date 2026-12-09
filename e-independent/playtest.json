@@ -1,0 +1,1620 @@
+{
+  "version": 1,
+  "steps": [
+    {
+      "operation": "observe",
+      "mode": "screenshot",
+      "variables": [],
+      "diagnostics": []
+    },
+    {
+      "operation": "advance",
+      "frames": 60,
+      "inputs": [
+        {
+          "frame": 24,
+          "type": "tap",
+          "x": 360,
+          "y": 910
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 20,
+      "inputs": [
+        {
+          "version": 2,
+          "frame": 60,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 94,
+          "y": 880
+        },
+        {
+          "version": 2,
+          "frame": 61,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 111.16666666666666,
+          "y": 865
+        },
+        {
+          "version": 2,
+          "frame": 62,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 128.33333333333331,
+          "y": 850
+        },
+        {
+          "version": 2,
+          "frame": 63,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 145.5,
+          "y": 835
+        },
+        {
+          "version": 2,
+          "frame": 64,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 162.66666666666666,
+          "y": 820
+        },
+        {
+          "version": 2,
+          "frame": 65,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 179.83333333333334,
+          "y": 805
+        },
+        {
+          "version": 2,
+          "frame": 66,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 197,
+          "y": 790
+        },
+        {
+          "version": 2,
+          "frame": 67,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 214.16666666666669,
+          "y": 775
+        },
+        {
+          "version": 2,
+          "frame": 68,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 231.33333333333331,
+          "y": 760
+        },
+        {
+          "version": 2,
+          "frame": 69,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 248.5,
+          "y": 745
+        },
+        {
+          "version": 2,
+          "frame": 70,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 265.6666666666667,
+          "y": 730
+        },
+        {
+          "version": 2,
+          "frame": 71,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 282.8333333333333,
+          "y": 715
+        },
+        {
+          "version": 2,
+          "frame": 72,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 300,
+          "y": 700
+        },
+        {
+          "version": 2,
+          "frame": 72,
+          "type": "pointerCancel",
+          "pointerId": 1,
+          "space": "view",
+          "x": 300,
+          "y": 700
+        }
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 40,
+      "inputs": [
+        {
+          "version": 2,
+          "frame": 80,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 880
+        },
+        {
+          "version": 2,
+          "frame": 81,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 140,
+          "y": 833.3333333333334
+        },
+        {
+          "version": 2,
+          "frame": 82,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 160,
+          "y": 786.6666666666666
+        },
+        {
+          "version": 2,
+          "frame": 83,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 180,
+          "y": 740
+        },
+        {
+          "version": 2,
+          "frame": 84,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 200,
+          "y": 693.3333333333334
+        },
+        {
+          "version": 2,
+          "frame": 85,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 220,
+          "y": 646.6666666666666
+        },
+        {
+          "version": 2,
+          "frame": 86,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 240,
+          "y": 600
+        },
+        {
+          "version": 2,
+          "frame": 87,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 260,
+          "y": 553.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 88,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 280,
+          "y": 506.6666666666667
+        },
+        {
+          "version": 2,
+          "frame": 89,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 300,
+          "y": 460
+        },
+        {
+          "version": 2,
+          "frame": 90,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 320,
+          "y": 413.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 91,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 340,
+          "y": 366.66666666666674
+        },
+        {
+          "version": 2,
+          "frame": 92,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 360,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 92,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 360,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "state",
+      "entityIds": [
+        "courier"
+      ],
+      "fields": [
+        "x",
+        "y",
+        "values.cancelled",
+        "values.blocked",
+        "values.launches",
+        "values.deliveries"
+      ],
+      "variables": [
+        "flights",
+        "delivered"
+      ],
+      "diagnostics": [
+        "collision"
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 240,
+      "inputs": [
+        {
+          "version": 2,
+          "frame": 120,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 121,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 122,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 123,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 124,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 125,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 126,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 126,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 160,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 161,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 162,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 163,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 164,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 165,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 166,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 166,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 200,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 201,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 202,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 203,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 204,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 205,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 206,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 206,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 240,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 241,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 242,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 243,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 244,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 245,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 246,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 246,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 280,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 281,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 282,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 283,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 284,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 285,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 286,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 286,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 320,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 321,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 322,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 323,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 324,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 325,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 326,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        },
+        {
+          "version": 2,
+          "frame": 326,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 278,
+          "y": 511
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "summary",
+      "variables": [
+        "flights",
+        "delivered"
+      ],
+      "diagnostics": []
+    },
+    {
+      "operation": "assert",
+      "path": "scene",
+      "op": "eq",
+      "value": "lost"
+    },
+    {
+      "operation": "advance",
+      "frames": 60,
+      "inputs": [
+        {
+          "frame": 384,
+          "type": "tap",
+          "x": 360,
+          "y": 900
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "screenshot",
+      "entityIds": [
+        "courier"
+      ],
+      "fields": [
+        "x",
+        "y",
+        "values.launches"
+      ],
+      "variables": [
+        "flights",
+        "delivered"
+      ],
+      "diagnostics": []
+    },
+    {
+      "operation": "assert",
+      "path": "variables.flights",
+      "op": "eq",
+      "value": 7
+    },
+    {
+      "operation": "advance",
+      "frames": 60,
+      "inputs": [
+        {
+          "version": 2,
+          "frame": 420,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 880
+        },
+        {
+          "version": 2,
+          "frame": 421,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 833.3333333333334
+        },
+        {
+          "version": 2,
+          "frame": 422,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 786.6666666666666
+        },
+        {
+          "version": 2,
+          "frame": 423,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 740
+        },
+        {
+          "version": 2,
+          "frame": 424,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 693.3333333333334
+        },
+        {
+          "version": 2,
+          "frame": 425,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 646.6666666666666
+        },
+        {
+          "version": 2,
+          "frame": 426,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 600
+        },
+        {
+          "version": 2,
+          "frame": 427,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 553.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 428,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 506.6666666666667
+        },
+        {
+          "version": 2,
+          "frame": 429,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 460
+        },
+        {
+          "version": 2,
+          "frame": 430,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 413.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 431,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 366.66666666666674
+        },
+        {
+          "version": 2,
+          "frame": 432,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 432,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 320
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "state",
+      "entityIds": [
+        "courier"
+      ],
+      "fields": [
+        "x",
+        "y",
+        "values.cancelled",
+        "values.blocked",
+        "values.launches",
+        "values.deliveries"
+      ],
+      "variables": [
+        "flights",
+        "delivered"
+      ],
+      "diagnostics": [
+        "collision"
+      ]
+    },
+    {
+      "operation": "advance",
+      "frames": 220,
+      "inputs": [
+        {
+          "version": 2,
+          "frame": 480,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 120,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 481,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 140,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 482,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 160,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 483,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 180,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 484,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 200,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 485,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 220,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 486,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 240,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 487,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 260,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 488,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 280,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 489,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 300,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 490,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 320,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 491,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 340,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 492,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 360,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 492,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 360,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 520,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 360,
+          "y": 320
+        },
+        {
+          "version": 2,
+          "frame": 521,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 379.1666666666667,
+          "y": 328.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 522,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 398.3333333333333,
+          "y": 336.6666666666667
+        },
+        {
+          "version": 2,
+          "frame": 523,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 417.5,
+          "y": 345
+        },
+        {
+          "version": 2,
+          "frame": 524,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 436.66666666666663,
+          "y": 353.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 525,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 455.83333333333337,
+          "y": 361.6666666666667
+        },
+        {
+          "version": 2,
+          "frame": 526,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 475,
+          "y": 370
+        },
+        {
+          "version": 2,
+          "frame": 527,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 494.1666666666667,
+          "y": 378.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 528,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 513.3333333333333,
+          "y": 386.66666666666663
+        },
+        {
+          "version": 2,
+          "frame": 529,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 532.5,
+          "y": 395
+        },
+        {
+          "version": 2,
+          "frame": 530,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 551.6666666666667,
+          "y": 403.33333333333337
+        },
+        {
+          "version": 2,
+          "frame": 531,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 570.8333333333333,
+          "y": 411.66666666666663
+        },
+        {
+          "version": 2,
+          "frame": 532,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 420
+        },
+        {
+          "version": 2,
+          "frame": 532,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 420
+        },
+        {
+          "version": 2,
+          "frame": 560,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 420
+        },
+        {
+          "version": 2,
+          "frame": 561,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 464.1666666666667
+        },
+        {
+          "version": 2,
+          "frame": 562,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 508.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 563,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 552.5
+        },
+        {
+          "version": 2,
+          "frame": 564,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 596.6666666666666
+        },
+        {
+          "version": 2,
+          "frame": 565,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 640.8333333333334
+        },
+        {
+          "version": 2,
+          "frame": 566,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 685
+        },
+        {
+          "version": 2,
+          "frame": 567,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 729.1666666666667
+        },
+        {
+          "version": 2,
+          "frame": 568,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 773.3333333333333
+        },
+        {
+          "version": 2,
+          "frame": 569,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 817.5
+        },
+        {
+          "version": 2,
+          "frame": 570,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 861.6666666666667
+        },
+        {
+          "version": 2,
+          "frame": 571,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 905.8333333333333
+        },
+        {
+          "version": 2,
+          "frame": 572,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 572,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 600,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 590,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 601,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 571.6666666666666,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 602,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 553.3333333333334,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 603,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 535,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 604,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 516.6666666666666,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 605,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 498.3333333333333,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 606,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 480,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 607,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 461.66666666666663,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 608,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 443.33333333333337,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 609,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 425,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 610,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 406.66666666666663,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 611,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 388.33333333333337,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 612,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 612,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 640,
+          "type": "pointerDown",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 950
+        },
+        {
+          "version": 2,
+          "frame": 641,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 945
+        },
+        {
+          "version": 2,
+          "frame": 642,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 940
+        },
+        {
+          "version": 2,
+          "frame": 643,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 935
+        },
+        {
+          "version": 2,
+          "frame": 644,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 930
+        },
+        {
+          "version": 2,
+          "frame": 645,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 925
+        },
+        {
+          "version": 2,
+          "frame": 646,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 920
+        },
+        {
+          "version": 2,
+          "frame": 647,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 915
+        },
+        {
+          "version": 2,
+          "frame": 648,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 910
+        },
+        {
+          "version": 2,
+          "frame": 649,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 905
+        },
+        {
+          "version": 2,
+          "frame": 650,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 900
+        },
+        {
+          "version": 2,
+          "frame": 651,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 895
+        },
+        {
+          "version": 2,
+          "frame": 652,
+          "type": "pointerMove",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 890
+        },
+        {
+          "version": 2,
+          "frame": 652,
+          "type": "pointerUp",
+          "pointerId": 1,
+          "space": "view",
+          "x": 370,
+          "y": 890
+        }
+      ]
+    },
+    {
+      "operation": "observe",
+      "mode": "summary",
+      "variables": [
+        "flights",
+        "delivered"
+      ],
+      "diagnostics": [
+        "gameplay",
+        "rules"
+      ]
+    },
+    {
+      "operation": "assert",
+      "path": "scene",
+      "op": "eq",
+      "value": "win"
+    },
+    {
+      "operation": "assert",
+      "path": "variables.delivered",
+      "op": "eq",
+      "value": 6
+    },
+    {
+      "operation": "assert",
+      "path": "variables.flights",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "operation": "close"
+    }
+  ]
+}

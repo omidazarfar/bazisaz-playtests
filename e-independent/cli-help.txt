@@ -1,0 +1,38 @@
+Tools for an agent (or a person) making a game for Bazisaz as a project file. See AGENTS-GAMES.md.
+
+  node scripts/game.mjs preflight                              verify that the built editor and player really work
+  node scripts/game.mjs playtest <file.json> --out <folder>     persistent lab: JSON-line operations on stdin; records and screenshots in folder
+       [--script <data-only-test.json>] [--layout design|phone-landscape|phone-portrait] [--fps 60|30|20|15] [--adaptive-graphics]
+  node scripts/game.mjs new <genre|blank> <file.json>        start from a finished genre game, or an empty one
+  node scripts/game.mjs check <file.json> [--restricted]      what stops it from running; what the editor warns about;
+                                                              --restricted: also refuse pictures/sounds not from the library
+  node scripts/game.mjs shots <file.json> [--out dir] [--seconds 2]
+                                                              a picture of every scene, on a design-shaped and a tall phone
+  node scripts/game.mjs run <file.json> [--scene <name|id>] [--seconds 10] [--hold ArrowRight,Space]
+                            [--tap x,y] [--tap-every 0.5]     plays it without a screen and says what happened
+  node scripts/game.mjs levels <file.json> <scene name|id> <count> [--seed 7] [--out file.json]
+                                                              harder levels after a scene, as the editor's level maker makes them
+  node scripts/game.mjs library [pictures|parts] [--search "a gate"]
+                                                              the pictures (Kenney's pack found by what you want) and parts
+  node scripts/game.mjs picture <file.json> <picture id>      stores a library picture in the game; prints the visual to use
+  node scripts/game.mjs sounds [--search "kill"]              built-in effects and music, and Kenney's recordings, by intent
+  node scripts/game.mjs sound <file.json> <kenney:id|arcade:id> stores a recording (Kenney's or the curated library's)
+  node scripts/game.mjs audio-profile <file.json> <profile> [--music] [--set hit=arcade:neon-hit,...]
+                                                              puts an audio profile on the game (mix + moment sounds)
+  node scripts/game.mjs encounter <file.json> <gentle|fair|intense> --enemy <group> --player <group> [--scene id]
+  node scripts/game.mjs effects [name] [--style neon] [--game file.json]
+                                                              the visual-effects library (presets, styles, part kinds), or
+                                                              one preset (or the game's effect) in full, in a style
+  node scripts/game.mjs vfx-style <file.json> <clean|neon|retro|minimal|fantasy|pixel|none>
+                                                              the game's effects style: its moments then play the library's effects
+                                                              (a rule's own vfx of the same kind on the same object replaces the moment's)
+  node scripts/game.mjs style <file.json> <classic|minimal> [--out file.json]
+                                                              the whole game in a style: its pictures drawn again, minimal skies...
+  node scripts/game.mjs part <file.json> <scene name|id> <part id> [--at x,y]
+                                                              adds a ready-made part (score, hearts, pause menu, buttons...)
+  node scripts/game.mjs controller <file.json> <scene name|id> <object id> <precise|action|adventure|heavy|topdown>
+                                                              how the player moves: writes a profile's values into its walker,
+                                                              jumper and steer (acceleration, stop, turn, air control, coyote,
+                                                              jump buffer, jump cut); `controller --list` explains each
+
+Needs `npm install` and `npm run build` first (it plays the built player and editor in headless Chrome).

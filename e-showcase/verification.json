@@ -1,0 +1,28 @@
+{
+  "game": "Touch & Collision Lab",
+  "slug": "e-showcase",
+  "build": {
+    "engineCommit": "d27b0879843ff9508a6c3c555f948a247ed1bce7",
+    "playerSha256": "4d2513abafa77cddc4adc5f9d7d89c49c08dcee543b1d215b642034114aa191b",
+    "editorSha256": "afa1d1dba05c2ca55c0c18c21ad83bcd0fc4d4ebad84577183870d0f1c067a50"
+  },
+  "export": {
+    "htmlSha256": "f4ccb93f2be6853c884105064e7a59f76e9cb5bc675a665cf5cbed0c3f0dcf42",
+    "zipSha256": "59231ec90280019601df04f7dd9dcf2348d3f04dbdd7b57cab5dcf4a5fbf5a16",
+    "bytes": {
+      "html": 1996431,
+      "zip": 1996549
+    },
+    "projectSha256": "d1b4922b2da7cdb424fe38a01b5ffe8a837af0ef3682fecc638674bac275aff5"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-08T20:47:38.247Z"
+}

@@ -1,0 +1,65 @@
+{
+  "source": "blinkstrike-vfx-designed-final/project.json",
+  "acceptedSourceSha256": "bb4c96adc30d964f3b3ce80ec06ec8a9ddb8c73df65319f15040db3a7830c00b",
+  "aExportSha256": "1ee4fb553e5eeed30c5bf6cfd10b4a6537848011a579805f6675924e358c1fe3",
+  "a": "Accepted D-Final artifact copied byte-for-byte; historical verification retained, no new A test claimed.",
+  "b": "Same accepted game, art, sound, VFX and damage rules. Foe-only CSS touch minimum44/padding4 and opt-in24 CSSpx nearest assistance on blink-foe.",
+  "changes": [
+    {
+      "scene": "arena",
+      "object": "drifter",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "object": "spiker",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "object": "gunner",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "object": "bomb",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "object": "brute",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "object": "elite",
+      "touch": {
+        "minSize": 44,
+        "padding": 4
+      }
+    },
+    {
+      "scene": "arena",
+      "rule": "blink-foe",
+      "assist": 24
+    }
+  ],
+  "collision": "No swept damage or wall policy added to this minimal comparison. Collision correctness is evaluated separately in the showcase/fixtures. Input lifecycle fixes are part of the E runtime.",
+  "difficulty": "More near-miss taps select enemies and can spend/refund charges through existing combat rules. This may change outcomes/difficulty; gameplay is not claimed identical.",
+  "selection": "Designed Final chosen for clear enemy-tap comparison; prior owner choice was arbitrary, not a confirmed comparative winner."
+}

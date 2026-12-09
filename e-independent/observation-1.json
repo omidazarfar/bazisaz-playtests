@@ -1,0 +1,92 @@
+{
+  "session": "0655bc01-4873-4c76-8b8c-d7f644fba5a2",
+  "status": "active",
+  "run": 0,
+  "frame": 120,
+  "labSeconds": 2,
+  "settings": {
+    "layout": "design",
+    "fps": 60,
+    "adaptiveGraphics": false
+  },
+  "realElapsedSeconds": 51.799181127000004,
+  "projectRevision": "f3bf08e89fcc4f77aa618ebe563e835469e61d3b92f7738f5857c017835e2732",
+  "heldKeys": [],
+  "heldPointers": [],
+  "observations": 2,
+  "screenshots": 1,
+  "screenshotBytes": 58806,
+  "pendingInputs": 0,
+  "errors": [],
+  "mode": "state",
+  "observation": 1,
+  "scene": "route",
+  "sceneTime": 1.5916666666666635,
+  "gamePaused": false,
+  "debugPaused": false,
+  "camera": {
+    "x": 0,
+    "y": 0
+  },
+  "view": {
+    "width": 720,
+    "height": 1280
+  },
+  "graphicsLightened": false,
+  "variables": {
+    "flights": 6,
+    "delivered": 0
+  },
+  "variablesTruncated": false,
+  "entities": [
+    {
+      "instance": 22,
+      "definition": "courier",
+      "unavailable": [],
+      "x": 256.04437731821236,
+      "y": 489.22978625750454,
+      "values.cancelled": 1,
+      "values.blocked": 1,
+      "values.launches": 1
+    }
+  ],
+  "entityCount": 1,
+  "entitiesTruncated": false,
+  "absentInstances": [],
+  "debug": {
+    "recentRules": [],
+    "dialogue": null
+  },
+  "collision": {
+    "swept": {
+      "queries": 30,
+      "attempts": 0,
+      "callbacks": 1,
+      "stops": 1,
+      "truncated": 0,
+      "deduplicated": 0,
+      "overflow": 0,
+      "unsupported": 0
+    },
+    "recent": [
+      {
+        "kind": "stop",
+        "source": 22,
+        "target": 14,
+        "x": 278.1428571428571,
+        "y": 489,
+        "fraction": 0.232857142857144,
+        "initialOverlap": false
+      }
+    ],
+    "overlap": {
+      "enter": 0,
+      "stay": 0,
+      "exit": 0,
+      "overflow": 0
+    },
+    "recentOverlap": []
+  },
+  "absent": [],
+  "payloadBytes": 1332
+}

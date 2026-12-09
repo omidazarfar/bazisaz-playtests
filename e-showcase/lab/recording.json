@@ -1,0 +1,518 @@
+{
+  "contract": "bazisaz-playtest/2",
+  "inputVersions": [
+    1,
+    2
+  ],
+  "limits": {
+    "framesPerCall": 1800,
+    "totalFrames": 36000,
+    "inputs": 4096,
+    "observations": 2048,
+    "history": 256,
+    "screenshots": 128,
+    "screenshotBytes": 33554432,
+    "payloadBytes": 65536,
+    "recordingBytes": 8388608,
+    "entities": 32,
+    "variables": 32
+  },
+  "session": "08781a96-efba-4846-8f17-aa33746dd15e",
+  "projectRevision": "051edd780568f02ccedff47e25396a2119361b5b93a80f3d873679ed243397cc",
+  "engine": {
+    "gitHead": "d27b0879843ff9508a6c3c555f948a247ed1bce7",
+    "playerSha256": "4d2513abafa77cddc4adc5f9d7d89c49c08dcee543b1d215b642034114aa191b",
+    "editorSha256": "afa1d1dba05c2ca55c0c18c21ad83bcd0fc4d4ebad84577183870d0f1c067a50"
+  },
+  "initialization": {
+    "startScene": "touch",
+    "storage": "isolated browser context per run; fresh on start and explicit lab restart; retained during normal gameplay retries",
+    "layout": "design",
+    "viewport": "design aspect, 360 CSS pixels on shorter side",
+    "fill": false,
+    "adaptiveGraphics": false,
+    "manualClock": true,
+    "firstFrame": 0,
+    "fps": 60,
+    "frameSeconds": 0.016666666666666666,
+    "inputCoordinates": "view pixels (observe reports view.width/height), top-left origin; in the design layout these are the design pixels; camera applied by runtime",
+    "timing": "events at N precede advancement N to N+1, array/call order breaks ties",
+    "randomness": "native runtime randomness; deterministic replay is NOT claimed"
+  },
+  "createdAt": "2026-12-08T20:39:49.525Z",
+  "status": "closed",
+  "run": 0,
+  "frame": 80,
+  "labSeconds": 1.3333333333333333,
+  "settings": {
+    "layout": "design",
+    "fps": 60,
+    "adaptiveGraphics": false
+  },
+  "realElapsedSeconds": 33.479773549,
+  "heldKeys": [],
+  "heldPointers": [],
+  "observations": [
+    {
+      "session": "08781a96-efba-4846-8f17-aa33746dd15e",
+      "status": "active",
+      "run": 0,
+      "frame": 27,
+      "labSeconds": 0.45,
+      "settings": {
+        "layout": "design",
+        "fps": 60,
+        "adaptiveGraphics": false
+      },
+      "realElapsedSeconds": 27.103279402000002,
+      "projectRevision": "051edd780568f02ccedff47e25396a2119361b5b93a80f3d873679ed243397cc",
+      "heldKeys": [],
+      "heldPointers": [],
+      "observations": 1,
+      "screenshots": 0,
+      "screenshotBytes": 0,
+      "pendingInputs": 0,
+      "errors": [],
+      "mode": "state",
+      "observation": 0,
+      "scene": "touch",
+      "sceneTime": 0.45000000000000057,
+      "gamePaused": false,
+      "debugPaused": false,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "view": {
+        "width": 720,
+        "height": 1280
+      },
+      "graphicsLightened": false,
+      "variables": {
+        "exact": 1,
+        "padded": 1,
+        "selected": 1
+      },
+      "variablesTruncated": false,
+      "entities": [],
+      "entityCount": 0,
+      "entitiesTruncated": false,
+      "absentInstances": [],
+      "debug": {
+        "recentRules": [],
+        "dialogue": null
+      },
+      "absent": [],
+      "payloadBytes": 838
+    },
+    {
+      "session": "08781a96-efba-4846-8f17-aa33746dd15e",
+      "status": "active",
+      "run": 0,
+      "frame": 80,
+      "labSeconds": 1.3333333333333333,
+      "settings": {
+        "layout": "design",
+        "fps": 60,
+        "adaptiveGraphics": false
+      },
+      "realElapsedSeconds": 27.467751162,
+      "projectRevision": "051edd780568f02ccedff47e25396a2119361b5b93a80f3d873679ed243397cc",
+      "heldKeys": [],
+      "heldPointers": [],
+      "observations": 2,
+      "screenshots": 0,
+      "screenshotBytes": 0,
+      "pendingInputs": 0,
+      "errors": [],
+      "mode": "state",
+      "observation": 1,
+      "scene": "collision",
+      "sceneTime": 0.8749999999999993,
+      "gamePaused": false,
+      "debugPaused": false,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "view": {
+        "width": 720,
+        "height": 1280
+      },
+      "graphicsLightened": false,
+      "variables": {
+        "bulletHits": 1,
+        "dashHits": 2,
+        "stops": 2
+      },
+      "variablesTruncated": false,
+      "entities": [
+        {
+          "instance": 41,
+          "definition": "dasher",
+          "unavailable": [],
+          "x": 409.75
+        }
+      ],
+      "entityCount": 1,
+      "entitiesTruncated": false,
+      "absentInstances": [],
+      "debug": {
+        "recentRules": [],
+        "dialogue": null
+      },
+      "collision": {
+        "swept": {
+          "queries": 44,
+          "attempts": 7,
+          "callbacks": 5,
+          "hitCallbacks": 3,
+          "blockCallbacks": 2,
+          "skippedCallbacks": 0,
+          "stops": 2,
+          "truncated": 0,
+          "deduplicated": 4,
+          "overflow": 0,
+          "unsupported": 0
+        },
+        "recent": [
+          {
+            "kind": "hit",
+            "source": 52,
+            "target": 37,
+            "x": 245,
+            "y": 413,
+            "fraction": 0.660000000000002,
+            "initialOverlap": false
+          },
+          {
+            "kind": "stop",
+            "source": 52,
+            "target": 36,
+            "x": 360,
+            "y": 413,
+            "fraction": 0.5599999999999983,
+            "initialOverlap": false
+          },
+          {
+            "kind": "hit",
+            "source": 41,
+            "target": 43,
+            "x": 230,
+            "y": 765,
+            "fraction": 0.6210526315789477,
+            "initialOverlap": false
+          },
+          {
+            "kind": "hit",
+            "source": 41,
+            "target": 44,
+            "x": 320,
+            "y": 765,
+            "fraction": 0.9473684210526319,
+            "initialOverlap": false
+          },
+          {
+            "kind": "stop",
+            "source": 41,
+            "target": 42,
+            "x": 450,
+            "y": 765,
+            "fraction": 0.863157894736843,
+            "initialOverlap": false
+          }
+        ],
+        "overlap": {
+          "enter": 0,
+          "stay": 0,
+          "exit": 0,
+          "overflow": 0
+        },
+        "recentOverlap": []
+      },
+      "absent": [],
+      "payloadBytes": 1733
+    },
+    {
+      "session": "08781a96-efba-4846-8f17-aa33746dd15e",
+      "status": "active",
+      "run": 0,
+      "frame": 80,
+      "labSeconds": 1.3333333333333333,
+      "settings": {
+        "layout": "design",
+        "fps": 60,
+        "adaptiveGraphics": false
+      },
+      "realElapsedSeconds": 27.474151022999997,
+      "projectRevision": "051edd780568f02ccedff47e25396a2119361b5b93a80f3d873679ed243397cc",
+      "heldKeys": [],
+      "heldPointers": [],
+      "observations": 3,
+      "screenshots": 1,
+      "screenshotBytes": 27760,
+      "pendingInputs": 0,
+      "errors": [],
+      "mode": "screenshot",
+      "observation": 2,
+      "scene": "collision",
+      "sceneTime": 0.8749999999999993,
+      "gamePaused": false,
+      "debugPaused": false,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "view": {
+        "width": 720,
+        "height": 1280
+      },
+      "graphicsLightened": false,
+      "variables": {
+        "exact": 1,
+        "padded": 1,
+        "selected": 1,
+        "docked": 0,
+        "swipes": 0,
+        "duration": 0,
+        "cancelled": 0,
+        "bulletHits": 1,
+        "dashHits": 2,
+        "stops": 2
+      },
+      "variablesTruncated": false,
+      "entities": [
+        {
+          "instance": 38,
+          "definition": "behind-target",
+          "unavailable": [],
+          "health": 100
+        },
+        {
+          "instance": 45,
+          "definition": "dash-target2",
+          "unavailable": [],
+          "health": 100
+        }
+      ],
+      "entityCount": 2,
+      "entitiesTruncated": false,
+      "absentInstances": [],
+      "debug": {
+        "recentRules": [],
+        "dialogue": null,
+        "profile": {
+          "steps": 160,
+          "frames": 80,
+          "stepMs": 295.00000002235174,
+          "worst": 52.20000000298023,
+          "ms": {
+            "behaviors and bodies": 26.000000052154064,
+            "encounters": 5.499999970197678,
+            "bump separation": 2.0999999940395355,
+            "real physics": 11.300000004470348,
+            "camera and leaving the view": 4.000000007450581,
+            "rules": 141.4000000283122,
+            "effects and particles": 32.70000001043081,
+            "pictures and texts": 15.599999956786633,
+            "frame: joints and health bars": 2.0999999716877937,
+            "frame: sky and weather": 3.1000000089406967,
+            "frame: darkness and lights": 0.5999999940395355
+          }
+        }
+      },
+      "audio": {
+        "available": true,
+        "context": "running",
+        "unlocked": true,
+        "mix": false,
+        "music": null,
+        "intensity": 100,
+        "parts": [],
+        "playing": 0,
+        "voices": 0,
+        "recent": []
+      },
+      "encounter": {
+        "steps": 160,
+        "crowd": {
+          "now": 0,
+          "max": 0,
+          "byGroup": {}
+        },
+        "overlapping": {
+          "now": 0,
+          "max": 0,
+          "mean": 0
+        },
+        "worstOverlap": 0,
+        "pressing": {
+          "now": 0,
+          "max": 0,
+          "mean": 0
+        },
+        "spawns": {
+          "made": 0,
+          "refused": {},
+          "tries": 0
+        },
+        "attacks": {
+          "phases": {},
+          "slots": {},
+          "mostAtOnce": 0,
+          "started": 0,
+          "cancelled": 0,
+          "waited": 0,
+          "longestWait": 0,
+          "shortestWarning": null
+        },
+        "moving": 0,
+        "stepMs": {
+          "mean": 1.844,
+          "worst": 52.2
+        }
+      },
+      "absent": [],
+      "image": {
+        "sha256": "6d33308b77b9cb0fcb91f8b7ea89cd432f8baf612f5a65a3f95cb394481d41c3",
+        "mimeType": "image/png",
+        "frame": 80,
+        "run": 0,
+        "bytes": 27760
+      },
+      "payloadBytes": 2310
+    },
+    {
+      "session": "08781a96-efba-4846-8f17-aa33746dd15e",
+      "status": "active",
+      "run": 0,
+      "frame": 80,
+      "labSeconds": 1.3333333333333333,
+      "settings": {
+        "layout": "design",
+        "fps": 60,
+        "adaptiveGraphics": false
+      },
+      "realElapsedSeconds": 33.419796272,
+      "projectRevision": "051edd780568f02ccedff47e25396a2119361b5b93a80f3d873679ed243397cc",
+      "heldKeys": [],
+      "heldPointers": [],
+      "observations": 4,
+      "screenshots": 1,
+      "screenshotBytes": 27760,
+      "pendingInputs": 0,
+      "errors": [],
+      "mode": "summary",
+      "observation": 3,
+      "scene": "collision",
+      "sceneTime": 0.8749999999999993,
+      "gamePaused": false,
+      "debugPaused": false,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "view": {
+        "width": 720,
+        "height": 1280
+      },
+      "graphicsLightened": false,
+      "variables": {
+        "exact": 1,
+        "padded": 1,
+        "selected": 1,
+        "docked": 0,
+        "swipes": 0,
+        "duration": 0,
+        "cancelled": 0,
+        "bulletHits": 1,
+        "dashHits": 2,
+        "stops": 2
+      },
+      "variablesTruncated": false,
+      "entities": [],
+      "entityCount": 29,
+      "entitiesTruncated": true,
+      "absentInstances": [],
+      "debug": {
+        "recentRules": [],
+        "dialogue": null
+      },
+      "absent": [],
+      "payloadBytes": 942
+    }
+  ],
+  "screenshots": 1,
+  "screenshotBytes": 27760,
+  "pendingInputs": 0,
+  "errors": [],
+  "runs": [
+    {
+      "run": 0,
+      "reason": "start",
+      "firstFrame": 0,
+      "lastFrame": 80,
+      "errors": []
+    }
+  ],
+  "inputs": [
+    {
+      "frame": 24,
+      "type": "tap",
+      "x": 185,
+      "y": 395,
+      "sequence": 0,
+      "run": 0,
+      "dispatched": true
+    },
+    {
+      "frame": 25,
+      "type": "tap",
+      "x": 510,
+      "y": 395,
+      "sequence": 1,
+      "run": 0,
+      "dispatched": true
+    },
+    {
+      "frame": 26,
+      "type": "tap",
+      "x": 225,
+      "y": 700,
+      "sequence": 2,
+      "run": 0,
+      "dispatched": true
+    },
+    {
+      "frame": 27,
+      "type": "tap",
+      "x": 592,
+      "y": 212,
+      "sequence": 3,
+      "run": 0,
+      "dispatched": true
+    },
+    {
+      "frame": 52,
+      "type": "tap",
+      "x": 200,
+      "y": 1032,
+      "sequence": 4,
+      "run": 0,
+      "dispatched": true
+    },
+    {
+      "frame": 70,
+      "type": "tap",
+      "x": 520,
+      "y": 1032,
+      "sequence": 5,
+      "run": 0,
+      "dispatched": true
+    }
+  ],
+  "observationsOmitted": 0,
+  "observationHistoryBytes": 5823,
+  "terminalErrors": [],
+  "replay": "Restart creates fresh storage and frame zero. Re-submit the recorded normalized inputs per run. Native randomness is uncontrolled; no deterministic replay guarantee."
+}
