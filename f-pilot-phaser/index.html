@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#07141d">
+<title>Pulse Harbor</title>
+<style>
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #040c12; }
+body { display: flex; align-items: center; justify-content: center; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#game { width: 100%; height: 100%; touch-action: none; }
+canvas { display: block; touch-action: none; }
+</style>
+</head>
+<body>
+<main id="game" aria-label="Pulse Harbor. Hold and drag toward a direction, then release to dash. Collect five sparks and reach the exit. Avoid moving pink sentries."></main>
+<script src="phaser-3.90.0.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

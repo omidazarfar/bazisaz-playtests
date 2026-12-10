@@ -1,0 +1,18 @@
+{
+  "verify-node.cjs": {
+    "bytes": 3469,
+    "sha256": "e61ae751a36fbbeb5dad44a1d7789f028ff4a34361fb0509e3da215e8291b60c"
+  },
+  "game.js": {
+    "bytes": 10658,
+    "sha256": "519be0eae9a4ddc5d46900d6ae57f6e4715289b305a4b2088890b8a089df2418"
+  },
+  "index.html": {
+    "bytes": 990,
+    "sha256": "abc1f1d9357afbcb1cf55261ecbb7fdde451e0f3383ca7131b3ec99c410ee8ca"
+  },
+  "style.css": {
+    "bytes": 1490,
+    "sha256": "5d451e626657f6126b6ace34fc554dd6fd525c666fb6d4cffc3113203fe30b43"
+  }
+}

@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+body { background: #050c13; display: grid; place-items: center; font-family: system-ui, sans-serif; color: #e9f4f9; }
+.game { position: relative; width: min(100vw, 56.25dvh, 480px); aspect-ratio: 9 / 16; overflow: hidden; background: #09141f; box-shadow: 0 0 80px #102f4240; }
+canvas { display: block; width: 100%; height: 100%; touch-action: none; user-select: none; -webkit-user-select: none; }
+button { font: inherit; cursor: pointer; touch-action: manipulation; }
+.restart { position: absolute; right: 5%; top: 4.5%; border: 1px solid #335063; border-radius: 20px; color: #bbd0dc; background: #0e202e; padding: 5px 10px; font-size: clamp(10px, 2.9vw, 13px); }
+button:focus-visible { outline: 3px solid #76f5df; outline-offset: 3px; }
+.result { position: absolute; inset: 0; background: #050c13ce; display: grid; place-items: center; padding: 22px; backdrop-filter: blur(4px); }
+.result[hidden] { display: none; }
+.card { width: 100%; text-align: center; padding: 32px 18px; border: 1px solid #345365; border-radius: 18px; background: #102331; }
+.eyebrow { color: #7cebd6; letter-spacing: 3px; font-size: 11px; }
+h1 { font-size: clamp(25px, 7vw, 36px); margin: 16px 0; }
+.card p:not(.eyebrow) { color: #afc5d3; line-height: 1.6; font-size: 14px; }
+#retry { margin-top: 15px; padding: 12px 30px; border: none; background: #83f4db; color: #08251e; font-weight: 750; border-radius: 8px; }
