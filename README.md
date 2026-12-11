@@ -91,3 +91,5 @@ New directories `blinkstrike-vfx-designed-final/`, `blinkstrike-vfx-minimal-fina
 ## M3.B review artifacts
 
 `m3b-petal-afterglow-designed/` redesigns the M3.A Petal Afterglow's gameplay with the M3.B design workflow, keeping its art; `m3a-petal-afterglow/` is unchanged. `m3b-last-lamp/` is the single clean-context independent agent's game from a new brief. Both are official verified exports with raw evidence, measurements and limitations. No human has played either; ratings are not inferred. Draft artifacts do not imply merge or live deployment.
+
+`m3b-last-lamp-final/` (M3.B-Final) is a targeted revision of `m3b-last-lamp/` after the owner's feedback: refused taps say "No oil!" at the tapped shade, brutes count down, FLARE shows readiness, a lighter tide-4 surge; Lab diagnosis and evidence in its folder. The original is unchanged. Not yet played by a person.
