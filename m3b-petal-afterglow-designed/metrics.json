@@ -1,5 +1,5 @@
 {
-  "manifest": "M3.0 measurement manifest (docs/milestones/evidence/m3/MEASUREMENT.md shape)",
+  "manifest": "Detailed breakdown; the validated M3.0 v1 manifest is measurement.json",
   "game": "Petal Afterglow (designed edition)",
   "experiment": "M3.B B5 experiment 1: design redesign of the published M3.A game",
   "author": "the implementing agent (not a clean-context author); it built the M3.B tools it used, so discovery cost is not representative of a new author",

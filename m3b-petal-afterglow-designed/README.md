@@ -71,7 +71,7 @@ finish well before dusk.
 
 - `index.html`, `m3b-petal-afterglow-designed-web.zip`: official verified export (`verification.json`).
 - `project.json`: the game. `visitor.png`: the title screen.
-- `metrics.json`: M3.0 manifest; unavailable values are `null`.
+- `measurement.json`: M3.0 v1 measurement manifest (validated with `scripts/trial-manifest.mjs check`); `metrics.json`: detailed breakdown. Unavailable values are `null`.
 - `evidence/`: plan, art pack, batch ops, MCP call log, design reviews, Lab results.
 - `evidence/scripts/`: the drivers used. Set `BAZISAZ`, `PLAYTESTS` and `PETAL_WORK`
   to run them; they need Chrome.
