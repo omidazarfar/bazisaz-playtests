@@ -1,5 +1,31 @@
 [
  {
+  "slug": "m3a-pulse-harbor-visual",
+  "title": "Pulse Harbor M3.A — Tidal Lanterns",
+  "about": "A controlled visual-only Bazisaz revision: original chart/lantern assets, same gameplay and accepted pull cues. Matched263-input/2402-frame replay. Human visual comparison pending; no ratings inferred.",
+  "orientation": "portrait",
+  "zip": "m3a-pulse-harbor-visual-web.zip",
+  "links": {
+   "Comparison and limits": "README.md",
+   "Verification": "verification.json",
+   "Original Bazisaz": "../f-pilot-bazisaz/",
+   "Independent M3A trial": "../m3a-petal-afterglow/"
+  }
+ },
+ {
+  "slug": "m3a-petal-afterglow",
+  "title": "Petal Afterglow — independent M3.A trial",
+  "about": "One fresh-context author made original paper-cut moth/garden art with official tools, batching and Lab. Win, hazard loss, dusk loss and retry verified; human quality pending.",
+  "orientation": "portrait",
+  "zip": "export-web.zip",
+  "links": {
+   "Author report": "report.md",
+   "Trial metrics": "metrics.json",
+   "Verification": "verification.json",
+   "Original art pack": "art-pack.json"
+  }
+ },
+ {
   "slug": "f-pilot-canvas",
   "kind": "page",
   "title": "Pulse Harbor — Canvas pilot",
