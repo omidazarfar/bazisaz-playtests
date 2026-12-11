@@ -1,0 +1,28 @@
+{
+  "game": "game",
+  "slug": "export",
+  "build": {
+    "engineCommit": "3342bb1719959f2f12fcb99c685d28cdef3cbc90",
+    "playerSha256": "7092e584f87ca71de1c8b13e8b34c7886c824a4f7fe4a37876412c0ede4819c3",
+    "editorSha256": "35cb4ed64fa393a4a9536a7c95f55aee04dc3febb370d1bf5d87ecef7b2ba4c8"
+  },
+  "export": {
+    "htmlSha256": "140b7009c9ff4fa0fca580d645338739d0a870da335fc330971333625c1f70c5",
+    "zipSha256": "2d8fa6f4dd8a2201af9bdd9717d430b9b8e7fce35df54ac5df81d6fa81190b28",
+    "bytes": {
+      "html": 2564089,
+      "zip": 2564207
+    },
+    "projectSha256": "4000dd60d04415337390336b6441b8366322efb3216afef8331d58e0715bfd9e"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-11T17:59:42.349Z"
+}

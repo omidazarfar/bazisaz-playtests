@@ -1,0 +1,8 @@
+{"direction":{"identity":"Last Lamp buttons","palette":["#f6c56b","#fff2c8","#2a2430","#8a5a2b"],"shapes":"Rounded amber lantern-glass button","ui":"Amber action on dark","animation":"none","exceptions":"None"},
+"assets":[
+{"id":"btn-amber","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Primary button (Play, Try again)","art":{"width":340,"height":116,"shapes":[
+ {"kind":"rect","x":4,"y":8,"width":332,"height":104,"radius":40,"fill":"#2a2430","opacity":0.6},
+ {"kind":"rect","x":4,"y":2,"width":332,"height":104,"radius":40,"fill":{"from":"#ffd98a","to":"#d98a2b","vertical":true},"stroke":"#fff2c8","lineWidth":4},
+ {"kind":"rect","x":30,"y":12,"width":280,"height":30,"radius":15,"fill":"#ffffff","opacity":0.25}
+]}}
+]}

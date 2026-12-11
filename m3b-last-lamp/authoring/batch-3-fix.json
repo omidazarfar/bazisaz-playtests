@@ -1,0 +1,1 @@
+[{"op":"updateRule","scene":"level-1","id":"rule-qo800t","changes":{"then":[{"type":"show","target":{"by":"id","id":"banner"}},{"type":"musicIntensity","level":40,"seconds":1}],"group":"Tides","note":"Opening hint"}}]

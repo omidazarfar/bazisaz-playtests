@@ -1,0 +1,302 @@
+{
+  "contract": "bazisaz-playtest/2",
+  "inputVersions": [
+    1,
+    2
+  ],
+  "limits": {
+    "framesPerCall": 1800,
+    "totalFrames": 36000,
+    "inputs": 4096,
+    "observations": 2048,
+    "history": 256,
+    "screenshots": 128,
+    "screenshotBytes": 33554432,
+    "payloadBytes": 65536,
+    "recordingBytes": 8388608,
+    "entities": 32,
+    "variables": 32
+  },
+  "session": "b208451f-31bb-4dfc-9515-ec5f3dea6e32",
+  "projectRevision": "5bfaac67da833ce546728d84684af15292573d535b24038762f7ad56486ff249",
+  "engine": {
+    "gitHead": "3342bb1719959f2f12fcb99c685d28cdef3cbc90",
+    "playerSha256": "7092e584f87ca71de1c8b13e8b34c7886c824a4f7fe4a37876412c0ede4819c3",
+    "editorSha256": "35cb4ed64fa393a4a9536a7c95f55aee04dc3febb370d1bf5d87ecef7b2ba4c8"
+  },
+  "initialization": {
+    "startScene": "scene-gzh03w",
+    "storage": "isolated browser context per run; fresh on start and explicit lab restart; retained during normal gameplay retries",
+    "layout": "design",
+    "viewport": "design aspect, 360 CSS pixels on shorter side",
+    "fill": false,
+    "adaptiveGraphics": false,
+    "profiling": true,
+    "manualClock": true,
+    "firstFrame": 0,
+    "fps": 60,
+    "frameSeconds": 0.016666666666666666,
+    "inputCoordinates": "view pixels (observe reports view.width/height), top-left origin; in the design layout these are the design pixels; camera applied by runtime",
+    "timing": "events at N precede advancement N to N+1, array/call order breaks ties",
+    "randomness": "native runtime randomness; deterministic replay is NOT claimed"
+  },
+  "createdAt": "2026-12-11T17:47:39.179Z",
+  "status": "closed",
+  "run": 0,
+  "frame": 430,
+  "labSeconds": 7.166666666666667,
+  "settings": {
+    "layout": "design",
+    "fps": 60,
+    "adaptiveGraphics": false,
+    "profiling": true
+  },
+  "realElapsedSeconds": 4.166304356999999,
+  "heldKeys": [],
+  "heldPointers": [],
+  "observations": [
+    {
+      "session": "b208451f-31bb-4dfc-9515-ec5f3dea6e32",
+      "status": "active",
+      "run": 0,
+      "frame": 430,
+      "labSeconds": 7.166666666666667,
+      "settings": {
+        "layout": "design",
+        "fps": 60,
+        "adaptiveGraphics": false,
+        "profiling": true
+      },
+      "realElapsedSeconds": 4.138509769000001,
+      "projectRevision": "5bfaac67da833ce546728d84684af15292573d535b24038762f7ad56486ff249",
+      "heldKeys": [],
+      "heldPointers": [],
+      "observations": 1,
+      "screenshots": 0,
+      "screenshotBytes": 0,
+      "pendingInputs": 0,
+      "errors": [],
+      "mode": "state",
+      "observation": 0,
+      "scene": "level-1",
+      "sceneTime": 6.616666666666785,
+      "gamePaused": false,
+      "debugPaused": false,
+      "camera": {
+        "x": 0,
+        "y": 0
+      },
+      "view": {
+        "width": 720,
+        "height": 1280
+      },
+      "graphicsLightened": false,
+      "variables": {
+        "score": 0,
+        "time": 54,
+        "lives": 3,
+        "wave": 1
+      },
+      "variablesTruncated": false,
+      "entities": [
+        {
+          "instance": 43,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 143.9782405238496,
+          "y": 1092.122815380514,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 40,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 123.71287395896616,
+          "y": 960.2484680920921,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 37,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 144.79347525134648,
+          "y": 813.7805586188002,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 44,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 574.1641353180191,
+          "y": 1057.3395860210424,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 41,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 543.2395477865548,
+          "y": 896.3058505794565,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 38,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 512.2078225107614,
+          "y": 814.6141716601765,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 23,
+          "definition": "lamp",
+          "unavailable": [
+            "health"
+          ],
+          "x": 300,
+          "y": 190,
+          "width": 120,
+          "height": 120,
+          "health": null,
+          "values.oil": 6,
+          "tags": [
+            "lamp"
+          ]
+        },
+        {
+          "instance": 45,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 367.8534623253622,
+          "y": 1106.5773220675774,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 42,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 349.06820539591297,
+          "y": 919.3661662055559,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        },
+        {
+          "instance": 39,
+          "definition": "obj-rzx43n",
+          "unavailable": [
+            "values.oil"
+          ],
+          "x": 322.8479489609488,
+          "y": 822.3676229563617,
+          "width": 70,
+          "height": 70,
+          "health": 1,
+          "values.oil": null,
+          "tags": [
+            "shade"
+          ]
+        }
+      ],
+      "entityCount": 10,
+      "entitiesTruncated": false,
+      "absentInstances": [],
+      "debug": {
+        "recentRules": [],
+        "dialogue": null
+      },
+      "absent": [],
+      "payloadBytes": 2682
+    }
+  ],
+  "screenshots": 0,
+  "screenshotBytes": 0,
+  "pendingInputs": 0,
+  "errors": [],
+  "runs": [
+    {
+      "run": 0,
+      "reason": "start",
+      "firstFrame": 0,
+      "lastFrame": 430,
+      "errors": []
+    }
+  ],
+  "inputs": [
+    {
+      "frame": 24,
+      "type": "tap",
+      "x": 360,
+      "y": 760,
+      "sequence": 0,
+      "run": 0,
+      "dispatched": true
+    }
+  ],
+  "observationsOmitted": 0,
+  "observationHistoryBytes": 2682,
+  "terminalErrors": [],
+  "replay": "Restart creates fresh storage and frame zero. Re-submit the recorded normalized inputs per run. Native randomness is uncontrolled; no deterministic replay guarantee."
+}

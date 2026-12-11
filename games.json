@@ -324,5 +324,30 @@
    "Slow reader": "check-slow-reader.json",
    "Skip path": "check-skip.json"
   }
+ },
+ {
+  "slug": "m3b-petal-afterglow-designed",
+  "title": "Petal Afterglow — designed edition (M3.B)",
+  "about": "The M3.A Petal Afterglow, which the owner found too simple and boring, redesigned with the M3.B design workflow and the same art: carry up to 3 pollen and bank it at a lantern, gold blooms in the threat's path double a load, 3 petals instead of instant loss, and three watches that each add a new threat (shown harmless for 2 s first). Lab bots: a careful player wins, careless, safe-only and idle players lose. Not yet played by a person.",
+  "orientation": "portrait",
+  "zip": "m3b-petal-afterglow-designed-web.zip",
+  "links": {
+   "What changed": "README.md",
+   "Verification": "verification.json",
+   "Measurement": "measurement.json"
+  }
+ },
+ {
+  "slug": "m3b-last-lamp",
+  "title": "Last Lamp — independent agent (M3.B)",
+  "about": "Made once by a clean-context agent from a new brief with the official tools only: tap shades to burn them with limited lamp oil, save oil for a flare, four tides until dawn. Lab with scheduled taps: idle and beam-only lose, beam plus flare wins. Not yet played by a person.",
+  "orientation": "portrait",
+  "zip": "export-web.zip",
+  "links": {
+   "About": "README.md",
+   "Author report": "AUTHOR-REPORT.md",
+   "Verification": "verification.json",
+   "Measurement": "measurement.json"
+  }
  }
 ]

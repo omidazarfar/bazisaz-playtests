@@ -1,0 +1,28 @@
+[
+{"op":"updateScene","scene":"scene-gzh03w","changes":{"sky":"none","background":"#05081a","music":"music:calm"}},
+{"op":"addObject","scene":"scene-gzh03w","value":{"id":"start-bg","name":"Start background","x":0,"y":0,"width":720,"height":1280,"visual":{"kind":"image","asset":"night-bg"},"tags":[],"z":-10,"locked":true}},
+{"op":"addObject","scene":"scene-gzh03w","value":{"id":"start-lamp","name":"Start lamp","x":300,"y":470,"width":120,"height":120,"visual":{"kind":"image","asset":"lamp"},"tags":[],"glow":"#f6c56b","behaviors":[{"type":"pulse","amount":0.05,"seconds":1.4}]}},
+{"op":"updateObject","scene":"scene-gzh03w","id":"obj-oul4fc","changes":{"y":150,"visual":{"kind":"text","text":"LAST LAMP","color":"#f6c56b","size":104,"weight":"bold","align":"center","outline":"#2a2430","shadow":true}}},
+{"op":"addObject","scene":"scene-gzh03w","value":{"id":"start-sub","name":"Subtitle","x":360,"y":290,"width":0,"height":0,"visual":{"kind":"text","text":"Keep the lighthouse lit until dawn","color":"#fff2c8","size":34,"align":"center","outline":"#05081a"}}},
+{"op":"addObject","scene":"scene-gzh03w","value":{"id":"start-how","name":"How to play","x":360,"y":1000,"width":0,"height":0,"visual":{"kind":"text","text":"Tap shades to burn them: 1 oil a beam.\nFLARE burns them all for 5 oil.\nTap drifting casks for oil.","color":"#c9b8e8","size":30,"align":"center","outline":"#05081a"}}},
+{"op":"updateObject","scene":"scene-gzh03w","id":"obj-33wtwj","changes":{"y":640,"width":240,"height":240}},
+{"op":"updateObject","scene":"scene-gzh03w","id":"obj-4ee1hh","changes":{"visible":false}},
+{"op":"updateObject","scene":"scene-gzh03w","id":"obj-dscg6i","changes":{"visible":false}},
+
+{"op":"updateScene","scene":"scene-i6lko3","changes":{"name":"Lamp out","sky":"none","background":"#030308","music":"music:mystery"}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-ctyhsb","changes":{"y":340,"visual":{"kind":"text","text":"THE LAMP\nWENT DARK","color":"#8a4fbf","size":88,"weight":"bold","align":"center","outline":"#05081a","shadow":true}}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-gw3vb4","changes":{"y":580,"visual":{"kind":"text","text":"Shades burned: {score}   Best: {best}","color":"#c9b8e8","size":36,"weight":"bold","align":"center","outline":"#05081a"}}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-j1ilim","changes":{"visual":{"kind":"text","text":"Try again","color":"#ffffff","size":48,"weight":"bold","align":"center","outline":"#1b3a4b","shadow":true}}},
+{"op":"addObject","scene":"scene-i6lko3","value":{"id":"dark-lamp","name":"Dark lamp","x":300,"y":120,"width":120,"height":120,"visual":{"kind":"image","asset":"lamp"},"tags":[],"opacity":0.25}},
+{"op":"updateRule","scene":"scene-i6lko3","id":"rule-1f195f","changes":{"when":{"type":"tapObject","target":{"by":"tag","tag":"btn-retry-dark"}}}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-zu84ks","changes":{"tags":["btn-retry-dark"]}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-j1ilim","changes":{"tags":["btn-retry-dark"]}},
+
+{"op":"updateScene","scene":"scene-k57yjg","changes":{"name":"Dawn","sky":"dawn","music":"music:calm"}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-en7ccr","changes":{"y":340,"visual":{"kind":"text","text":"DAWN BREAKS","color":"#f6c56b","size":92,"weight":"bold","align":"center","outline":"#2a2430","shadow":true}}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-6z4cwp","changes":{"y":480,"visual":{"kind":"text","text":"The lamp held through the night.\nShades burned: {score}   Best: {best}","color":"#2a2430","size":34,"weight":"bold","align":"center","outline":"#fff2c8"}}},
+{"op":"addObject","scene":"scene-k57yjg","value":{"id":"dawn-lamp","name":"Dawn lamp","x":300,"y":120,"width":120,"height":120,"visual":{"kind":"image","asset":"lamp"},"tags":[],"glow":"#f6c56b"}},
+{"op":"updateRule","scene":"scene-k57yjg","id":"rule-no5nwq","changes":{"when":{"type":"tapObject","target":{"by":"tag","tag":"btn-retry-dawn"}}}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-scyub9","changes":{"tags":["btn-retry-dawn"]}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-nwt9b1","changes":{"tags":["btn-retry-dawn"]}}
+]
