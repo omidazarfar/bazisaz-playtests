@@ -1,0 +1,5237 @@
+{
+ "game": "lamp-original",
+ "policy": "frequent",
+ "seed": 1,
+ "end": "win",
+ "endFrame": null,
+ "outcomes": {
+  "w1": {
+   "kill": 8
+  },
+  "w2": {
+   "kill": 14
+  },
+  "w3": {
+   "kill": 16,
+   "hit-not-dead": 4,
+   "cask": 1
+  },
+  "w4": {
+   "hit-not-dead": 2,
+   "no-oil": 33,
+   "cask": 2,
+   "kill": 20
+  }
+ },
+ "hits": [],
+ "flares": 0,
+ "flareFails": 0,
+ "casksTaken": 3,
+ "attempts": [
+  {
+   "frame": 207,
+   "wave": 1,
+   "time": 58,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 38,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 144,
+    "y": 1533
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 38,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 315,
+   "wave": 1,
+   "time": 56,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 39,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 529,
+    "y": 1539
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 39,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 369,
+   "wave": 1,
+   "time": 55,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 40,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 481,
+    "y": 1185
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 40,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 477,
+   "wave": 1,
+   "time": 53,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 41,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 192,
+    "y": 1479
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 41,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 585,
+   "wave": 1,
+   "time": 51,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 42,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 428,
+    "y": 1455
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 42,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 693,
+   "wave": 1,
+   "time": 50,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 44,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 278,
+    "y": 1508
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 44,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 801,
+   "wave": 1,
+   "time": 48,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 45,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 260,
+    "y": 1282
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 45,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 927,
+   "wave": 1,
+   "time": 46,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 46,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 167,
+    "y": 1275
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 46,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 999,
+   "wave": 2,
+   "time": 45,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 47,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 542,
+    "y": 1143
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 47,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1035,
+   "wave": 2,
+   "time": 44,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 48,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 399,
+    "y": 1359
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 48,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1143,
+   "wave": 2,
+   "time": 42,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 50,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 526,
+    "y": 1130
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 50,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1161,
+   "wave": 2,
+   "time": 42,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 51,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 545,
+    "y": 1416
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 51,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1287,
+   "wave": 2,
+   "time": 40,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 52,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 367,
+    "y": 1532
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 52,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1305,
+   "wave": 2,
+   "time": 40,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 53,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 392,
+    "y": 1544
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 53,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1359,
+   "wave": 2,
+   "time": 39,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 54,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 308,
+    "y": 1543
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 54,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1467,
+   "wave": 2,
+   "time": 37,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 56,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 263,
+    "y": 1215
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 56,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1485,
+   "wave": 2,
+   "time": 37,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 55,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 381,
+    "y": 1504
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 55,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1593,
+   "wave": 2,
+   "time": 35,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 57,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 490,
+    "y": 1119
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 57,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1629,
+   "wave": 2,
+   "time": 34,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 58,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 517,
+    "y": 1293
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 58,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1701,
+   "wave": 2,
+   "time": 33,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 59,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 612,
+    "y": 1398
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 59,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1791,
+   "wave": 2,
+   "time": 32,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "aimed": {
+    "instance": 61,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 481,
+    "y": 1221
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 61,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1809,
+   "wave": 2,
+   "time": 32,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 62,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 353,
+    "y": 1482
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 62,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1917,
+   "wave": 3,
+   "time": 30,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 63,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 122,
+    "y": 1116
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 63,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 1953,
+   "wave": 3,
+   "time": 29,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 64,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 548,
+    "y": 1239
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 64,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2025,
+   "wave": 3,
+   "time": 28,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 65,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 456,
+    "y": 1288
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 65,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2115,
+   "wave": 3,
+   "time": 27,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 66,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 211,
+    "y": 1441
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 66,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2133,
+   "wave": 3,
+   "time": 26,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 67,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 121,
+    "y": 1409
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 67,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2187,
+   "wave": 3,
+   "time": 25,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 585,
+    "y": 1196
+   },
+   "changed": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 3,
+     "after": 2
+    }
+   ],
+   "gone": [],
+   "near": 1,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2205,
+   "wave": 3,
+   "time": 25,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 2
+   },
+   "tap": {
+    "x": 584,
+    "y": 1195
+   },
+   "changed": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 2,
+     "after": 1
+    }
+   ],
+   "gone": [],
+   "near": 1,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2223,
+   "wave": 3,
+   "time": 25,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 1
+   },
+   "tap": {
+    "x": 586,
+    "y": 1173
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2259,
+   "wave": 3,
+   "time": 24,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 69,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 271,
+    "y": 1333
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 69,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2277,
+   "wave": 3,
+   "time": 24,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 71,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 527,
+    "y": 1332
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 71,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2331,
+   "wave": 3,
+   "time": 23,
+   "kind": "cask",
+   "outcome": "cask",
+   "oilBefore": 1,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 70,
+    "def": "cask",
+    "health": null
+   },
+   "tap": {
+    "x": 109,
+    "y": 954
+   },
+   "changed": [],
+   "gone": [],
+   "near": 0,
+   "feedback": [
+    "collect"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2367,
+   "wave": 3,
+   "time": 23,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 72,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 205,
+    "y": 1372
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 72,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2439,
+   "wave": 3,
+   "time": 21,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 73,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 257,
+    "y": 1335
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 73,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2475,
+   "wave": 3,
+   "time": 21,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 74,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 562,
+    "y": 1172
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 74,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2511,
+   "wave": 3,
+   "time": 20,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "aimed": {
+    "instance": 75,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 391,
+    "y": 1535
+   },
+   "changed": [
+    {
+     "instance": 75,
+     "def": "brute",
+     "before": 3,
+     "after": 2
+    }
+   ],
+   "gone": [],
+   "near": 1,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2529,
+   "wave": 3,
+   "time": 20,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 75,
+    "def": "brute",
+    "health": 2
+   },
+   "tap": {
+    "x": 395,
+    "y": 1519
+   },
+   "changed": [
+    {
+     "instance": 75,
+     "def": "brute",
+     "before": 2,
+     "after": 1
+    }
+   ],
+   "gone": [],
+   "near": 1,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2547,
+   "wave": 3,
+   "time": 20,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 75,
+    "def": "brute",
+    "health": 1
+   },
+   "tap": {
+    "x": 393,
+    "y": 1516
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 75,
+     "def": "brute",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2601,
+   "wave": 3,
+   "time": 19,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 76,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 477,
+    "y": 1219
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 76,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2619,
+   "wave": 3,
+   "time": 19,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 77,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 452,
+    "y": 1384
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 77,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2709,
+   "wave": 3,
+   "time": 17,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 78,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 344,
+    "y": 1127
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 78,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2781,
+   "wave": 3,
+   "time": 16,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 79,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 278,
+    "y": 1379
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 79,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2817,
+   "wave": 4,
+   "time": 15,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 81,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 577,
+    "y": 1390
+   },
+   "changed": [
+    {
+     "instance": 81,
+     "def": "brute",
+     "before": 3,
+     "after": 2
+    }
+   ],
+   "gone": [],
+   "near": 3,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2835,
+   "wave": 4,
+   "time": 15,
+   "kind": "beam",
+   "outcome": "hit-not-dead",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 81,
+    "def": "brute",
+    "health": 2
+   },
+   "tap": {
+    "x": 571,
+    "y": 1374
+   },
+   "changed": [
+    {
+     "instance": 81,
+     "def": "brute",
+     "before": 2,
+     "after": 1
+    }
+   ],
+   "gone": [],
+   "near": 2,
+   "feedback": [
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2853,
+   "wave": 4,
+   "time": 15,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 81,
+    "def": "brute",
+    "health": 1
+   },
+   "tap": {
+    "x": 573,
+    "y": 1365
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2871,
+   "wave": 4,
+   "time": 15,
+   "kind": "cask",
+   "outcome": "cask",
+   "oilBefore": 0,
+   "oilAfter": 3,
+   "aimed": {
+    "instance": 83,
+    "def": "cask",
+    "health": null
+   },
+   "tap": {
+    "x": 61,
+    "y": 958
+   },
+   "changed": [],
+   "gone": [],
+   "near": 0,
+   "feedback": [
+    "collect"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2889,
+   "wave": 4,
+   "time": 14,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 80,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 466,
+    "y": 1306
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 80,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 2,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2907,
+   "wave": 4,
+   "time": 14,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 81,
+    "def": "brute",
+    "health": 1
+   },
+   "tap": {
+    "x": 568,
+    "y": 1324
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 81,
+     "def": "brute",
+     "before": 1
+    }
+   ],
+   "near": 2,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2925,
+   "wave": 4,
+   "time": 14,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 82,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 571,
+    "y": 1396
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 82,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2943,
+   "wave": 4,
+   "time": 14,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 85,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 563,
+    "y": 1185
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 85,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2961,
+   "wave": 4,
+   "time": 13,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 86,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 474,
+    "y": 1379
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2979,
+   "wave": 4,
+   "time": 13,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 86,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 462,
+    "y": 1326
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 86,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 2997,
+   "wave": 4,
+   "time": 13,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 88,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 356,
+    "y": 1133
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3015,
+   "wave": 4,
+   "time": 12,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 88,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 362,
+    "y": 1105
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3033,
+   "wave": 4,
+   "time": 12,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 88,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 350,
+    "y": 1081
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 88,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3051,
+   "wave": 4,
+   "time": 12,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 515,
+    "y": 1369
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3069,
+   "wave": 4,
+   "time": 12,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 490,
+    "y": 1351
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3087,
+   "wave": 4,
+   "time": 11,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 480,
+    "y": 1318
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3105,
+   "wave": 4,
+   "time": 11,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 91,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 300,
+    "y": 1221
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 91,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3123,
+   "wave": 4,
+   "time": 11,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 496,
+    "y": 1269
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3141,
+   "wave": 4,
+   "time": 10,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 484,
+    "y": 1255
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3159,
+   "wave": 4,
+   "time": 10,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 467,
+    "y": 1221
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3177,
+   "wave": 4,
+   "time": 10,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 84,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 477,
+    "y": 1204
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 84,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3195,
+   "wave": 4,
+   "time": 9,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 87,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 558,
+    "y": 1203
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3213,
+   "wave": 4,
+   "time": 9,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 96,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 475,
+    "y": 1154
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3231,
+   "wave": 4,
+   "time": 9,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 96,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 473,
+    "y": 1138
+   },
+   "changed": [],
+   "gone": [],
+   "near": 4,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3249,
+   "wave": 4,
+   "time": 9,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 96,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 457,
+    "y": 1114
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 96,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3267,
+   "wave": 4,
+   "time": 8,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 87,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 544,
+    "y": 1113
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3285,
+   "wave": 4,
+   "time": 8,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 87,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 529,
+    "y": 1088
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3303,
+   "wave": 4,
+   "time": 8,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 87,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 522,
+    "y": 1068
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3321,
+   "wave": 4,
+   "time": 7,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 87,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 530,
+    "y": 1033
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 87,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3339,
+   "wave": 4,
+   "time": 7,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 94,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 205,
+    "y": 1026
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3357,
+   "wave": 4,
+   "time": 7,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 94,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 198,
+    "y": 1004
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3375,
+   "wave": 4,
+   "time": 7,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 94,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 217,
+    "y": 975
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 94,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3393,
+   "wave": 4,
+   "time": 6,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 90,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 413,
+    "y": 991
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3411,
+   "wave": 4,
+   "time": 6,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 90,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 421,
+    "y": 963
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3429,
+   "wave": 4,
+   "time": 6,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 90,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 431,
+    "y": 944
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3447,
+   "wave": 4,
+   "time": 5,
+   "kind": "cask",
+   "outcome": "cask",
+   "oilBefore": 1,
+   "oilAfter": 4,
+   "aimed": {
+    "instance": 103,
+    "def": "cask",
+    "health": null
+   },
+   "tap": {
+    "x": 88,
+    "y": 959
+   },
+   "changed": [],
+   "gone": [],
+   "near": 0,
+   "feedback": [
+    "collect"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3465,
+   "wave": 4,
+   "time": 5,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "aimed": {
+    "instance": 90,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 405,
+    "y": 889
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 90,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3483,
+   "wave": 4,
+   "time": 5,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "aimed": {
+    "instance": 89,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 321,
+    "y": 927
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 89,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 2,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3501,
+   "wave": 4,
+   "time": 5,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 92,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 494,
+    "y": 897
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 92,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3519,
+   "wave": 4,
+   "time": 4,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "aimed": {
+    "instance": 97,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 221,
+    "y": 869
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 97,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 2,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3537,
+   "wave": 4,
+   "time": 4,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 100,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 259,
+    "y": 949
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 100,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 2,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3555,
+   "wave": 4,
+   "time": 4,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 99,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 316,
+    "y": 993
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3573,
+   "wave": 4,
+   "time": 3,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 99,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 330,
+    "y": 970
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3591,
+   "wave": 4,
+   "time": 3,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 99,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 339,
+    "y": 942
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 99,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3609,
+   "wave": 4,
+   "time": 3,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 105,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 457,
+    "y": 943
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3627,
+   "wave": 4,
+   "time": 3,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 105,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 436,
+    "y": 917
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3645,
+   "wave": 4,
+   "time": 2,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 105,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 430,
+    "y": 898
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3663,
+   "wave": 4,
+   "time": 2,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 105,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 428,
+    "y": 868
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 105,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3681,
+   "wave": 4,
+   "time": 2,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 104,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 485,
+    "y": 830
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3699,
+   "wave": 4,
+   "time": 1,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 104,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 466,
+    "y": 781
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3717,
+   "wave": 4,
+   "time": 1,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 104,
+    "def": "wisp",
+    "health": 1
+   },
+   "tap": {
+    "x": 456,
+    "y": 729
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 104,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3735,
+   "wave": 4,
+   "time": 1,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 101,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 347,
+    "y": 850
+   },
+   "changed": [],
+   "gone": [],
+   "near": 3,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3753,
+   "wave": 4,
+   "time": 1,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 101,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 358,
+    "y": 820
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 116,
+     "def": "wisp",
+     "before": 1
+    },
+    {
+     "instance": 115,
+     "def": "obj-rzx43n",
+     "before": 1
+    },
+    {
+     "instance": 114,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 3,
+   "feedback": [
+    "victory"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3771,
+   "wave": 4,
+   "time": 0,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 117,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 377,
+    "y": 1322
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3789,
+   "wave": 4,
+   "time": 0,
+   "kind": "beam",
+   "outcome": "kill",
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 118,
+    "def": "obj-rzx43n",
+    "health": 1
+   },
+   "tap": {
+    "x": 232,
+    "y": 1180
+   },
+   "changed": [],
+   "gone": [
+    {
+     "instance": 118,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "near": 1,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3807,
+   "wave": 4,
+   "time": 0,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 117,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 374,
+    "y": 1296
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  },
+  {
+   "frame": 3825,
+   "wave": 4,
+   "time": 0,
+   "kind": "beam",
+   "outcome": "no-oil",
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "aimed": {
+    "instance": 117,
+    "def": "brute",
+    "health": 3
+   },
+   "tap": {
+    "x": 377,
+    "y": 1284
+   },
+   "changed": [],
+   "gone": [],
+   "near": 1,
+   "feedback": [],
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   }
+  }
+ ],
+ "timeline": [
+  {
+   "f": 45,
+   "t": 60,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 63,
+   "t": 60,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 81,
+   "t": 60,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 99,
+   "t": 59,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 117,
+   "t": 59,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 135,
+   "t": 59,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 153,
+   "t": 59,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 171,
+   "t": 58,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 189,
+   "t": 58,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 207,
+   "t": 58,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 225,
+   "t": 57,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 243,
+   "t": 57,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 261,
+   "t": 57,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 279,
+   "t": 56,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 297,
+   "t": 56,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 315,
+   "t": 56,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 333,
+   "t": 56,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 351,
+   "t": 55,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 369,
+   "t": 55,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 387,
+   "t": 55,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 405,
+   "t": 54,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 423,
+   "t": 54,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 441,
+   "t": 54,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 459,
+   "t": 53,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 477,
+   "t": 53,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 495,
+   "t": 53,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 513,
+   "t": 53,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 531,
+   "t": 52,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 549,
+   "t": 52,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 567,
+   "t": 52,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 585,
+   "t": 51,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 603,
+   "t": 51,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 621,
+   "t": 51,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 639,
+   "t": 51,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 657,
+   "t": 50,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 675,
+   "t": 50,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 693,
+   "t": 50,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 711,
+   "t": 49,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 729,
+   "t": 49,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 747,
+   "t": 49,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 765,
+   "t": 48,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 783,
+   "t": 48,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 801,
+   "t": 48,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 819,
+   "t": 48,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 837,
+   "t": 47,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 855,
+   "t": 47,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 873,
+   "t": 47,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 891,
+   "t": 46,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 909,
+   "t": 46,
+   "wave": 1,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 927,
+   "t": 46,
+   "wave": 1,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 945,
+   "t": 46,
+   "wave": 1,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 963,
+   "t": 45,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 981,
+   "t": 45,
+   "wave": 2,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 999,
+   "t": 45,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1017,
+   "t": 44,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1035,
+   "t": 44,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1053,
+   "t": 44,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1071,
+   "t": 44,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1089,
+   "t": 43,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1107,
+   "t": 43,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1125,
+   "t": 43,
+   "wave": 2,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1143,
+   "t": 42,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1161,
+   "t": 42,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1179,
+   "t": 42,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1197,
+   "t": 41,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1215,
+   "t": 41,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1233,
+   "t": 41,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1251,
+   "t": 41,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1269,
+   "t": 40,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1287,
+   "t": 40,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1305,
+   "t": 40,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1323,
+   "t": 39,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1341,
+   "t": 39,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1359,
+   "t": 39,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1377,
+   "t": 39,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1395,
+   "t": 38,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1413,
+   "t": 38,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1431,
+   "t": 38,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1449,
+   "t": 37,
+   "wave": 2,
+   "oil": 6,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1467,
+   "t": 37,
+   "wave": 2,
+   "oil": 6,
+   "shades": 2,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1485,
+   "t": 37,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1503,
+   "t": 37,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1521,
+   "t": 36,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1539,
+   "t": 36,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1557,
+   "t": 36,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1575,
+   "t": 35,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1593,
+   "t": 35,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1611,
+   "t": 35,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1629,
+   "t": 34,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1647,
+   "t": 34,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1665,
+   "t": 34,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1683,
+   "t": 34,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1701,
+   "t": 33,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1719,
+   "t": 33,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1737,
+   "t": 33,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1755,
+   "t": 32,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1773,
+   "t": 32,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1791,
+   "t": 32,
+   "wave": 2,
+   "oil": 6,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1809,
+   "t": 32,
+   "wave": 2,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1827,
+   "t": 31,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1845,
+   "t": 31,
+   "wave": 2,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1863,
+   "t": 31,
+   "wave": 2,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1881,
+   "t": 30,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1899,
+   "t": 30,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1917,
+   "t": 30,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1935,
+   "t": 29,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1953,
+   "t": 29,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1971,
+   "t": 29,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 1989,
+   "t": 29,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2007,
+   "t": 28,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2025,
+   "t": 28,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2043,
+   "t": 28,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2061,
+   "t": 27,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2079,
+   "t": 27,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2097,
+   "t": 27,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2115,
+   "t": 27,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2133,
+   "t": 26,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2151,
+   "t": 26,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2169,
+   "t": 26,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2187,
+   "t": 25,
+   "wave": 3,
+   "oil": 4,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2205,
+   "t": 25,
+   "wave": 3,
+   "oil": 4,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2223,
+   "t": 25,
+   "wave": 3,
+   "oil": 3,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2241,
+   "t": 25,
+   "wave": 3,
+   "oil": 2,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2259,
+   "t": 24,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2277,
+   "t": 24,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2295,
+   "t": 24,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2313,
+   "t": 24,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2331,
+   "t": 23,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2349,
+   "t": 23,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2367,
+   "t": 23,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2385,
+   "t": 22,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2403,
+   "t": 22,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2421,
+   "t": 22,
+   "wave": 3,
+   "oil": 5,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2439,
+   "t": 21,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2457,
+   "t": 21,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2475,
+   "t": 21,
+   "wave": 3,
+   "oil": 5,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2493,
+   "t": 21,
+   "wave": 3,
+   "oil": 4,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2511,
+   "t": 20,
+   "wave": 3,
+   "oil": 4,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2529,
+   "t": 20,
+   "wave": 3,
+   "oil": 3,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2547,
+   "t": 20,
+   "wave": 3,
+   "oil": 3,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2565,
+   "t": 20,
+   "wave": 3,
+   "oil": 2,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2583,
+   "t": 19,
+   "wave": 3,
+   "oil": 2,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2601,
+   "t": 19,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2619,
+   "t": 19,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2637,
+   "t": 18,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2655,
+   "t": 18,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2673,
+   "t": 18,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2691,
+   "t": 17,
+   "wave": 3,
+   "oil": 2,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2709,
+   "t": 17,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2727,
+   "t": 17,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2745,
+   "t": 17,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2763,
+   "t": 16,
+   "wave": 3,
+   "oil": 2,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2781,
+   "t": 16,
+   "wave": 3,
+   "oil": 2,
+   "shades": 1,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2799,
+   "t": 16,
+   "wave": 3,
+   "oil": 1,
+   "shades": 0,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2817,
+   "t": 15,
+   "wave": 4,
+   "oil": 1,
+   "shades": 3,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2835,
+   "t": 15,
+   "wave": 4,
+   "oil": 1,
+   "shades": 3,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2853,
+   "t": 15,
+   "wave": 4,
+   "oil": 0,
+   "shades": 3,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2871,
+   "t": 15,
+   "wave": 4,
+   "oil": 0,
+   "shades": 3,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2889,
+   "t": 14,
+   "wave": 4,
+   "oil": 3,
+   "shades": 4,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2907,
+   "t": 14,
+   "wave": 4,
+   "oil": 3,
+   "shades": 3,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 2925,
+   "t": 14,
+   "wave": 4,
+   "oil": 2,
+   "shades": 2,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2943,
+   "t": 14,
+   "wave": 4,
+   "oil": 1,
+   "shades": 4,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2961,
+   "t": 13,
+   "wave": 4,
+   "oil": 0,
+   "shades": 3,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2979,
+   "t": 13,
+   "wave": 4,
+   "oil": 1,
+   "shades": 3,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 2997,
+   "t": 13,
+   "wave": 4,
+   "oil": 0,
+   "shades": 3,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3015,
+   "t": 12,
+   "wave": 4,
+   "oil": 0,
+   "shades": 3,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3033,
+   "t": 12,
+   "wave": 4,
+   "oil": 1,
+   "shades": 3,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3051,
+   "t": 12,
+   "wave": 4,
+   "oil": 0,
+   "shades": 4,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3069,
+   "t": 12,
+   "wave": 4,
+   "oil": 0,
+   "shades": 4,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3087,
+   "t": 11,
+   "wave": 4,
+   "oil": 0,
+   "shades": 4,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3105,
+   "t": 11,
+   "wave": 4,
+   "oil": 1,
+   "shades": 6,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3123,
+   "t": 11,
+   "wave": 4,
+   "oil": 0,
+   "shades": 5,
+   "brutes": 0,
+   "lives": 3
+  },
+  {
+   "f": 3141,
+   "t": 10,
+   "wave": 4,
+   "oil": 0,
+   "shades": 6,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3159,
+   "t": 10,
+   "wave": 4,
+   "oil": 0,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3177,
+   "t": 10,
+   "wave": 4,
+   "oil": 1,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3195,
+   "t": 9,
+   "wave": 4,
+   "oil": 0,
+   "shades": 7,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3213,
+   "t": 9,
+   "wave": 4,
+   "oil": 0,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3231,
+   "t": 9,
+   "wave": 4,
+   "oil": 0,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3249,
+   "t": 9,
+   "wave": 4,
+   "oil": 1,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3267,
+   "t": 8,
+   "wave": 4,
+   "oil": 0,
+   "shades": 8,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3285,
+   "t": 8,
+   "wave": 4,
+   "oil": 0,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3303,
+   "t": 8,
+   "wave": 4,
+   "oil": 0,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3321,
+   "t": 7,
+   "wave": 4,
+   "oil": 1,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3339,
+   "t": 7,
+   "wave": 4,
+   "oil": 0,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3357,
+   "t": 7,
+   "wave": 4,
+   "oil": 0,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3375,
+   "t": 7,
+   "wave": 4,
+   "oil": 1,
+   "shades": 10,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3393,
+   "t": 6,
+   "wave": 4,
+   "oil": 0,
+   "shades": 11,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3411,
+   "t": 6,
+   "wave": 4,
+   "oil": 0,
+   "shades": 11,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3429,
+   "t": 6,
+   "wave": 4,
+   "oil": 0,
+   "shades": 12,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3447,
+   "t": 5,
+   "wave": 4,
+   "oil": 1,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3465,
+   "t": 5,
+   "wave": 4,
+   "oil": 4,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3483,
+   "t": 5,
+   "wave": 4,
+   "oil": 3,
+   "shades": 13,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3501,
+   "t": 5,
+   "wave": 4,
+   "oil": 2,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3519,
+   "t": 4,
+   "wave": 4,
+   "oil": 2,
+   "shades": 13,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3537,
+   "t": 4,
+   "wave": 4,
+   "oil": 1,
+   "shades": 12,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3555,
+   "t": 4,
+   "wave": 4,
+   "oil": 0,
+   "shades": 12,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3573,
+   "t": 3,
+   "wave": 4,
+   "oil": 0,
+   "shades": 12,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3591,
+   "t": 3,
+   "wave": 4,
+   "oil": 1,
+   "shades": 13,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3609,
+   "t": 3,
+   "wave": 4,
+   "oil": 0,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3627,
+   "t": 3,
+   "wave": 4,
+   "oil": 0,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3645,
+   "t": 2,
+   "wave": 4,
+   "oil": 0,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3663,
+   "t": 2,
+   "wave": 4,
+   "oil": 1,
+   "shades": 15,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3681,
+   "t": 2,
+   "wave": 4,
+   "oil": 0,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3699,
+   "t": 1,
+   "wave": 4,
+   "oil": 0,
+   "shades": 14,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3717,
+   "t": 1,
+   "wave": 4,
+   "oil": 1,
+   "shades": 16,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3735,
+   "t": 1,
+   "wave": 4,
+   "oil": 0,
+   "shades": 15,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3753,
+   "t": 1,
+   "wave": 4,
+   "oil": 0,
+   "shades": 16,
+   "brutes": 2,
+   "lives": 3
+  },
+  {
+   "f": 3771,
+   "t": 0,
+   "wave": 4,
+   "oil": 0,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3789,
+   "t": 0,
+   "wave": 4,
+   "oil": 1,
+   "shades": 2,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3807,
+   "t": 0,
+   "wave": 4,
+   "oil": 0,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  },
+  {
+   "f": 3825,
+   "t": 0,
+   "wave": 4,
+   "oil": 0,
+   "shades": 1,
+   "brutes": 1,
+   "lives": 3
+  }
+ ],
+ "lab": {
+  "calls": 627,
+  "bytes": 2112207
+ }
+}
