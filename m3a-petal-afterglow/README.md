@@ -1,0 +1,9 @@
+# Petal Afterglow — one independent M3.A authoring trial
+
+Original compact touch game by one fresh-context agent using official docs/tools/new original-art workflow, batching, Lab and verified exporter. Five original vector assets, no external art/audio/providers/dependencies or engine changes. Hold to guide a moth, collect four blossoms before dusk, avoid the rose thorn; win/loss/retry verified through normal inputs. Distinct paper-cut botanical direction; no enjoyment or phone-performance claim.
+
+Exact original trial files/verified export are copied unchanged; export-web.zip retains the verified bytes/filename. Verification source a6a914f and hashes are preserved in verification.json. A later editor-only BMP compatibility/test-journal correction does not change player bytes or this game's data. Source correspondence/final CI is recorded in the engine's M3A report, not retroactively substituted into this receipt.
+
+Recorded window516.851125s includes authoring/testing, excluding a few unmeasured early doc-read seconds. Eight wrapped CLI subprocesses returned7698 stdout bytes; additional discovery and interactive Lab accounting are separate. One art dimension repair, one CLI envelope repair and an initial EOF/TTY host issue were recorded. No screenshot-driven redesign/repeated agent. Raw metrics/report/operation log/recording retained; model tool calls/provider tokens/cost unavailable, no economic ranking.
+
+Lab1850 manual frames/10 inputs/9 observations (5 state,4 PNG), win/hazard loss/dusk loss/retries, no overrides/errors; both sessions released. Eight design/tall survey captures and one exporter visitor capture are separate. All12 Lab/survey screenshots were agent-inspected; this is not physical-device acceptance. Optional human feedback: device, visual identity/readability, controls/smoothness/enjoyment, defects. Numerical ratings remain pending. No merge/deployment claimed.

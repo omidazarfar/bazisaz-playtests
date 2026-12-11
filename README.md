@@ -83,3 +83,7 @@ New directories `blinkstrike-vfx-designed-final/`, `blinkstrike-vfx-minimal-fina
 ## F exploratory pilot (draft review)
 
 [Pulse Harbor three-method pilot](f-pilot/README.md): one candidate per method, qualified functional evidence, no cost/quality winner or submitted human rating. Separate f-pilot-* folders preserve every historical build. C official export is verified on engine09ccb066528747d03663089683b7025af3d54d4f. New pages become live only after an approved merge/deployment; draft creation is not publication.
+
+## M3.A review artifacts
+
+`m3a-pulse-harbor-visual/` is one controlled visual-only Pulse Harbor revision; original f-pilot-* folders remain unchanged. `m3a-petal-afterglow/` is one clean-context original-art authoring trial. Both use official self-contained verified exports with explicit raw provenance/results/limitations. Human comparison/quality remains pending; draft artifacts do not imply live deployment, merge or a cost/quality winner. Engine scope is M3.0/M3.A only.
