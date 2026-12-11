@@ -1,0 +1,22 @@
+{
+  "PHASER-LICENSE.txt": {
+    "bytes": 1120,
+    "sha256": "080f3d5539e766bb556df5b8e86c4f5d581ece35c692b80956ca352b84d29134"
+  },
+  "game.js": {
+    "bytes": 11133,
+    "sha256": "5793366e1c45cd7bc4bb9e3ae15ec342f9e8295bda38c432b5716964fded0b65"
+  },
+  "index.html": {
+    "bytes": 954,
+    "sha256": "7039609dfe334701cbb93737d0e23890762c8db06655bb647975bf354c5fafe3"
+  },
+  "phaser-3.90.0.min.js": {
+    "bytes": 1196122,
+    "sha256": "e92ddef111ba42e92d316979c732311757093688ea1810591cb7aa2858eba7a7"
+  },
+  "verify-logic.cjs": {
+    "bytes": 2100,
+    "sha256": "55798a8c27eb1d4c62b71a38bd7ac4f54a5d63b54ea5b9fb9fe8ccba69f097f0"
+  }
+}

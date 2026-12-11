@@ -1,5 +1,37 @@
 [
  {
+  "slug": "f-pilot-canvas",
+  "kind": "page",
+  "title": "Pulse Harbor — Canvas pilot",
+  "about": "Hold, drag and release to dash through a small harbor. Original direct Canvas/JavaScript candidate from the F exploratory pilot; human quality pending.",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Pilot results": "../f-pilot/README.md"
+  }
+ },
+ {
+  "slug": "f-pilot-phaser",
+  "kind": "page",
+  "title": "Pulse Harbor — Phaser pilot",
+  "about": "Same concise brief, independently authored with Phaser3.90.0. Local framework included; no external art/audio. Exploratory candidate, not a quality winner.",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Pilot results": "../f-pilot/README.md"
+  }
+ },
+ {
+  "slug": "f-pilot-bazisaz",
+  "title": "Pulse Harbor — Bazisaz F pilot",
+  "about": "Same concise brief, independently authored as declarative game data using official tools. Verified F export; optional human quality/device feedback pending.",
+  "orientation": "portrait",
+  "zip": "f-pilot-bazisaz-web.zip",
+  "links": {
+   "Instructions and limits": "README.md",
+   "Export verification": "verification.json",
+   "Pilot results": "../f-pilot/README.md"
+  }
+ },
+ {
   "slug": "wispherd",
   "title": "Wispherd — independent original",
   "about": "Original game designed and built by an independent agent with Bazisaz tools only (no code). Lead lost wisps home by lantern light across three nights. Human rating pending.",

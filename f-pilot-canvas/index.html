@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#09141f">
+  <title>Pulse Harbor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game" aria-label="Pulse Harbor game">
+    <canvas id="game" width="360" height="640" aria-label="Collect five sparks, avoid two sentries, then reach the exit. Hold and drag toward a destination; release to dash. Thin walls stop your dash."></canvas>
+    <button id="restart" class="restart" aria-label="Restart game">↻ Reset</button>
+    <section id="result" class="result" hidden aria-live="polite">
+      <div class="card">
+        <p id="result-eyebrow" class="eyebrow"></p>
+        <h1 id="result-title"></h1>
+        <p id="result-detail"></p>
+        <button id="retry">Try again</button>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
