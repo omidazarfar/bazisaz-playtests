@@ -1,0 +1,475 @@
+[
+ {
+  "op": "updateRule",
+  "scene": "level-1",
+  "id": "rule-tc7ccz",
+  "changes": {
+   "then": [
+    {
+     "type": "setValue",
+     "target": {
+      "by": "id",
+      "id": "lamp"
+     },
+     "name": "oil",
+     "op": "subtract",
+     "amount": 1
+    },
+    {
+     "type": "damage",
+     "target": "first",
+     "amount": 1
+    },
+    {
+     "type": "feedback",
+     "event": "hit",
+     "target": "first",
+     "color": "#f6c56b"
+    },
+    {
+     "type": "setValue",
+     "target": "first",
+     "name": "hits",
+     "op": "subtract",
+     "amount": 1
+    }
+   ],
+   "otherwise": [
+    {
+     "type": "floatText",
+     "target": "first",
+     "text": "No oil!",
+     "color": "#ff6b6b",
+     "size": 34
+    },
+    {
+     "type": "effect",
+     "target": {
+      "by": "tag",
+      "tag": "oil-pip"
+     },
+     "kind": "pop",
+     "seconds": 0.25
+    }
+   ],
+   "note": "Beam: tap a shade, 1 oil per hit. Blocked beams say so at the finger; brutes count down"
+  }
+ },
+ {
+  "op": "updatePrefab",
+  "scene": "level-1",
+  "id": "brute",
+  "changes": {
+   "values": {
+    "bite": 2,
+    "pts": 5,
+    "hits": 3
+   }
+  }
+ },
+ {
+  "op": "updateRule",
+  "scene": "level-1",
+  "id": "oil-pips",
+  "changes": {
+   "sub": [
+    {
+     "id": "pip-s1",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 1
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-1"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-1"
+       },
+       "opacity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "pip-s2",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 2
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-2"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-2"
+       },
+       "opacity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "pip-s3",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 3
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-3"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-3"
+       },
+       "opacity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "pip-s4",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 4
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-4"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-4"
+       },
+       "opacity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "pip-s5",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 5
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-5"
+       },
+       "opacity": 1
+      },
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "flare-btn"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-5"
+       },
+       "opacity": 0.18
+      },
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "flare-btn"
+       },
+       "opacity": 0.45
+      }
+     ]
+    },
+    {
+     "id": "pip-s6",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 6
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-6"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "id",
+        "id": "pip-6"
+       },
+       "opacity": 0.18
+      }
+     ]
+    },
+    {
+     "id": "flare-ready",
+     "condition": {
+      "name": "oil",
+      "of": {
+       "by": "id",
+       "id": "lamp"
+      },
+      "op": ">=",
+      "value": 5
+     },
+     "then": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "tag",
+        "tag": "flare"
+       },
+       "opacity": 1
+      }
+     ],
+     "otherwise": [
+      {
+       "type": "setOpacity",
+       "target": {
+        "by": "tag",
+        "tag": "flare"
+       },
+       "opacity": 0.4
+      }
+     ]
+    }
+   ],
+   "note": "Show oil as six drops; the FLARE button lights up at 5 oil"
+  }
+ },
+ {
+  "op": "updateRule",
+  "scene": "level-1",
+  "id": "tide-surge",
+  "changes": {
+   "when": {
+    "type": "every",
+    "seconds": 1.4
+   },
+   "note": "Tide 4: the surge (1.4 s, was 0.9 s: demand outran oil)"
+  }
+ },
+ {
+  "op": "updateRule",
+  "scene": "level-1",
+  "id": "tide-3",
+  "changes": {
+   "then": [
+    {
+     "type": "setText",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     },
+     "text": "BRUTES: 3 beams each. Watch \"2 more\""
+    },
+    {
+     "type": "show",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     }
+    },
+    {
+     "type": "effect",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     },
+     "kind": "pop",
+     "seconds": 0.4
+    },
+    {
+     "type": "wait",
+     "seconds": 2.5
+    },
+    {
+     "type": "hide",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "op": "updateRule",
+  "scene": "level-1",
+  "id": "tide-4",
+  "changes": {
+   "then": [
+    {
+     "type": "setText",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     },
+     "text": "THE TIDE SURGES! Tap FLARE when they swarm"
+    },
+    {
+     "type": "show",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     }
+    },
+    {
+     "type": "effect",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     },
+     "kind": "pop",
+     "seconds": 0.4
+    },
+    {
+     "type": "wait",
+     "seconds": 2.5
+    },
+    {
+     "type": "hide",
+     "target": {
+      "by": "id",
+      "id": "banner"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "op": "addRule",
+  "scene": "level-1",
+  "value": {
+   "id": "brute-2-more",
+   "when": {
+    "type": "value",
+    "target": {
+     "by": "tag",
+     "tag": "shade"
+    },
+    "name": "hits",
+    "op": "==",
+    "value": 2
+   },
+   "then": [
+    {
+     "type": "floatText",
+     "target": "first",
+     "text": "2 more",
+     "color": "#f6c56b",
+     "size": 30
+    }
+   ],
+   "group": "Tides",
+   "note": "A brute says how many beams it still needs"
+  }
+ },
+ {
+  "op": "addRule",
+  "scene": "level-1",
+  "value": {
+   "id": "brute-1-more",
+   "when": {
+    "type": "value",
+    "target": {
+     "by": "tag",
+     "tag": "shade"
+    },
+    "name": "hits",
+    "op": "==",
+    "value": 1
+   },
+   "then": [
+    {
+     "type": "floatText",
+     "target": "first",
+     "text": "1 more!",
+     "color": "#ffd98a",
+     "size": 32
+    }
+   ],
+   "group": "Tides"
+  }
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "game": "game",
+  "slug": "m3b-last-lamp-final",
+  "build": {
+    "engineCommit": "c04736424e56b8fde54869fea79c0cd76bcad7cb",
+    "playerSha256": "7092e584f87ca71de1c8b13e8b34c7886c824a4f7fe4a37876412c0ede4819c3",
+    "editorSha256": "963936dd7b7ff0ee949f2baeab6532ce4a54a377b46767fd9f974933d3cbd8c5"
+  },
+  "export": {
+    "htmlSha256": "dd5cc4ccc70531c1b82d5d205597c569ffa0f110ae2d889bcbd2bf49dfa4ee8a",
+    "zipSha256": "4380e994eda0612131d2a6a770a1004da779a4e9b328602d9f5da6a87c763250",
+    "bytes": {
+      "html": 2565168,
+      "zip": 2565286
+    },
+    "projectSha256": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-11T22:27:59.806Z"
+}

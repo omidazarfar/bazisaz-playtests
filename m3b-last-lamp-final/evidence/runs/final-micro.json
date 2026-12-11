@@ -1,0 +1,825 @@
+{
+ "game": "lamp-final",
+ "cases": [
+  {
+   "case": "A-valid-attack",
+   "frame": 273,
+   "wave": 1,
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "pointer": {
+    "x": 215,
+    "y": 1392
+   },
+   "aimed": {
+    "instance": 38,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 179.80482138775002,
+     "y": 1357.0820596474744,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 38,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 2
+  },
+  {
+   "case": "C-flare-drain",
+   "frame": 300,
+   "wave": 1,
+   "oilBefore": 6,
+   "oilAfter": 1,
+   "pointer": {
+    "x": 600,
+    "y": 195
+   },
+   "aimed": null,
+   "beam": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 39,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": null,
+   "feedback": [
+    "destroy",
+    "attack"
+   ],
+   "nearby": null
+  },
+  {
+   "case": "C-last-oil",
+   "frame": 516,
+   "wave": 1,
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "pointer": {
+    "x": 199,
+    "y": 973
+   },
+   "aimed": {
+    "instance": 40,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 164.0618322312619,
+     "y": 938.3383271800147,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 40,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "C-no-oil",
+   "skipped": "oil 3"
+  },
+  {
+   "case": "C-after-regen",
+   "frame": 518,
+   "wave": 1,
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "pointer": {
+    "x": 416,
+    "y": 1446
+   },
+   "aimed": {
+    "instance": 41,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 381.01506092636,
+     "y": 1410.7015764190517,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 41,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "F-miss-60px-right",
+   "frame": 701,
+   "wave": 1,
+   "oilBefore": 5,
+   "oilAfter": 5,
+   "pointer": {
+    "x": 577,
+    "y": 990
+   },
+   "aimed": {
+    "instance": 42,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 446.60775475536417,
+     "y": 955.4423131950315,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 0,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [],
+   "aimedAfter": 1,
+   "feedback": [],
+   "nearby": 1
+  },
+  {
+   "case": "F-padded-10px-right",
+   "frame": 704,
+   "wave": 1,
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "pointer": {
+    "x": 525,
+    "y": 986
+   },
+   "aimed": {
+    "instance": 42,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 444.81386058531115,
+     "y": 951.2889263219913,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 0,
+    "padded": 1,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 42,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "F-assisted-28px-right",
+   "frame": 707,
+   "wave": 1,
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "pointer": {
+    "x": 613,
+    "y": 1393
+   },
+   "aimed": {
+    "instance": 44,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 515.38298729087,
+     "y": 1358.2909142978729,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 0,
+    "padded": 0,
+    "assisted": 1
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 44,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "D-double-tap-same-crawler",
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "beamMatched": 1,
+   "beamPassed": 1,
+   "aimedAfter": "gone"
+  },
+  {
+   "case": "B-brute-tap-1",
+   "frame": 2162,
+   "wave": 3,
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "pointer": {
+    "x": 337,
+    "y": 1155
+   },
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 3,
+    "box": {
+     "x": 282.0619224758915,
+     "y": 1100.1456698481293,
+     "w": 110,
+     "h": 110
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 3,
+     "after": 2
+    }
+   ],
+   "destroyed": [],
+   "aimedAfter": 2,
+   "feedback": [
+    "hit"
+   ],
+   "nearby": 3,
+   "shot": "/tmp/claude-0/s/784432144882/scratchpad/m3bf/lamp/games/playtest-73d4fae2-741e-4bd7-8a5e-94f4c04ce3d1-0-2165-367.png"
+  },
+  {
+   "case": "B-brute-tap-2",
+   "frame": 2175,
+   "wave": 3,
+   "oilBefore": 6,
+   "oilAfter": 5,
+   "pointer": {
+    "x": 339,
+    "y": 1147
+   },
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 2,
+    "box": {
+     "x": 284.06597808497224,
+     "y": 1092.3483322190398,
+     "w": 110,
+     "h": 110
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 2,
+     "after": 1
+    }
+   ],
+   "destroyed": [],
+   "aimedAfter": 1,
+   "feedback": [
+    "hit"
+   ],
+   "nearby": 3
+  },
+  {
+   "case": "B-brute-tap-3",
+   "frame": 2188,
+   "wave": 3,
+   "oilBefore": 5,
+   "oilAfter": 4,
+   "pointer": {
+    "x": 341,
+    "y": 1139
+   },
+   "aimed": {
+    "instance": 68,
+    "def": "brute",
+    "health": 1,
+    "box": {
+     "x": 285.6623275642251,
+     "y": 1084.4290335255203,
+     "w": 110,
+     "h": 110
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 68,
+     "def": "brute",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 3
+  },
+  {
+   "case": "C-drain-0",
+   "frame": 2201,
+   "wave": 3,
+   "oilBefore": 4,
+   "oilAfter": 3,
+   "pointer": {
+    "x": 353,
+    "y": 701
+   },
+   "aimed": {
+    "instance": 64,
+    "def": "wisp",
+    "health": 1,
+    "box": {
+     "x": 328.17350530279674,
+     "y": 671.3531948670835,
+     "w": 50,
+     "h": 60
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 64,
+     "def": "wisp",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "C-drain-1",
+   "frame": 2203,
+   "wave": 3,
+   "oilBefore": 3,
+   "oilAfter": 2,
+   "pointer": {
+    "x": 234,
+    "y": 997
+   },
+   "aimed": {
+    "instance": 65,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 199.42192050276242,
+     "y": 962.0294775021399,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [
+    {
+     "instance": 65,
+     "def": "obj-rzx43n",
+     "before": 1,
+     "after": 0
+    }
+   ],
+   "destroyed": [],
+   "aimedAfter": 0,
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 2
+  },
+  {
+   "case": "C-drain-2",
+   "frame": 2205,
+   "wave": 3,
+   "oilBefore": 2,
+   "oilAfter": 1,
+   "pointer": {
+    "x": 234,
+    "y": 997
+   },
+   "aimed": {
+    "instance": 65,
+    "def": "obj-rzx43n",
+    "health": 0,
+    "box": {
+     "x": 199.43421313165214,
+     "y": 961.7511522618538,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 65,
+     "def": "obj-rzx43n",
+     "before": 0
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [],
+   "nearby": 2
+  },
+  {
+   "case": "C-drain-3",
+   "frame": 2207,
+   "wave": 3,
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "pointer": {
+    "x": 488,
+    "y": 1029
+   },
+   "aimed": {
+    "instance": 67,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 452.9432750904263,
+     "y": 993.7787704748735,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 67,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 1
+  },
+  {
+   "case": "C-no-oil",
+   "frame": 2209,
+   "wave": 3,
+   "oilBefore": 0,
+   "oilAfter": 0,
+   "pointer": {
+    "x": 256,
+    "y": 1074
+   },
+   "aimed": {
+    "instance": 63,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 220.64140859970487,
+     "y": 1038.523866994372,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 0,
+    "conditionFailed": 1,
+    "otherwise": 2
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [],
+   "aimedAfter": 1,
+   "feedback": [],
+   "nearby": 2,
+   "shot": "/tmp/claude-0/s/784432144882/scratchpad/m3bf/lamp/games/playtest-73d4fae2-741e-4bd7-8a5e-94f4c04ce3d1-0-2215-389.png"
+  },
+  {
+   "case": "C-after-regen-pressure",
+   "frame": 2247,
+   "wave": 3,
+   "oilBefore": 1,
+   "oilAfter": 0,
+   "pointer": {
+    "x": 244,
+    "y": 1022
+   },
+   "aimed": {
+    "instance": 63,
+    "def": "obj-rzx43n",
+    "health": 1,
+    "box": {
+     "x": 209.282321753473,
+     "y": 986.5546904691275,
+     "w": 70,
+     "h": 70
+    }
+   },
+   "beam": {
+    "matched": 1,
+    "conditionPassed": 1,
+    "conditionFailed": 0,
+    "otherwise": 0
+   },
+   "flare": {
+    "matched": 0,
+    "conditionPassed": 0,
+    "otherwise": 0
+   },
+   "input": {
+    "exact": 1,
+    "padded": 0,
+    "assisted": 0
+   },
+   "healthChanged": [],
+   "destroyed": [
+    {
+     "instance": 63,
+     "def": "obj-rzx43n",
+     "before": 1
+    }
+   ],
+   "aimedAfter": "gone",
+   "feedback": [
+    "destroy",
+    "hit"
+   ],
+   "nearby": 2
+  }
+ ],
+ "lab": {
+  "calls": 701,
+  "bytes": 2432467
+ }
+}
