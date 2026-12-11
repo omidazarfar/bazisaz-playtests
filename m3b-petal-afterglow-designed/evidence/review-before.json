@@ -1,0 +1,92 @@
+{
+ "facts": {
+  "scenes": 4,
+  "playableScenes": [
+   "garden"
+  ],
+  "endingScenes": [
+   "win",
+   "lost"
+  ],
+  "retryFromEveryEnding": true,
+  "linkedLevels": 0,
+  "perScene": [
+   {
+    "scene": "garden",
+    "rules": 5,
+    "objects": 11,
+    "hazards": 1,
+    "hazardMotions": [
+     "patrol"
+    ],
+    "timedChanges": 0,
+    "spawners": 0,
+    "sequences": 0,
+    "tutorials": 0,
+    "instantLoss": 1
+   }
+  ],
+  "variables": [
+   "score",
+   "dusk"
+  ],
+  "variablesInConditions": [
+   "dusk",
+   "score"
+  ],
+  "feedbackActions": 1
+ },
+ "intent": {
+  "present": false,
+  "problems": [],
+  "plan": null
+ },
+ "concerns": [
+  {
+   "id": "no-plan",
+   "confidence": "low",
+   "question": "What experience is this game for, and what does the player decide?",
+   "evidence": "No meta.design plan and none passed.",
+   "explained": false,
+   "consider": "read_guide {topic:\"game-design\"} and write a 5–10 line plan (action, objective, loop, one decision)."
+  },
+  {
+   "id": "one-unchanging-situation",
+   "confidence": "medium",
+   "question": "Does the challenge change during a run, or is the first second the same as the last?",
+   "evidence": "One playable scene (\"garden\") with no timed change, spawner or sequence.",
+   "consider": "Escalate (new hazard pattern, faster sweep, fewer resources), add a second situation, or add levels. read_guide {topic:\"game-design\"} § progression.",
+   "explained": false
+  },
+  {
+   "id": "single-threat",
+   "confidence": "low",
+   "question": "Is there more than one kind of threat or obstacle to read?",
+   "evidence": "Exactly one hazard-tagged object or prefab in the playable scenes.",
+   "consider": "Vary threats by pattern (sweep, chase, timed gate) rather than by health or speed alone.",
+   "explained": false
+  },
+  {
+   "id": "instant-loss",
+   "confidence": "low",
+   "question": "Does one touch end the whole run, and does the player see why?",
+   "evidence": "garden: a touch rule goes straight to another scene or restarts.",
+   "consider": "Fine for short runs with instant retry; otherwise give lives/a hurt window, and feedback naming the cause.",
+   "explained": false
+  }
+ ],
+ "runtime": [
+  "Lab: an idle run and a deliberate run should end differently (skill matters).",
+  "Lab: reach every ending through ordinary input and retry from it; state injection does not count."
+ ],
+ "human": [
+  "Overall enjoyment",
+  "Desire to play again",
+  "Whether decisions feel meaningful",
+  "Challenge variety and fairness",
+  "Sense of mastery",
+  "Clarity of the objective",
+  "Controls and feedback feel"
+ ],
+ "note": "Advisory. No fun score; concerns are questions, not errors, and a stated design reason (plan.minimal or the matching plan field) may answer them."
+}

@@ -1,0 +1,18 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
+const req = createRequire((process.env.BAZISAZ ?? '../bazisaz') + '/');
+const { Client } = req('@modelcontextprotocol/sdk/client/index.js');
+const { StdioClientTransport } = req('@modelcontextprotocol/sdk/client/stdio.js');
+const here = process.env.PETAL_WORK ?? process.cwd();
+const client = new Client({ name: 'tune2', version: '1.0.0' });
+await client.connect(new StdioClientTransport({ command: process.execPath, args: [(process.env.BAZISAZ ?? '../bazisaz') + '/server/mcp.mjs', '--games', `${here}/games`], env: process.env, stderr: 'pipe' }));
+const log = JSON.parse(readFileSync(`${here}/authoring-log.json`, 'utf8'));
+const call = async (name, args, phase = 'tuning') => { const t = Date.now(); const r = await client.callTool({ name, arguments: args }, undefined, { timeout: 600000 }); const text = r.content.map((c) => c.text ?? '').join('\n'); log.calls.push({ phase, tool: name, ok: !r.isError, ms: Date.now() - t, bytes: Buffer.byteLength(text) }); if (r.isError) console.log('ERR', text.slice(0, 800)); return text; };
+await call('open_game', { name: 'petal-designed' });
+const plan = JSON.parse(readFileSync(`${here}/plan.json`, 'utf8'));
+plan.progression = 'three watches of the night, 15 s each: one sweeping bramble, then a second on the east wall, then both quicken and a creeper follows the moth';
+writeFileSync(`${here}/plan.json`, JSON.stringify(plan, null, 1));
+await call('design_review', { plan, save: true });
+console.log(await call('change_rule', { scene: 'garden', id: 'next-watch', changes: { when: { type: 'every', seconds: 15 } } }));
+writeFileSync(`${here}/authoring-log.json`, JSON.stringify(log, null, 1));
+await client.close();

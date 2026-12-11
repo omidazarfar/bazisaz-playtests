@@ -1,0 +1,112 @@
+{
+ "facts": {
+  "scenes": 4,
+  "playableScenes": [
+   "garden"
+  ],
+  "endingScenes": [
+   "win",
+   "lost"
+  ],
+  "retryFromEveryEnding": true,
+  "linkedLevels": 0,
+  "perScene": [
+   {
+    "scene": "garden",
+    "rules": 13,
+    "objects": 20,
+    "hazards": 3,
+    "hazardMotions": [
+     "patrol",
+     "chase"
+    ],
+    "timedChanges": 2,
+    "spawners": 0,
+    "sequences": 0,
+    "tutorials": 0,
+    "instantLoss": 0
+   }
+  ],
+  "variables": [
+   "score",
+   "dusk",
+   "carry",
+   "lives",
+   "golden",
+   "banked",
+   "watch"
+  ],
+  "variablesInConditions": [
+   "ready",
+   "dusk",
+   "score",
+   "carry",
+   "lives",
+   "watch"
+  ],
+  "feedbackActions": 10
+ },
+ "intent": {
+  "present": true,
+  "problems": [],
+  "plan": {
+   "genre": "one-touch",
+   "fantasy": "a paper moth tending a night garden before dusk",
+   "action": "drag the moth through the garden",
+   "objective": "bank 15 pollen at the lantern before dusk",
+   "challenge": "rose brambles sweep the paths between the blossoms and the lantern",
+   "loop": [
+    "read the brambles",
+    "choose blossoms and a route",
+    "gather up to 3 pollen",
+    "bank at the lantern or risk one more"
+   ],
+   "decisions": [
+    {
+     "choice": "bank a small load now or carry a full load past the bramble",
+     "consequence": "a bramble touch scatters everything carried and costs a petal"
+    },
+    {
+     "choice": "the near rim blossoms or the far beds beyond the sweep",
+     "consequence": "the rim is safe but has only two beds that regrow every 8 s"
+    },
+    {
+     "choice": "detour through a bramble lane for the gold bloom",
+     "consequence": "gold doubles the next banked load; a touch loses it"
+    }
+   ],
+   "riskReward": "the gold bloom always sits inside the current threat's path and doubles a banked load",
+   "progression": "three watches of the night, 20 s each: one sweeping bramble, then a second on the east wall, then both quicken and a creeper follows the moth",
+   "difficulty": "the first watch teaches the sweep with one hazard; each later watch adds one new idea, announced on screen",
+   "variety": [
+    "horizontal sweep across the centre",
+    "vertical sweep on the east wall",
+    "slow creeper that chases",
+    "faster sweeps"
+   ],
+   "feedback": "pollen count on the HUD, floating +N when banking, a rose flash and Pollen lost on a touch, watch banners",
+   "session": "about 60 seconds, instant retry",
+   "win": "15 pollen banked",
+   "lose": "dusk falls or all 3 petals are lost",
+   "onboarding": "title card explains carry, gold and brambles; the first watch has one slow threat",
+   "identity": "keeps the M3.A midnight botanical paper cuts: same moth, blossoms, bramble, paper and palette; adds a paper lantern and a gold bloom"
+  }
+ },
+ "concerns": [],
+ "runtime": [
+  "Lab: an idle run and a deliberate run should end differently (skill matters).",
+  "Lab: play each option of a stated decision and compare the outcome (state fields named in the plan).",
+  "Lab: observe early and late in a run; the challenge should differ as planned.",
+  "Lab: reach every ending through ordinary input and retry from it; state injection does not count."
+ ],
+ "human": [
+  "Overall enjoyment",
+  "Desire to play again",
+  "Whether decisions feel meaningful",
+  "Challenge variety and fairness",
+  "Sense of mastery",
+  "Clarity of the objective",
+  "Controls and feedback feel"
+ ],
+ "note": "Advisory. No fun score; concerns are questions, not errors, and a stated design reason (plan.minimal or the matching plan field) may answer them."
+}
