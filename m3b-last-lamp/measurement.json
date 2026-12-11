@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "brief": "Create a compact original mobile game in which a lone lighthouse keeper defends the lamp from shadow creatures that come out of the sea at night. Make the player's decisions matter and the challenge change during a run, with a clear win, loss and retry. Choose a cohesive visual style with original assets; no external art or audio.",
+  "method": "Bazisaz M3.B B5 experiment 2: one clean-context independent agent (official CLI through a logging wrapper, docs/agents only)",
+  "model": null,
+  "modelSettings": null,
+  "engineRevision": "3342bb1719959f2f12fcb99c685d28cdef3cbc90",
+  "instructions": "docs/milestones/evidence/m3b/INDEPENDENT-PROTOCOL.md",
+  "assetAccess": "Original vector art via the official art command only; no external, stock-library pictures, paid or downloaded assets",
+  "timeBudgetSeconds": 1500,
+  "timestamps": {
+    "authoringStart": "2026-12-11T17:38:59+00:00",
+    "authoringEnd": "2026-12-11T18:01:00+00:00"
+  },
+  "seconds": {
+    "setup": null,
+    "authoring": null,
+    "verification": null,
+    "elapsed": 1321
+  },
+  "metrics": {
+    "toolOperations": 62,
+    "toolResponseBytes": 863094,
+    "validationFailures": 6,
+    "repairIterations": 6,
+    "playtestOperations": 12,
+    "stateObservations": null,
+    "screenshots": null
+  },
+  "verification": {
+    "method": "Official check and restricted check, design review, Playtest Lab with scheduled taps (idle/beam/flare/full, 2 runs each, plus a cask probe), shots of all scenes, verified export",
+    "effort": "12 Lab sessions; 4 policies x 2 runs with retry from both endings; 8 scene pictures; export visitor PNG",
+    "completion": "complete"
+  },
+  "provider": {
+    "inputTokens": null,
+    "cachedInputTokens": null,
+    "outputTokens": null,
+    "reasoningTokens": null,
+    "cost": null,
+    "currency": null,
+    "evidence": "The platform reported 217,237 subagent tokens in total (no input/output split, no cache detail, no cost); not entered as provider tokens because the split is unknown."
+  },
+  "human": {
+    "device": null,
+    "rawFeedback": null,
+    "ratings": null
+  },
+  "limitations": [
+    "Elapsed 1321 s is the agent's own start time to its stated end (18:01, minute precision); the platform reported 1,329.9 s for the whole task. Isolated setup/authoring/verification time unavailable.",
+    "toolOperations 62 = every wrapped CLI call including 2 bare help calls and 1 design call; 8 exited non-zero (2 help, 3 batch, 1 part, 1 art, 1 design). Response bytes are wrapped stdout only; doc reads were file reads and are not counted.",
+    "validationFailures 6 and repairIterations 6 follow the agent's report (art-pack empty field, musicIntensity field, empty rule warning, group spawn, win/loss overlap, design plan variety type); not all were validator failures.",
+    "playtestOperations counts Lab sessions (12 wrapped playtest calls, 189,673 B of scheduled operations); per-operation and observation counts are in the session recordings, not summed here.",
+    "The parent's logging wrapper read all stdin before the Lab started, so the agent could not run a live observe-then-decide loop; this is a harness limitation of the experiment, not of the Lab.",
+    "Game name is \"game\": the CLI had no way to change meta.name. The export slug \"export\" is the out-folder name; the published folder is m3b-last-lamp/.",
+    "No human enjoyment, difficulty or fairness judgement; the agent itself suspects beam+flare at the choke point is too strong."
+  ]
+}

@@ -1,0 +1,32 @@
+{"operation": "advance", "frames": 153, "inputs": [{"frame": 24, "type": "tap", "x": 360, "y": 760}]}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 720, "inputs": []}
+{"operation": "observe", "variables": ["time", "lives", "wave", "score"]}
+{"operation": "advance", "frames": 900, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 900, "inputs": []}
+{"operation": "observe", "variables": ["time", "lives", "wave", "score"]}
+{"operation": "advance", "frames": 840, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 720, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "diagnostics": ["rules"], "ruleIds": ["cask-tap", "flare", "rule-tc7ccz", "oil-cap", "rule-grtejb", "rule-q9l2v8"]}
+{"operation": "advance", "frames": 40, "inputs": [{"frame": 4238, "type": "tap", "x": 360, "y": 790}]}
+{"operation": "advance", "frames": 60}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "diagnostics": []}
+{"operation": "restart"}
+{"operation": "advance", "frames": 153, "inputs": [{"frame": 24, "type": "tap", "x": 360, "y": 760}]}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 720, "inputs": []}
+{"operation": "observe", "variables": ["time", "lives", "wave", "score"]}
+{"operation": "advance", "frames": 900, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 900, "inputs": []}
+{"operation": "observe", "variables": ["time", "lives", "wave", "score"]}
+{"operation": "advance", "frames": 840, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "tags": ["lamp"], "fields": ["values.oil"], "diagnostics": []}
+{"operation": "advance", "frames": 720, "inputs": []}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "diagnostics": ["rules"], "ruleIds": ["cask-tap", "flare", "rule-tc7ccz", "oil-cap", "rule-grtejb", "rule-q9l2v8"]}
+{"operation": "advance", "frames": 40, "inputs": [{"frame": 4238, "type": "tap", "x": 360, "y": 790}]}
+{"operation": "advance", "frames": 60}
+{"operation": "observe", "mode": "state", "variables": ["time", "lives", "wave", "score"], "diagnostics": []}
+{"operation": "close"}

@@ -1,0 +1,14 @@
+[
+{"op":"updateRule","scene":"level-1","id":"rule-grtejb","changes":{"condition":{"name":"lives","op":">","value":0},"then":[{"type":"destroy","target":{"by":"tag","tag":"shade"}},{"type":"feedback","event":"victory","target":{"by":"id","id":"lamp"}},{"type":"setText","target":{"by":"id","id":"banner"},"text":"DAWN! The shades melt away"},{"type":"show","target":{"by":"id","id":"banner"}},{"type":"wait","seconds":1.2},{"type":"goToScene","scene":"scene-k57yjg"}]}},
+{"op":"updateRule","scene":"level-1","id":"rule-q9l2v8","changes":{"condition":{"name":"time","op":">","value":0}}},
+{"op":"updateRule","scene":"level-1","id":"tide-surge","changes":{"when":{"type":"every","seconds":0.9}}},
+{"op":"updateObject","scene":"scene-gzh03w","id":"obj-33wtwj","changes":{"x":190,"y":700,"width":340,"height":116,"visual":{"kind":"image","asset":"btn-amber"},"tags":["btn-play"]}},
+{"op":"addObject","scene":"scene-gzh03w","value":{"id":"play-word","name":"Play word","x":360,"y":728,"width":0,"height":0,"visual":{"kind":"text","text":"LIGHT THE LAMP","color":"#2a2430","size":40,"weight":"bold","align":"center"},"tags":["btn-play"]}},
+{"op":"updateRule","scene":"scene-gzh03w","id":"rule-jge2kc","changes":{"when":{"type":"tapObject","target":{"by":"tag","tag":"btn-play"}}}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-zu84ks","changes":{"visual":{"kind":"image","asset":"btn-amber"}}},
+{"op":"updateObject","scene":"scene-i6lko3","id":"obj-j1ilim","changes":{"visual":{"kind":"text","text":"Try again","color":"#2a2430","size":48,"weight":"bold","align":"center"}}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-scyub9","changes":{"visual":{"kind":"image","asset":"btn-amber"}}},
+{"op":"updateObject","scene":"scene-k57yjg","id":"obj-nwt9b1","changes":{"visual":{"kind":"text","text":"Play again","color":"#2a2430","size":48,"weight":"bold","align":"center"}}},
+{"op":"updateScene","scene":"scene-k57yjg","changes":{"sky":"none","background":"#2a3a66","look":"warm"}},
+{"op":"addObject","scene":"scene-k57yjg","value":{"id":"dawn-bg","name":"Dawn background","x":0,"y":0,"width":720,"height":1280,"visual":{"kind":"image","asset":"night-bg"},"tags":[],"z":-10,"locked":true,"opacity":0.55}}
+]

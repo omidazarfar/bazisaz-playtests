@@ -87,3 +87,7 @@ New directories `blinkstrike-vfx-designed-final/`, `blinkstrike-vfx-minimal-fina
 ## M3.A review artifacts
 
 `m3a-pulse-harbor-visual/` is one controlled visual-only Pulse Harbor revision; original f-pilot-* folders remain unchanged. `m3a-petal-afterglow/` is one clean-context original-art authoring trial. Both use official self-contained verified exports with explicit raw provenance/results/limitations. Human comparison/quality remains pending; draft artifacts do not imply live deployment, merge or a cost/quality winner. Engine scope is M3.0/M3.A only.
+
+## M3.B review artifacts
+
+`m3b-petal-afterglow-designed/` redesigns the M3.A Petal Afterglow's gameplay with the M3.B design workflow, keeping its art; `m3a-petal-afterglow/` is unchanged. `m3b-last-lamp/` is the single clean-context independent agent's game from a new brief. Both are official verified exports with raw evidence, measurements and limitations. No human has played either; ratings are not inferred. Draft artifacts do not imply merge or live deployment.

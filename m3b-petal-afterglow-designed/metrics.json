@@ -1,0 +1,38 @@
+{
+  "manifest": "Detailed breakdown; the validated M3.0 v1 manifest is measurement.json",
+  "game": "Petal Afterglow (designed edition)",
+  "experiment": "M3.B B5 experiment 1: design redesign of the published M3.A game",
+  "author": "the implementing agent (not a clean-context author); it built the M3.B tools it used, so discovery cost is not representative of a new author",
+  "brief": "Owner: the M3.A Petal Afterglow is too simple and boring. Keep its look; make it more interesting with the new design workflow.",
+  "engineRevision": "181c1e1964245b4c60ed890931bae80ada6df6ee",
+  "model": null,
+  "providerTokens": null,
+  "providerCostUSD": null,
+  "modelToolCalls": null,
+  "authoringElapsedSeconds": null,
+  "authoringElapsedNote": "Wall time of the agent's own reasoning was not captured; the measured tool time of the 33 recorded MCP calls is 2.77 s.",
+  "toolCalls": {
+    "recorded": 33,
+    "byPhase": { "discovery": 5, "design": 5, "authoring": 13, "tuning": 6, "repair": 5, "verification": 3 },
+    "note": "Phases overlap: 'design' counts the 5 design_review calls; tuning/repair rows include the open_game reads before each change.",
+    "responseBytes": 61712
+  },
+  "designPlanning": { "planFields": 17, "planBytes": 1936, "designReviewCalls": 5, "concernsBefore": ["no-plan", "one-unchanging-situation", "single-threat", "instant-loss"], "concernsAfter": [] },
+  "designSkillDiscovery": { "readGuide": ["workflow", "game-design", "genre-one-touch", "compose"], "suggestStructure": 1 },
+  "recipeDiscovery": { "used": ["risk-reward-bonus", "scarce-ability-recharge (adapted: regrowing beds)", "escalating-threat"] },
+  "repairKnowledgeRetrieval": { "known_repairs": 0, "note": "No validation failure occurred, so no lookup was needed." },
+  "assetAuthoring": { "artPackCalls": 2, "newAssets": 2, "reauthoredAssets": 5, "reauthorReason": "The M3.A PNGs fail restricted byte-exact provenance in this container (documented browser-dependent raster limitation); re-authored from the same art-pack.json with replace:true. Art and palette unchanged." },
+  "batch": { "calls": 4, "operations": 34, "failedTransactions": 0 },
+  "singleEdits": { "add_value": 8, "change_value": 1, "change_rule": 1 },
+  "validation": { "checkGameCalls": 3, "failures": 0 },
+  "repairIterations": { "designTuning": 3, "fairnessRepair": 1 },
+  "playtest": {
+    "labRuns": 5,
+    "finalRun": { "bots": 4, "calls": 2392, "observations": 1182, "stateObservations": 1182, "screenshots": 0, "responseBytes": 4066165 },
+    "inputs": "Realistic drag (followFinger) paths and a title-button tap; no state injection",
+    "note": "The bots are scripted test strategies written for this experiment, not a general solver."
+  },
+  "verificationElapsedSeconds": null,
+  "export": { "tool": "scripts/benchmarks/export-game.mjs", "errors": 0, "outsideRequests": 0 },
+  "humanRatings": null
+}

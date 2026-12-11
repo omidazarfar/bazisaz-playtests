@@ -1,0 +1,4 @@
+{"strategy":"idle","end":{"scene":"lost","seconds":60,"score":0,"dusk":1,"carry":0,"lives":2,"golden":0,"banked":0,"watch":3},"hits":1,"banks":0,"gold":0,"maxWatch":3,"retry":{"score":0,"carry":0,"lives":3,"dusk":60,"watch":1}}
+{"strategy":"careless","end":{"scene":"lost","seconds":17.9,"score":6,"dusk":43,"carry":3,"lives":1,"golden":0,"banked":3,"watch":2},"hits":2,"banks":2,"gold":1,"maxWatch":2,"retry":{"score":0,"carry":0,"lives":3,"dusk":60,"watch":1}}
+{"strategy":"rim","end":{"scene":"lost","seconds":56.2,"score":12,"dusk":4,"carry":1,"lives":1,"golden":0,"banked":2,"watch":3},"hits":2,"banks":6,"gold":0,"maxWatch":3,"retry":{"score":0,"carry":0,"lives":3,"dusk":60,"watch":1}}
+{"strategy":"deliberate","end":{"scene":"win","seconds":31.3,"score":22,"dusk":29,"carry":3,"lives":3,"golden":0,"banked":3,"watch":3},"hits":0,"banks":6,"gold":2,"maxWatch":3,"retry":{"score":0,"carry":0,"lives":3,"dusk":60,"watch":1}}

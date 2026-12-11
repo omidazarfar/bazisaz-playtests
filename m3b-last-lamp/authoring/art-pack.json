@@ -1,0 +1,77 @@
+{"direction":{"identity":"Last Lamp: one warm amber light against a cold violet night sea","palette":["#070b1c","#1b2850","#1a3358","#3c5f8f","#f6c56b","#fff2c8","#120a1c","#8a4fbf","#5ff0e0","#c94f4f","#d9d4c7","#3a3340"],"shapes":"Tall tapered tower, round glowing lantern; shades are soft dark blobs with violet rims and cyan eyes","ui":"Dark navy panels, amber for the player's light and oil, violet/cyan only for enemies","animation":"Pulsing lamp glow; shades bob","exceptions":"Red stripes only on the tower"},
+"assets":[
+{"id":"night-bg","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Static night sky, sea and rock background","art":{"width":360,"height":640,"shapes":[
+ {"kind":"rect","x":0,"y":0,"width":360,"height":390,"fill":{"from":"#05081a","to":"#1b2850","vertical":true}},
+ {"kind":"ellipse","x":272,"y":40,"width":38,"height":38,"fill":"#e8e4d0","opacity":0.85},
+ {"kind":"ellipse","x":264,"y":32,"width":54,"height":54,"fill":"#e8e4d0","opacity":0.12},
+ {"kind":"ellipse","x":40,"y":60,"width":3,"height":3,"fill":"#ffffff","opacity":0.7},
+ {"kind":"ellipse","x":95,"y":30,"width":2,"height":2,"fill":"#ffffff","opacity":0.6},
+ {"kind":"ellipse","x":230,"y":120,"width":2,"height":2,"fill":"#ffffff","opacity":0.6},
+ {"kind":"ellipse","x":320,"y":160,"width":3,"height":3,"fill":"#ffffff","opacity":0.5},
+ {"kind":"ellipse","x":60,"y":190,"width":2,"height":2,"fill":"#ffffff","opacity":0.5},
+ {"kind":"ellipse","x":150,"y":80,"width":2,"height":2,"fill":"#ffffff","opacity":0.5},
+ {"kind":"polygon","points":[180,140,40,640,320,640],"fill":"#f6c56b","opacity":0.06},
+ {"kind":"polygon","points":[180,140,110,640,250,640],"fill":"#f6c56b","opacity":0.06},
+ {"kind":"rect","x":0,"y":385,"width":360,"height":255,"fill":{"from":"#1a3358","to":"#060b1a","vertical":true}},
+ {"kind":"line","points":[0,386,360,386],"stroke":"#3c5f8f","lineWidth":2},
+ {"kind":"line","points":[20,430,70,430],"stroke":"#3c5f8f","lineWidth":1.5,"opacity":0.7},
+ {"kind":"line","points":[250,450,320,450],"stroke":"#3c5f8f","lineWidth":1.5,"opacity":0.7},
+ {"kind":"line","points":[60,500,140,500],"stroke":"#2f4c78","lineWidth":2,"opacity":0.7},
+ {"kind":"line","points":[220,540,330,540],"stroke":"#2f4c78","lineWidth":2,"opacity":0.6},
+ {"kind":"line","points":[10,580,110,580],"stroke":"#24406a","lineWidth":2,"opacity":0.6},
+ {"kind":"line","points":[180,610,280,610],"stroke":"#24406a","lineWidth":2,"opacity":0.6},
+ {"kind":"polygon","points":[95,420,120,370,150,345,210,345,240,372,268,420,230,432,130,432],"fill":{"from":"#4a4250","to":"#1c1822","vertical":true},"stroke":"#5a5262","lineWidth":1.5},
+ {"kind":"polygon","points":[130,432,150,412,175,420,200,408,230,432],"fill":"#2a2430","opacity":0.8}
+]}},
+{"id":"tower","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Lighthouse tower under the lamp","art":{"width":120,"height":400,"shapes":[
+ {"kind":"polygon","points":[34,0,86,0,104,400,16,400],"fill":{"from":"#e6e1d4","to":"#8f8a80","vertical":false},"stroke":"#2a2430","lineWidth":3},
+ {"kind":"polygon","points":[31,70,89,70,92,130,28,130],"fill":"#a8403f"},
+ {"kind":"polygon","points":[25,200,95,200,98,260,22,260],"fill":"#a8403f"},
+ {"kind":"polygon","points":[19,330,101,330,104,390,16,390],"fill":"#a8403f"},
+ {"kind":"rect","x":50,"y":346,"width":20,"height":44,"radius":8,"fill":"#2a2430"},
+ {"kind":"rect","x":54,"y":160,"width":12,"height":20,"radius":3,"fill":"#f6c56b"},
+ {"kind":"rect","x":20,"y":0,"width":80,"height":10,"radius":3,"fill":"#2a2430"}
+]}},
+{"id":"lamp","author":"Project author","license":"LicenseRef-Project-Owner","usage":"The lantern room: what the player defends","art":{"width":120,"height":120,"shapes":[
+ {"kind":"ellipse","x":0,"y":0,"width":120,"height":120,"fill":"#f6c56b","opacity":0.22},
+ {"kind":"ellipse","x":14,"y":14,"width":92,"height":92,"fill":"#f6c56b","opacity":0.3},
+ {"kind":"polygon","points":[60,8,94,34,26,34],"fill":"#2a2430","stroke":"#c94f4f","lineWidth":2},
+ {"kind":"rect","x":32,"y":34,"width":56,"height":62,"radius":6,"fill":{"from":"#fff2c8","to":"#f6c56b","vertical":true},"stroke":"#2a2430","lineWidth":4},
+ {"kind":"line","points":[60,34,60,96],"stroke":"#2a2430","lineWidth":3},
+ {"kind":"ellipse","x":46,"y":50,"width":28,"height":28,"fill":"#ffffff"},
+ {"kind":"rect","x":24,"y":96,"width":72,"height":10,"radius":2,"fill":"#2a2430"}
+]}},
+{"id":"crawler","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Common shade: slow, one hit","art":{"width":70,"height":70,"shapes":[
+ {"kind":"polygon","points":[8,64,4,40,14,18,35,6,56,18,66,40,62,64,50,56,42,66,35,58,28,66,20,56],"fill":{"from":"#3a1c52","to":"#120a1c","vertical":true},"stroke":"#8a4fbf","lineWidth":3},
+ {"kind":"ellipse","x":20,"y":26,"width":11,"height":13,"fill":"#5ff0e0"},
+ {"kind":"ellipse","x":39,"y":26,"width":11,"height":13,"fill":"#5ff0e0"},
+ {"kind":"ellipse","x":23,"y":30,"width":5,"height":6,"fill":"#120a1c"},
+ {"kind":"ellipse","x":42,"y":30,"width":5,"height":6,"fill":"#120a1c"}
+]}},
+{"id":"wisp","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Fast shade: quick, one hit","art":{"width":50,"height":60,"shapes":[
+ {"kind":"polygon","points":[25,2,36,18,46,36,40,52,25,58,10,52,4,36,14,18],"fill":{"from":"#b07ae0","to":"#2a1240","vertical":true},"stroke":"#d8b4ff","lineWidth":2},
+ {"kind":"polygon","points":[25,10,30,24,20,24],"fill":"#120a1c","opacity":0.5},
+ {"kind":"ellipse","x":17,"y":30,"width":16,"height":12,"fill":"#5ff0e0"},
+ {"kind":"ellipse","x":22,"y":33,"width":6,"height":6,"fill":"#120a1c"}
+]}},
+{"id":"brute","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Big shade: slow, three hits, bites twice","art":{"width":110,"height":110,"shapes":[
+ {"kind":"polygon","points":[6,104,2,70,12,38,34,14,55,6,76,14,98,38,108,70,104,104,86,92,72,106,55,94,38,106,24,92],"fill":{"from":"#2c1440","to":"#07040c","vertical":true},"stroke":"#8a4fbf","lineWidth":4},
+ {"kind":"polygon","points":[30,22,20,2,40,16],"fill":"#8a4fbf"},
+ {"kind":"polygon","points":[80,22,90,2,70,16],"fill":"#8a4fbf"},
+ {"kind":"ellipse","x":28,"y":42,"width":14,"height":16,"fill":"#5ff0e0"},
+ {"kind":"ellipse","x":48,"y":36,"width":14,"height":16,"fill":"#5ff0e0"},
+ {"kind":"ellipse","x":68,"y":42,"width":14,"height":16,"fill":"#5ff0e0"},
+ {"kind":"polygon","points":[32,72,78,72,70,84,62,76,55,86,48,76,40,84],"fill":"#5ff0e0","opacity":0.6}
+]}},
+{"id":"cask","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Drifting oil cask: tap for oil","art":{"width":72,"height":64,"shapes":[
+ {"kind":"ellipse","x":0,"y":44,"width":72,"height":18,"fill":"#3c5f8f","opacity":0.6},
+ {"kind":"rect","x":10,"y":6,"width":52,"height":48,"radius":14,"fill":{"from":"#8a5a2b","to":"#4a2e14","vertical":false},"stroke":"#f6c56b","lineWidth":3},
+ {"kind":"rect","x":10,"y":18,"width":52,"height":5,"fill":"#f6c56b"},
+ {"kind":"rect","x":10,"y":37,"width":52,"height":5,"fill":"#f6c56b"},
+ {"kind":"polygon","points":[36,22,43,32,36,38,29,32],"fill":"#fff2c8"}
+]}},
+{"id":"flare-btn","author":"Project author","license":"LicenseRef-Project-Owner","usage":"Flare button panel","art":{"width":180,"height":110,"shapes":[
+ {"kind":"rect","x":2,"y":2,"width":176,"height":106,"radius":26,"fill":{"from":"#2a2238","to":"#120e1c","vertical":true},"stroke":"#f6c56b","lineWidth":4},
+ {"kind":"polygon","points":[40,22,46,42,66,44,50,56,56,76,40,64,24,76,30,56,14,44,34,42],"fill":"#f6c56b","stroke":"#fff2c8","lineWidth":2}
+]}}
+]}

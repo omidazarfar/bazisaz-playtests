@@ -1,0 +1,236 @@
+{
+ "elapsedMs": 2770,
+ "calls": [
+  {
+   "phase": "discovery",
+   "tool": "read_guide",
+   "ok": true,
+   "ms": 8,
+   "bytes": 5358
+  },
+  {
+   "phase": "discovery",
+   "tool": "suggest_structure",
+   "ok": true,
+   "ms": 4,
+   "bytes": 1059
+  },
+  {
+   "phase": "discovery",
+   "tool": "read_guide",
+   "ok": true,
+   "ms": 2,
+   "bytes": 1840
+  },
+  {
+   "phase": "discovery",
+   "tool": "read_guide",
+   "ok": true,
+   "ms": 4,
+   "bytes": 2913
+  },
+  {
+   "phase": "discovery",
+   "tool": "read_guide",
+   "ok": true,
+   "ms": 4,
+   "bytes": 4784
+  },
+  {
+   "phase": "authoring",
+   "tool": "open_game",
+   "ok": true,
+   "ms": 3,
+   "bytes": 3657
+  },
+  {
+   "phase": "design",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 1077,
+   "bytes": 2367
+  },
+  {
+   "phase": "design",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 619,
+   "bytes": 4306
+  },
+  {
+   "phase": "authoring",
+   "tool": "change_value",
+   "ok": true,
+   "ms": 60,
+   "bytes": 47
+  },
+  {
+   "phase": "authoring",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 60,
+   "bytes": 46
+  },
+  {
+   "phase": "authoring",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 59,
+   "bytes": 46
+  },
+  {
+   "phase": "authoring",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 69,
+   "bytes": 47
+  },
+  {
+   "phase": "authoring",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 59,
+   "bytes": 47
+  },
+  {
+   "phase": "authoring",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 67,
+   "bytes": 46
+  },
+  {
+   "phase": "repair",
+   "tool": "author_art_pack",
+   "ok": true,
+   "ms": 143,
+   "bytes": 50
+  },
+  {
+   "phase": "authoring",
+   "tool": "author_art_pack",
+   "ok": true,
+   "ms": 137,
+   "bytes": 50
+  },
+  {
+   "phase": "authoring",
+   "tool": "batch_edit",
+   "ok": true,
+   "ms": 70,
+   "bytes": 66
+  },
+  {
+   "phase": "authoring",
+   "tool": "batch_edit",
+   "ok": true,
+   "ms": 127,
+   "bytes": 56
+  },
+  {
+   "phase": "verification",
+   "tool": "check_game",
+   "ok": true,
+   "ms": 136,
+   "bytes": 324
+  },
+  {
+   "phase": "design",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 59,
+   "bytes": 3062
+  },
+  {
+   "phase": "tuning",
+   "tool": "open_game",
+   "ok": true,
+   "ms": 7,
+   "bytes": 7131
+  },
+  {
+   "phase": "tuning",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 1687,
+   "bytes": 3062
+  },
+  {
+   "phase": "tuning",
+   "tool": "batch_edit",
+   "ok": true,
+   "ms": 116,
+   "bytes": 54
+  },
+  {
+   "phase": "verification",
+   "tool": "check_game",
+   "ok": true,
+   "ms": 134,
+   "bytes": 324
+  },
+  {
+   "phase": "tuning",
+   "tool": "open_game",
+   "ok": true,
+   "ms": 8,
+   "bytes": 7131
+  },
+  {
+   "phase": "tuning",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 1696,
+   "bytes": 3062
+  },
+  {
+   "phase": "tuning",
+   "tool": "change_rule",
+   "ok": true,
+   "ms": 64,
+   "bytes": 49
+  },
+  {
+   "phase": "repair",
+   "tool": "open_game",
+   "ok": true,
+   "ms": 12,
+   "bytes": 7131
+  },
+  {
+   "phase": "repair",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 1770,
+   "bytes": 50
+  },
+  {
+   "phase": "repair",
+   "tool": "add_value",
+   "ok": true,
+   "ms": 64,
+   "bytes": 53
+  },
+  {
+   "phase": "repair",
+   "tool": "batch_edit",
+   "ok": true,
+   "ms": 126,
+   "bytes": 54
+  },
+  {
+   "phase": "verification",
+   "tool": "check_game",
+   "ok": true,
+   "ms": 139,
+   "bytes": 324
+  },
+  {
+   "phase": "design",
+   "tool": "design_review",
+   "ok": true,
+   "ms": 59,
+   "bytes": 3116
+  }
+ ]
+}

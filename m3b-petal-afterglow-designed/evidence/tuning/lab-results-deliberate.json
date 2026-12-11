@@ -1,0 +1,81 @@
+{
+ "calls": 696,
+ "bytes": 1195957,
+ "observations": 344,
+ "results": [
+  {
+   "strategy": "deliberate",
+   "banks": [
+    {
+     "t": 9.6,
+     "banked": 6,
+     "carried": 3,
+     "golden": 1
+    },
+    {
+     "t": 14,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 20.2,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 27,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 29.3,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 33,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    }
+   ],
+   "hits": 2,
+   "goldTaken": 2,
+   "maxWatch": 3,
+   "events": [
+    {
+     "t": 15.8,
+     "hit": true,
+     "lostCarry": 1
+    },
+    {
+     "t": 22.2,
+     "hit": true,
+     "lostCarry": 1
+    }
+   ],
+   "end": {
+    "scene": "lost",
+    "seconds": 34.2,
+    "score": 20,
+    "dusk": 26,
+    "carry": 1,
+    "lives": 1,
+    "golden": 0,
+    "banked": 2,
+    "watch": 3
+   },
+   "retry": {
+    "score": 0,
+    "carry": 0,
+    "lives": 3,
+    "dusk": 60,
+    "watch": 1
+   }
+  }
+ ]
+}

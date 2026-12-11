@@ -1,0 +1,6 @@
+[
+{"op":"updateRule","scene":"level-1","id":"rule-c9kpw2","changes":{"then":[{"type":"spawn","prefab":"obj-rzx43n","at":{"by":"id","id":"gate-3"},"scatter":260}]}},
+{"op":"updateRule","scene":"level-1","id":"rule-t86oyd","changes":{"then":[{"type":"spawn","prefab":"wisp","at":{"by":"id","id":"gate-3"},"scatter":260}]}},
+{"op":"updateRule","scene":"level-1","id":"rule-pmh5zb","changes":{"then":[{"type":"spawn","prefab":"brute","at":{"by":"id","id":"gate-3"},"scatter":240}]}},
+{"op":"updateRule","scene":"level-1","id":"tide-surge","changes":{"then":[{"type":"spawn","prefab":"obj-rzx43n","at":{"by":"id","id":"gate-3"},"scatter":260}]}}
+]

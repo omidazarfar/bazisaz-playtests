@@ -1,0 +1,28 @@
+{
+  "game": "Petal Afterglow",
+  "slug": "m3b-petal-afterglow-designed",
+  "build": {
+    "engineCommit": "181c1e1964245b4c60ed890931bae80ada6df6ee",
+    "playerSha256": "7092e584f87ca71de1c8b13e8b34c7886c824a4f7fe4a37876412c0ede4819c3",
+    "editorSha256": "35cb4ed64fa393a4a9536a7c95f55aee04dc3febb370d1bf5d87ecef7b2ba4c8"
+  },
+  "export": {
+    "htmlSha256": "d5c6cb399fd7e794fa06a58d9df9f1fc3a5e4d6e6f2b042def87d46120aa8a5e",
+    "zipSha256": "8f653f9376bee3d2416b455d0bfe559fbab9f6006ef937a09c9fbeb011e82609",
+    "bytes": {
+      "html": 2139696,
+      "zip": 2139814
+    },
+    "projectSha256": "c20f8bc225909ac060a11ab293de6a2b2a72d43fbaef4aabbe6976d0928e0471"
+  },
+  "verified": [
+    "loads from its own bytes",
+    "title is the game name",
+    "the clock runs",
+    "no page errors",
+    "no request leaves the page"
+  ],
+  "errors": [],
+  "outsideRequests": [],
+  "testedAt": "2026-12-11T17:34:00.440Z"
+}

@@ -1,0 +1,18 @@
+{"direction":{"identity":"Midnight botanical paper cuts","palette":["#101b2b","#254350","#39616b","#f3e7c7","#e3bd7a","#d68488"],"shapes":"Folded ivory moth, five-lobed blossoms, serrated rose bramble, angular leaves, a paper lantern","ui":"Cream Georgia headings, quiet ink panels, gold progress","animation":"Subtle moth wing alternation; brambles glide","exceptions":"Rose is exclusively harmful brambles and loss cues; gold marks the bonus bloom and the lantern"},
+ "assets":[
+ {"id":"lantern","author":"Bazisaz M3.B redesign","license":"LicenseRef-Project-Owner","usage":"Paper lantern where pollen is banked","art":{"width":64,"height":80,"shapes":[
+  {"kind":"rect","x":22,"y":0,"width":20,"height":8,"fill":"#254350"},
+  {"kind":"line","points":[32,8,32,14],"stroke":"#f3e7c7","lineWidth":2},
+  {"kind":"ellipse","x":4,"y":12,"width":56,"height":58,"fill":"#f3e7c7"},
+  {"kind":"ellipse","x":14,"y":22,"width":36,"height":40,"fill":"#e3bd7a"},
+  {"kind":"line","points":[32,14,32,68],"stroke":"#39616b","lineWidth":2},
+  {"kind":"line","points":[10,40,54,40],"stroke":"#39616b","lineWidth":2},
+  {"kind":"rect","x":20,"y":68,"width":24,"height":10,"fill":"#254350"}]}},
+ {"id":"gold-bloom","author":"Bazisaz M3.B redesign","license":"LicenseRef-Project-Owner","usage":"Gold bloom that doubles the next banked load","art":{"width":64,"height":64,"shapes":[
+  {"kind":"ellipse","x":23,"y":2,"width":20,"height":30,"fill":"#e3bd7a"},
+  {"kind":"ellipse","x":39,"y":18,"width":25,"height":23,"fill":"#e3bd7a"},
+  {"kind":"ellipse","x":33,"y":38,"width":25,"height":24,"fill":"#e3bd7a"},
+  {"kind":"ellipse","x":8,"y":38,"width":26,"height":24,"fill":"#e3bd7a"},
+  {"kind":"ellipse","x":0,"y":18,"width":27,"height":23,"fill":"#e3bd7a"},
+  {"kind":"ellipse","x":21,"y":21,"width":24,"height":24,"fill":"#f3e7c7"},
+  {"kind":"ellipse","x":29,"y":29,"width":8,"height":8,"fill":"#101b2b"}]}}]}

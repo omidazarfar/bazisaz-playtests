@@ -1,0 +1,16 @@
+import { createRequire } from 'node:module';
+const req = createRequire((process.env.BAZISAZ ?? '../bazisaz') + '/');
+const { Client } = req('@modelcontextprotocol/sdk/client/index.js');
+const { StdioClientTransport } = req('@modelcontextprotocol/sdk/client/stdio.js');
+const client = new Client({ name: 'probe', version: '1.0.0' });
+await client.connect(new StdioClientTransport({ command: process.execPath, args: [(process.env.BAZISAZ ?? '../bazisaz') + '/server/mcp.mjs', '--games', (process.env.PETAL_WORK ?? process.cwd()) + '/games'], env: process.env, stderr: 'pipe' }));
+const call = async (name, args) => { const r = await client.callTool({ name, arguments: args }, undefined, { timeout: 600000 }); const t = r.content.map((c) => c.text ?? '').join('\n'); if (r.isError) console.log('ERR', t.slice(0, 800)); return t; };
+await call('open_game', { name: 'petal-designed' });
+const s = JSON.parse(await call('start_playtest', {}));
+console.log(JSON.stringify(s).slice(0, 600));
+const session = s.session ?? s.id;
+console.log((await call('advance_playtest', { session, frames: 10, inputs: [{ frame: 2, type: 'tap', x: 360, y: 980 }] })).slice(0, 400));
+console.log((await call('advance_playtest', { session, frames: 30, inputs: [{ frame: 0, type: 'pointerDown', x: 360, y: 880 }, { frame: 5, type: 'pointerMove', x: 100, y: 790 }] })).slice(0, 300));
+console.log((await call('observe_playtest', { session, mode: 'state', entityIds: ['moth-player', 'thorn', 'flower-0'], fields: ['x', 'y', 'width', 'visible', 'values'], variables: ['score', 'carry', 'dusk', 'watch'], diagnostics: [] })).slice(0, 1500));
+await call('close_playtest', { session }).catch(() => {});
+await client.close();

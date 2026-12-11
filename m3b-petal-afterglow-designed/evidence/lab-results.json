@@ -1,0 +1,226 @@
+{
+ "calls": 2392,
+ "bytes": 4066165,
+ "observations": 1182,
+ "results": [
+  {
+   "strategy": "idle",
+   "banks": [],
+   "hits": 1,
+   "goldTaken": 0,
+   "maxWatch": 3,
+   "events": [
+    {
+     "t": 44.5,
+     "hit": true,
+     "lostCarry": 0
+    }
+   ],
+   "end": {
+    "scene": "lost",
+    "seconds": 60,
+    "score": 0,
+    "dusk": 1,
+    "carry": 0,
+    "lives": 2,
+    "golden": 0,
+    "banked": 0,
+    "watch": 3
+   },
+   "retry": {
+    "score": 0,
+    "carry": 0,
+    "lives": 3,
+    "dusk": 60,
+    "watch": 1
+   }
+  },
+  {
+   "strategy": "careless",
+   "banks": [
+    {
+     "t": 2.6,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 10.7,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    }
+   ],
+   "hits": 2,
+   "goldTaken": 1,
+   "maxWatch": 2,
+   "events": [
+    {
+     "t": 4.9,
+     "hit": true,
+     "lostCarry": 3
+    },
+    {
+     "t": 13.3,
+     "hit": true,
+     "lostCarry": 3
+    }
+   ],
+   "end": {
+    "scene": "lost",
+    "seconds": 17.9,
+    "score": 6,
+    "dusk": 43,
+    "carry": 3,
+    "lives": 1,
+    "golden": 0,
+    "banked": 3,
+    "watch": 2
+   },
+   "retry": {
+    "score": 0,
+    "carry": 0,
+    "lives": 3,
+    "dusk": 60,
+    "watch": 1
+   }
+  },
+  {
+   "strategy": "rim",
+   "banks": [
+    {
+     "t": 1.2,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    },
+    {
+     "t": 9,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    },
+    {
+     "t": 17,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    },
+    {
+     "t": 25,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    },
+    {
+     "t": 33,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    },
+    {
+     "t": 41,
+     "banked": 2,
+     "carried": 2,
+     "golden": 0
+    }
+   ],
+   "hits": 2,
+   "goldTaken": 0,
+   "maxWatch": 3,
+   "events": [
+    {
+     "t": 45.3,
+     "hit": true,
+     "lostCarry": 0
+    },
+    {
+     "t": 49,
+     "hit": true,
+     "lostCarry": 2
+    }
+   ],
+   "end": {
+    "scene": "lost",
+    "seconds": 56.2,
+    "score": 12,
+    "dusk": 4,
+    "carry": 1,
+    "lives": 1,
+    "golden": 0,
+    "banked": 2,
+    "watch": 3
+   },
+   "retry": {
+    "score": 0,
+    "carry": 0,
+    "lives": 3,
+    "dusk": 60,
+    "watch": 1
+   }
+  },
+  {
+   "strategy": "deliberate",
+   "banks": [
+    {
+     "t": 9.6,
+     "banked": 6,
+     "carried": 3,
+     "golden": 1
+    },
+    {
+     "t": 14,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 18.8,
+     "banked": 6,
+     "carried": 3,
+     "golden": 1
+    },
+    {
+     "t": 21.5,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    },
+    {
+     "t": 22.8,
+     "banked": 1,
+     "carried": 1,
+     "golden": 0
+    },
+    {
+     "t": 27,
+     "banked": 3,
+     "carried": 3,
+     "golden": 0
+    }
+   ],
+   "hits": 0,
+   "goldTaken": 2,
+   "maxWatch": 3,
+   "events": [],
+   "end": {
+    "scene": "win",
+    "seconds": 31.3,
+    "score": 22,
+    "dusk": 29,
+    "carry": 3,
+    "lives": 3,
+    "golden": 0,
+    "banked": 3,
+    "watch": 3
+   },
+   "retry": {
+    "score": 0,
+    "carry": 0,
+    "lives": 3,
+    "dusk": 60,
+    "watch": 1
+   }
+  }
+ ]
+}

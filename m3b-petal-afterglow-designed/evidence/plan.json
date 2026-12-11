@@ -1,0 +1,42 @@
+{
+ "genre": "one-touch",
+ "fantasy": "a paper moth tending a night garden before dusk",
+ "action": "drag the moth through the garden",
+ "objective": "bank 24 pollen at the lantern before dusk",
+ "challenge": "rose brambles sweep the paths between the blossoms and the lantern",
+ "loop": [
+  "read the brambles",
+  "choose blossoms and a route",
+  "gather up to 3 pollen",
+  "bank at the lantern or risk one more"
+ ],
+ "decisions": [
+  {
+   "choice": "bank a small load now or carry a full load past the bramble",
+   "consequence": "a bramble touch scatters everything carried and costs a petal"
+  },
+  {
+   "choice": "the near rim blossoms or the far beds beyond the sweep",
+   "consequence": "the rim is safe but has only two beds that regrow every 8 s"
+  },
+  {
+   "choice": "detour through a bramble lane for the gold bloom",
+   "consequence": "gold doubles the next banked load; a touch loses it"
+  }
+ ],
+ "riskReward": "the gold bloom always sits inside the current threat's path and doubles a banked load",
+ "progression": "three watches of the night, 15 s each: one sweeping bramble, then a second on the east wall, then both quicken and a creeper follows the moth",
+ "difficulty": "the first watch teaches the sweep with one hazard; each later watch adds one new idea, announced on screen",
+ "variety": [
+  "horizontal sweep across the centre",
+  "vertical sweep on the east wall",
+  "slow creeper that chases",
+  "faster sweeps"
+ ],
+ "feedback": "pollen count on the HUD, floating +N when banking, a rose flash and Pollen lost on a touch, watch banners",
+ "session": "about 60 seconds, instant retry",
+ "win": "24 pollen banked",
+ "lose": "dusk falls or all 3 petals are lost",
+ "onboarding": "title card explains carry, gold and brambles; the first watch has one slow threat",
+ "identity": "keeps the M3.A midnight botanical paper cuts: same moth, blossoms, bramble, paper and palette; adds a paper lantern and a gold bloom"
+}
