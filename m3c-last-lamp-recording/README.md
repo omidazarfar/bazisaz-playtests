@@ -11,7 +11,9 @@ This is **Last Lamp Final, unchanged**: `project.json` is byte-identical to `../
    - Pick what it was: Tap didn't work, Unexpected damage, Unfair / too hard, Confusing goal, Looks wrong, Unclear what happened, Stuck, Boring, Fun moment!, Other.
    - Add a short note if you like.
 4. When done: **● REC → Stop recording → Export file**. Send the `.recording.json` file.
-   - **Discard** deletes it.
+   - Closing the share sheet does not download anything; tap **Export file** again.
+   - **Discard** removes it from this game on the phone: it can no longer be exported from here. Files already exported stay where you saved them.
+   - If you neither export nor discard, the next visit asks first: **Discard**, **Export file** or **Keep it, play without recording**. A kept recording is never replaced without asking.
 
 **What is recorded:**
 
@@ -23,7 +25,7 @@ This is **Last Lamp Final, unchanged**: `project.json` is byte-identical to `../
 
 **Not recorded:** sound, camera, microphone, location, contacts, other apps or pages, the device's identity.
 
-The file stays on the phone (in the page's storage) until you export or discard it. Nothing is sent anywhere.
+The recording stays on the phone (in the page's storage) until you discard it; the panel says so, or says "Not kept on this phone" when storage is full, so it must be exported before leaving. Nothing is sent anywhere.
 
 ## For the agent
 
@@ -35,6 +37,13 @@ Put the file in the games folder as `<name>.recording.json`, open Last Lamp Fina
 - `propose_regression` (a declarative check, status `proposed`).
 
 Guide: engine `docs/agents/replay.md`.
+
+## M3.C-Final update (2026-12-12)
+
+`index.html` and the zip were re-exported with the corrected recording player (engine PR #14, M3.C-Final: real discard, no silent overwrite, share cancel, honest retention, bounded capture, committed-prefix end). `project.json` is unchanged (still byte-identical to Last Lamp Final). The player hash changed from `1809a76f7948ac` to `0ab3b843dd84b3`.
+
+- `verify.mjs` → `verification.json`, `phone-*.png` (390×844 touch, Android UA, share sheet removed so Export downloads; downloads captured): play without recording records and keeps nothing; consent first; mark with a short note; the game resumes; Resume; Stop; Export (one download); Discard (confirmed) leaves no recording in the page, no saved copy, no REC control and no Export button, and the game keeps running; a reload shows the consent card, not a saved recording. No request leaves the file; the panel adds no game inputs; the stopped recording validates.
+- `historical-compat.mjs` → `historical-compat.json`: the **historical** demo recording below (made with the old player, not edited) is refused in exact mode (different build), replays in compatible mode as `full-compatible` (48/48 checkpoints, final hash, 84/84 inputs), and its mark reproduces (`mark-reproduced`, recorded hash = actual). It stays as historical evidence; its build identity is the old player.
 
 ## Evidence (`evidence/`)
 

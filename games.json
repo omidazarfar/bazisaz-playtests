@@ -364,13 +364,14 @@
  {
   "slug": "m3c-last-lamp-recording",
   "title": "Last Lamp — recording test build (M3.C)",
-  "about": "Last Lamp Final, unchanged (same project), in a test build that can record your play if you agree: tap Start recording, play, tap the small ● REC button to mark a moment, then Stop recording and Export file, and send the file. Nothing is uploaded. A controlled demo recording made by a script (not a person) replays exactly in the official tools. Not yet tried on a phone.",
+  "about": "Last Lamp Final, unchanged (same project), in a test build that can record your play if you agree: tap Start recording, play, tap the small ● REC button to mark a moment, then Stop recording and Export file, and send the file. Discard removes it from the game; a kept recording is never replaced without asking. Nothing is uploaded. Re-exported with the corrected M3.C-Final recorder. Not yet tried on a phone.",
   "orientation": "portrait",
   "zip": "m3c-last-lamp-recording-web.zip",
   "links": {
    "How to record and what is recorded": "README.md",
    "Verification": "evidence/verification.json",
-   "Controlled demo": "evidence/demo-summary.json"
+   "Controlled demo": "evidence/demo-summary.json",
+   "Old demo on the new player": "evidence/historical-compat.json"
   }
  }
 ]
