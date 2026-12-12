@@ -349,5 +349,29 @@
    "Verification": "verification.json",
    "Measurement": "measurement.json"
   }
+ },
+ {
+  "slug": "m3b-last-lamp-final",
+  "title": "Last Lamp Final — targeted revision (M3.B-Final)",
+  "about": "The independent-agent Last Lamp revised after the owner's feedback that taps on ghosts seemed not to work and a moment got very hard. Lab: taps were refused for lack of oil, with the reason shown far from the finger. Now \"No oil!\" appears where you tapped, brutes count down (\"2 more\"), FLARE lights up at 5 oil and the last tide is a little lighter. The original is unchanged.",
+  "orientation": "portrait",
+  "zip": "m3b-last-lamp-final-web.zip",
+  "links": {
+   "What changed and why": "README.md",
+   "Verification": "verification.json"
+  }
+ },
+ {
+  "slug": "m3c-last-lamp-recording",
+  "title": "Last Lamp — recording test build (M3.C)",
+  "about": "Last Lamp Final, unchanged (same project), in a test build that can record your play if you agree: tap Start recording, play, tap the small ● REC button to mark a moment, then Stop recording and Export file, and send the file. Discard removes it from the game; a kept recording is never replaced without asking. Nothing is uploaded. Re-exported with the corrected M3.C-Final recorder. Not yet tried on a phone.",
+  "orientation": "portrait",
+  "zip": "m3c-last-lamp-recording-web.zip",
+  "links": {
+   "How to record and what is recorded": "README.md",
+   "Verification": "evidence/verification.json",
+   "Controlled demo": "evidence/demo-summary.json",
+   "Old demo on the new player": "evidence/historical-compat.json"
+  }
  }
 ]

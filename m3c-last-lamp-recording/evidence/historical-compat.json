@@ -1,0 +1,76 @@
+{
+  "label": "historical M3.C controlled demo (not the owner's session), replayed against the corrected M3.C-Final player; recording not edited",
+  "recordedPlayerHash": "1809a76f7948ac",
+  "currentPlayerHash": "0ab3b843dd84b3",
+  "valid": true,
+  "errors": [],
+  "exact": {
+    "status": "incompatible",
+    "reason": "the player build differs from the recorded one (use mode \"compatible\")",
+    "coverage": null,
+    "mark": null
+  },
+  "compatible": {
+    "status": "matched",
+    "scope": "full",
+    "claim": "full-compatible",
+    "reason": null,
+    "coverage": {
+      "requestedFrame": 2888,
+      "reachedFrame": 2888,
+      "totalFrames": 2888,
+      "reachedRequested": true,
+      "fullAttempted": true,
+      "checkpoints": {
+        "expected": 48,
+        "compared": 48,
+        "matched": 48,
+        "notCovered": 0
+      },
+      "finalHash": {
+        "compared": true,
+        "recorded": "0a2d0c4e0e2a5b",
+        "actual": "0a2d0c4e0e2a5b",
+        "match": true
+      },
+      "inputs": {
+        "dispatched": 84,
+        "expected": 84
+      }
+    },
+    "mark": null
+  },
+  "mark": {
+    "status": "prefix-matched",
+    "scope": "mark",
+    "claim": "mark-reproduced",
+    "reason": null,
+    "coverage": {
+      "requestedFrame": 2572,
+      "reachedFrame": 2572,
+      "totalFrames": 2888,
+      "reachedRequested": true,
+      "fullAttempted": false,
+      "checkpoints": {
+        "expected": 42,
+        "compared": 42,
+        "matched": 42,
+        "notCovered": 0
+      },
+      "finalHash": {
+        "compared": false
+      },
+      "inputs": {
+        "dispatched": 76,
+        "expected": 76
+      }
+    },
+    "mark": {
+      "id": "m1",
+      "frame": 2572,
+      "recordedHash": "1505b259416b3d",
+      "actualHash": "1505b259416b3d",
+      "match": true
+    }
+  }
+}

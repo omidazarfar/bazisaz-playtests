@@ -1,0 +1,438 @@
+{
+  "label": "CONTROLLED DEMONSTRATION by a scripted player in headless Chromium; not the owner's session",
+  "project": {
+    "name": "game",
+    "appId": "com.example.game",
+    "hash": {
+      "algorithm": "sha256",
+      "value": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+    }
+  },
+  "build": {
+    "playerHash": "1809a76f7948ac",
+    "engine": "m3c-demo"
+  },
+  "frames": 2888,
+  "inputs": 84,
+  "bytes": 15436,
+  "marks": [
+    {
+      "id": "m1",
+      "type": "input-problem",
+      "frame": 2572
+    }
+  ],
+  "steps": [
+    {
+      "step": "beam",
+      "target": "obj-rzx43n",
+      "oilBefore": 6
+    },
+    {
+      "step": "beam",
+      "target": "obj-rzx43n",
+      "oilBefore": 6
+    },
+    {
+      "step": "beam",
+      "target": "obj-rzx43n",
+      "oilBefore": 6
+    },
+    {
+      "step": "beam",
+      "target": "obj-rzx43n",
+      "oilBefore": 6
+    },
+    {
+      "step": "flare",
+      "oilBefore": 6
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 2
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 4
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 3
+    },
+    {
+      "step": "beam-drain",
+      "target": "brute",
+      "oilSeenByScript": 2
+    },
+    {
+      "step": "beam-drain",
+      "target": "brute",
+      "oilSeenByScript": 2
+    },
+    {
+      "step": "beam-drain",
+      "target": "brute",
+      "oilSeenByScript": 1
+    },
+    {
+      "step": "beam-drain",
+      "target": "wisp",
+      "oilSeenByScript": 1
+    },
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 0
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 1
+    },
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 0
+    },
+    {
+      "step": "beam-drain",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 1
+    },
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "wisp",
+      "oilSeenByScript": 0
+    },
+    {
+      "step": "beam-after-regen",
+      "oilBefore": 2
+    },
+    {
+      "step": "brute-hit",
+      "health": 3,
+      "oilBefore": 3
+    },
+    {
+      "step": "brute-hit",
+      "health": 2,
+      "oilBefore": 2
+    },
+    {
+      "step": "brute-hit",
+      "health": 1,
+      "oilBefore": 2
+    }
+  ],
+  "replays": [
+    {
+      "status": "matched",
+      "checkpoints": {
+        "compared": 48,
+        "matched": 48
+      },
+      "finalHash": {
+        "recorded": "0a2d0c4e0e2a5b",
+        "actual": "0a2d0c4e0e2a5b",
+        "match": true
+      },
+      "wallSeconds": 0.745
+    },
+    {
+      "status": "matched",
+      "checkpoints": {
+        "compared": 48,
+        "matched": 48
+      },
+      "finalHash": {
+        "recorded": "0a2d0c4e0e2a5b",
+        "actual": "0a2d0c4e0e2a5b",
+        "match": true
+      },
+      "wallSeconds": 0.892
+    },
+    {
+      "status": "matched",
+      "checkpoints": {
+        "compared": 48,
+        "matched": 48
+      },
+      "finalHash": {
+        "recorded": "0a2d0c4e0e2a5b",
+        "actual": "0a2d0c4e0e2a5b",
+        "match": true
+      },
+      "wallSeconds": 0.709
+    }
+  ],
+  "taps": {
+    "refused": [
+      {
+        "frame": 2344,
+        "oil": 0,
+        "shadeHealth": 1,
+        "shades": 1
+      },
+      {
+        "frame": 2345,
+        "oil": 0,
+        "shadeHealth": 1,
+        "shades": 1
+      },
+      {
+        "frame": 2347,
+        "oil": 0,
+        "shadeHealth": 1,
+        "shades": 1
+      }
+    ],
+    "afterRegen": [
+      {
+        "frame": 2592,
+        "oil": 2,
+        "shadeHealth": 5,
+        "shades": 3
+      },
+      {
+        "frame": 2593,
+        "oil": 1,
+        "shadeHealth": 4,
+        "shades": 2
+      },
+      {
+        "frame": 2595,
+        "oil": 1,
+        "shadeHealth": 4,
+        "shades": 2
+      }
+    ]
+  },
+  "refusedTapFrame": 2344,
+  "scriptBelief": [
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 0
+    },
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "obj-rzx43n",
+      "oilSeenByScript": 0
+    },
+    {
+      "step": "tap-seen-at-zero-oil",
+      "target": "wisp",
+      "oilSeenByScript": 0
+    }
+  ],
+  "note": "The script read oil from the live page while the game kept stepping; the replayed state, not that reading, says which tap was refused.",
+  "mark": {
+    "id": "m1",
+    "type": "input-problem",
+    "frame": 2572,
+    "seconds": 42.9,
+    "scene": "level-1",
+    "run": 1,
+    "inputsBefore": [
+      {
+        "frame": 2452,
+        "type": "pointerUp",
+        "pointerId": 1,
+        "x": 171.69,
+        "y": 1109.82
+      },
+      {
+        "frame": 2472,
+        "type": "pointerDown",
+        "pointerId": 1,
+        "x": 264,
+        "y": 1181.9
+      },
+      {
+        "frame": 2484,
+        "type": "pointerUp",
+        "pointerId": 1,
+        "x": 264,
+        "y": 1181.9
+      }
+    ],
+    "sameAsRecorded": true,
+    "oilAtMark": 2,
+    "shadesAtMark": [
+      {
+        "uid": 75,
+        "id": "brute",
+        "health": 3,
+        "y": 1342.36
+      },
+      {
+        "uid": 74,
+        "id": "obj-rzx43n",
+        "health": 1,
+        "y": 1019.777
+      },
+      {
+        "uid": 73,
+        "id": "wisp",
+        "health": 1,
+        "y": 713.469
+      }
+    ]
+  },
+  "regression": {
+    "fixture": {
+      "format": "bazisaz-regression/1",
+      "status": "proposed",
+      "title": "Last Lamp Final: tap refused at 0 oil (controlled demo)",
+      "source": {
+        "recording": "50f946eb308632fb",
+        "mark": null,
+        "markType": null,
+        "project": {
+          "algorithm": "sha256",
+          "value": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+        },
+        "build": {
+          "playerHash": "1809a76f7948ac",
+          "engine": "m3c-demo"
+        },
+        "scene": null,
+        "run": null
+      },
+      "reproduction": {
+        "replayFrom": 0,
+        "untilFrame": 2345,
+        "inputs": 67,
+        "seed": 1815194592
+      },
+      "expectedBehavior": "a beam needs oil; at 0 oil a tap on a shade is refused: no oil is spent, no damage is done, and the game says \"No oil!\" at the finger",
+      "failingBehavior": "controlled demonstration: no defect; documents the refused-tap state the player marked",
+      "assertions": [
+        {
+          "path": "object.lamp.values.oil",
+          "op": "==",
+          "value": 0
+        }
+      ],
+      "limitations": [
+        "replays from frame 0 (no snapshot restore)",
+        "valid for the recorded project hash in mode exact/compatible; against a changed project only the assertions decide"
+      ]
+    },
+    "run": {
+      "status": "passed",
+      "results": [
+        {
+          "path": "object.lamp.values.oil",
+          "op": "==",
+          "value": 0,
+          "actual": 0,
+          "passed": true
+        }
+      ]
+    }
+  }
+}

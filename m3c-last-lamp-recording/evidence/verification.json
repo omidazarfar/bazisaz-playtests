@@ -1,0 +1,57 @@
+{
+  "withoutRecording": {
+    "gameRuns": true,
+    "recordingInPage": false,
+    "recControl": false,
+    "keptInStorage": 0
+  },
+  "consentShownFirst": true,
+  "externalRequests": [],
+  "valid": true,
+  "errors": [],
+  "marks": [
+    {
+      "type": "input-problem",
+      "note": "ghost needed two taps"
+    }
+  ],
+  "markedThenPlaying": true,
+  "resumedAfterPanel": true,
+  "complete": true,
+  "endReason": "stopped",
+  "inputsFromRecorderUi": 0,
+  "stopped": {
+    "state": "stopped",
+    "retention": "saved"
+  },
+  "exportDownloads": [
+    "game-recording-372d24c8ebd793d6.json"
+  ],
+  "discarded": {
+    "status": {
+      "state": "discarded",
+      "retention": "none",
+      "exported": true,
+      "bytes": 2735,
+      "pending": 0,
+      "frame": 404
+    },
+    "recordingInPage": false,
+    "recControl": false,
+    "exportButton": false,
+    "keptInStorage": 0,
+    "gameStillRuns": true
+  },
+  "reopenedAfterDiscard": {
+    "savedCard": false,
+    "consentCard": true
+  },
+  "build": {
+    "playerHash": "0ab3b843dd84b3"
+  },
+  "projectHash": {
+    "algorithm": "sha256",
+    "value": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+  },
+  "playerHashIsEnginePlayer": true
+}
