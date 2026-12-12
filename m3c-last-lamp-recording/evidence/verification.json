@@ -1,0 +1,20 @@
+{
+  "consentShownFirst": true,
+  "externalRequests": [],
+  "valid": true,
+  "errors": [],
+  "marks": [
+    "input-problem"
+  ],
+  "complete": true,
+  "endReason": "stopped",
+  "inputsFromRecorderUi": 0,
+  "build": {
+    "playerHash": "1809a76f7948ac"
+  },
+  "projectHash": {
+    "algorithm": "sha256",
+    "value": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+  },
+  "playerHashIsEnginePlayer": true
+}

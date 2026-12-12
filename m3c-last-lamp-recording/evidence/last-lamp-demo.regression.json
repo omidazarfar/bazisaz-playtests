@@ -1,0 +1,39 @@
+{
+  "format": "bazisaz-regression/1",
+  "status": "proposed",
+  "title": "Last Lamp Final: tap refused at 0 oil (controlled demo)",
+  "source": {
+    "recording": "50f946eb308632fb",
+    "mark": null,
+    "markType": null,
+    "project": {
+      "algorithm": "sha256",
+      "value": "a9d2a48007e5bf5be51abf76f74f957355852c7ccca3963ff904c2f69a2234e3"
+    },
+    "build": {
+      "playerHash": "1809a76f7948ac",
+      "engine": "m3c-demo"
+    },
+    "scene": null,
+    "run": null
+  },
+  "reproduction": {
+    "replayFrom": 0,
+    "untilFrame": 2345,
+    "inputs": 67,
+    "seed": 1815194592
+  },
+  "expectedBehavior": "a beam needs oil; at 0 oil a tap on a shade is refused: no oil is spent, no damage is done, and the game says \"No oil!\" at the finger",
+  "failingBehavior": "controlled demonstration: no defect; documents the refused-tap state the player marked",
+  "assertions": [
+    {
+      "path": "object.lamp.values.oil",
+      "op": "==",
+      "value": 0
+    }
+  ],
+  "limitations": [
+    "replays from frame 0 (no snapshot restore)",
+    "valid for the recorded project hash in mode exact/compatible; against a changed project only the assertions decide"
+  ]
+}
