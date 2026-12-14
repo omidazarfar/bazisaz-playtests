@@ -1,17 +1,50 @@
-<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ارزیابی</title>
-<style>body{font:16px system-ui;margin:12px;max-width:560px}h2{margin:.6em 0}a.g{display:block;padding:14px;margin:6px 0;background:#235;color:#fff;text-align:center;border-radius:8px;text-decoration:none}label{display:block;margin:10px 0 2px}select,textarea{width:100%;font:inherit}button{padding:12px;margin:8px 0;width:100%;font:inherit}pre{white-space:pre-wrap;direction:ltr;background:#eee;padding:8px;font-size:12px}</style>
-<h2>۳ بازی را بازی کنید</h2>
-<p>هر بازی را حدود چند دقیقه بازی کنید، بعد فرم را پر کنید. همه نمره‌ها ۱ تا ۵ است. اگر نمی‌دانید «نمی‌دانم» را بزنید. جواب‌ها فقط روی همین گوشی می‌مانند.</p>
-<a class="g" href="a/index.html">Game A</a><a class="g" href="b/index.html">Game B</a><a class="g" href="c/index.html">Game C</a>
-<h2>فرم</h2><div id="f"></div><button id="x">ساخت فایل نتیجه</button><pre id="o"></pre>
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ارزیابی سه بازی</title>
+<style>
+body{font:16px/1.6 system-ui,Tahoma,sans-serif;margin:0 auto;padding:12px;max-width:560px;background:#fafafa;color:#111}
+h1{font-size:20px}h2{font-size:18px;margin:1.2em 0 .3em}h3{font-size:16px;margin:1em 0 .2em;border-top:1px solid #ccc;padding-top:.6em}
+a.g{display:block;padding:16px;margin:8px 0;background:#1e3a5f;color:#fff;text-align:center;border-radius:10px;text-decoration:none;font-size:18px}
+label{display:block;margin:10px 0 2px}select,textarea{width:100%;font:inherit;padding:8px;box-sizing:border-box}
+button{padding:14px;margin:8px 0;width:100%;font:inherit;border-radius:8px;border:1px solid #888;background:#fff}
+button.p{background:#1e3a5f;color:#fff;border:0}button.d{color:#a00}
+.note{background:#fff3cd;padding:8px;border-radius:6px}.err{color:#a00}
+pre{white-space:pre-wrap;direction:ltr;text-align:left;background:#eee;padding:8px;font-size:12px;max-height:240px;overflow:auto}
+</style>
+<h1>ارزیابی سه بازی کوچک</h1>
+<p class="note">۱) هر سه بازی را یکی‌یکی باز کنید و چند دقیقه بازی کنید. ۲) با دکمه «برگشت» مرورگر به همین صفحه برگردید؛ جواب‌هایتان خودکار روی همین گوشی ذخیره می‌شود. ۳) فرم را پر کنید. هیچ سؤالی اجباری نیست؛ اگر نمی‌دانید «نمی‌دانم» را بگذارید. ۴) آخر صفحه «ساخت فایل نتیجه» را بزنید و فایل <bdi>ratings.json</bdi> را بفرستید (یا متن را کپی کنید). جوابی به جایی ارسال نمی‌شود.</p>
+<a class="g" href="a/index.html">بازی A را باز کن</a><a class="g" href="b/index.html">بازی B را باز کن</a><a class="g" href="c/index.html">بازی C را باز کن</a>
+<h2>فرم (۱ = خیلی بد، ۵ = خیلی خوب)</h2><div id="f"></div>
+<button class="p" id="x">ساخت فایل نتیجه</button>
+<p id="msg" class="err"></p>
+<label>اگر دانلود کار نکرد، این متن را کپی کنید:</label><textarea id="o" rows="6" readonly></textarea>
+<button class="d" id="reset">پاک کردن همه جواب‌ها</button>
 <script>
-const Q=[["enjoyment","لذت بردن"],["desire","میل به ادامه"],["decisions","تصمیم‌های معنادار"],["depth","عمق مکانیک"],["originality","اصالت و هویت"],["variety","تنوع چالش"],["fairness","عدالت سختی"],["progression","پیشرفت"],["objective","وضوح هدف"],["controls","کنترل"],["graphics","گرافیک"],["feedback","بازخورد و انیمیشن"],["sound","صدا (اگر بود)"],["onboarding","خوانایی و آموزش"],["smoothness","روانی"]];
-const L=["Game A","Game B","Game C"],T=[["replay","دوباره بازی می‌کنید؟"],["boring","چه چیزی خسته‌کننده شد؟"],["frustrating","چه چیزی آزاردهنده بود؟"],["confusing","چه چیزی گیج‌کننده بود؟"],["bestMoment","بهترین لحظه"]];
-const f=document.getElementById('f');
-for(const g of L){let h='<h3>'+g+'</h3>';for(const[k,t]of Q)h+='<label>'+t+'</label><select data-g="'+g+'" data-k="'+k+'"><option value="">نمی‌دانم</option>'+[1,2,3,4,5].map(n=>'<option>'+n+'</option>').join('')+'</select>';for(const[k,t]of T)h+='<label>'+t+'</label><textarea rows="2" data-g="'+g+'" data-k="'+k+'"></textarea>';f.insertAdjacentHTML('beforeend',h);}
-f.insertAdjacentHTML('beforeend','<h3>کلی</h3><label>بهترین</label><select id="best"><option value="">—</option><option>Game A</option><option>Game B</option><option>Game C</option></select><label>بدترین</label><select id="worst"><option value="">—</option><option>Game A</option><option>Game B</option><option>Game C</option></select><label>دستگاه</label><textarea id="dev" rows="1"></textarea>');
-document.getElementById('x').onclick=()=>{const r={schema:'bazisaz-blind-ratings/1',games:{},best:best.value||null,worst:worst.value||null,device:dev.value||null};
-for(const g of L){r.games[g]={ratings:{},text:{}};}
-document.querySelectorAll('[data-g]').forEach(e=>{const g=e.dataset.g,k=e.dataset.k;if(e.tagName==='SELECT')r.games[g].ratings[k]=e.value===''?null:+e.value;else r.games[g].text[k]=e.value||null;});
-const s=JSON.stringify(r,null,1);o.textContent=s;const a=document.createElement('a');a.href='data:application/json,'+encodeURIComponent(s);a.download='ratings.json';a.click();};
+"use strict";
+const CAL="m3f-b1-calibration-1",NONCE="236b1cc703bc6772",KEY="m3f-b1-draft-"+CAL;
+const Q=[["enjoyment","لذت بردن"],["desire","میل به ادامه دادن"],["decisions","تصمیم‌های معنادار"],["depth","عمق بازی"],["originality","اصالت و هویت"],["variety","تنوع چالش"],["fairness","عادلانه بودن سختی"],["progression","پیشرفت و تسلط"],["objective","روشن بودن هدف"],["controls","کنترل و پاسخ‌دهی"],["graphics","گرافیک"],["feedback","بازخورد و انیمیشن"],["sound","صدا (اگر صدایی نداشت: «نمی‌دانم / بدون صدا»)"],["onboarding","خوانایی و یادگیری"],["smoothness","روانی"]];
+const T=[["replay","دوباره بازی می‌کردید؟"],["boring","چه چیزی خسته‌کننده شد؟"],["frustrating","چه چیزی آزاردهنده بود؟"],["confusing","چه چیزی گیج‌کننده بود؟"],["bestMoment","بهترین لحظه"]];
+const L=["Game A","Game B","Game C"],NAME={"Game A":"بازی A","Game B":"بازی B","Game C":"بازی C"};
+const f=document.getElementById("f");
+const sel=(attrs,opts)=>'<select '+attrs+'>'+opts+'</select>';
+const rate=[1,2,3,4,5].map(n=>'<option value="'+n+'">'+n+'</option>').join("");
+for(const g of L){let h='<h3>'+NAME[g]+'</h3>';
+ for(const [k,t] of Q)h+='<label>'+t+'</label>'+sel('data-g="'+g+'" data-k="'+k+'" data-r="1"','<option value="">نمی‌دانم</option>'+rate);
+ for(const [k,t] of T)h+='<label>'+t+'</label><textarea rows="2" maxlength="500" data-g="'+g+'" data-k="'+k+'"></textarea>';
+ f.insertAdjacentHTML("beforeend",h);}
+const opts='<option value="">—</option>'+L.map(g=>'<option value="'+g+'">'+NAME[g]+'</option>').join("");
+f.insertAdjacentHTML("beforeend",'<h3>کلی</h3><label>بهترین بازی</label>'+sel('id="best"',opts)+'<label>بدترین بازی</label>'+sel('id="worst"',opts)+'<label>دستگاه (مثلاً مدل گوشی)</label><textarea id="dev" rows="1" maxlength="100"></textarea>');
+const fields=()=>[...document.querySelectorAll("[data-g],#best,#worst,#dev")];
+const keyOf=(e)=>e.id||(e.dataset.g+"|"+e.dataset.k);
+function save(){const d={};for(const e of fields())d[keyOf(e)]=e.value;try{localStorage.setItem(KEY,JSON.stringify(d));}catch(_){}}
+function load(){let d=null;try{d=JSON.parse(localStorage.getItem(KEY)||"null");}catch(_){}if(!d)return;for(const e of fields()){const v=d[keyOf(e)];if(typeof v==="string")e.value=v;}}
+function same(){const m=document.getElementById("msg");if(best.value&&best.value===worst.value){m.textContent="بهترین و بدترین نمی‌تواند یک بازی باشد؛ بدترین پاک شد.";worst.value="";}}
+document.addEventListener("input",()=>{same();save();});document.addEventListener("change",()=>{same();save();});
+load();same();
+function build(){const r={schema:"bazisaz-blind-ratings/2",calibration:CAL,nonce:NONCE,games:{},best:best.value||null,worst:worst.value||null,device:dev.value||null};
+ for(const g of L)r.games[g]={ratings:{},text:{}};
+ for(const e of document.querySelectorAll("[data-g]")){const g=e.dataset.g,k=e.dataset.k;if(e.dataset.r)r.games[g].ratings[k]=e.value===""?null:Number(e.value);else r.games[g].text[k]=e.value.trim()||null;}
+ return r;}
+document.getElementById("x").onclick=()=>{same();const s=JSON.stringify(build(),null,1);o.value=s;o.focus();o.select();
+ try{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([s],{type:"application/json"}));a.download="ratings.json";document.body.appendChild(a);a.click();a.remove();}catch(_){}
+ document.getElementById("msg").textContent="فایل ساخته شد. اگر دانلود نشد، متن بالا را کپی کنید.";};
+document.getElementById("reset").onclick=()=>{if(confirm("همه جواب‌ها پاک شود؟ این کار برگشت ندارد.")){try{localStorage.removeItem(KEY);}catch(_){}for(const e of fields())e.value="";o.value="";document.getElementById("msg").textContent="";}};
 </script></html>
