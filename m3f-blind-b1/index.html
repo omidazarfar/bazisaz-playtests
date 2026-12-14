@@ -19,7 +19,7 @@ pre{white-space:pre-wrap;direction:ltr;text-align:left;background:#eee;padding:8
 <button class="d" id="reset">پاک کردن همه جواب‌ها</button>
 <script>
 "use strict";
-const CAL="m3f-b1-calibration-1",NONCE="236b1cc703bc6772",KEY="m3f-b1-draft-"+CAL;
+const CAL="m3f-b1-calibration-1",BINDING="96068ffd4e8eced557fd07ef40c351fa",KEY="m3f-b1-draft-"+CAL;
 const Q=[["enjoyment","لذت بردن"],["desire","میل به ادامه دادن"],["decisions","تصمیم‌های معنادار"],["depth","عمق بازی"],["originality","اصالت و هویت"],["variety","تنوع چالش"],["fairness","عادلانه بودن سختی"],["progression","پیشرفت و تسلط"],["objective","روشن بودن هدف"],["controls","کنترل و پاسخ‌دهی"],["graphics","گرافیک"],["feedback","بازخورد و انیمیشن"],["sound","صدا (اگر صدایی نداشت: «نمی‌دانم / بدون صدا»)"],["onboarding","خوانایی و یادگیری"],["smoothness","روانی"]];
 const T=[["replay","دوباره بازی می‌کردید؟"],["boring","چه چیزی خسته‌کننده شد؟"],["frustrating","چه چیزی آزاردهنده بود؟"],["confusing","چه چیزی گیج‌کننده بود؟"],["bestMoment","بهترین لحظه"]];
 const L=["Game A","Game B","Game C"],NAME={"Game A":"بازی A","Game B":"بازی B","Game C":"بازی C"};
@@ -39,7 +39,7 @@ function load(){let d=null;try{d=JSON.parse(localStorage.getItem(KEY)||"null");}
 function same(){const m=document.getElementById("msg");if(best.value&&best.value===worst.value){m.textContent="بهترین و بدترین نمی‌تواند یک بازی باشد؛ بدترین پاک شد.";worst.value="";}}
 document.addEventListener("input",()=>{same();save();});document.addEventListener("change",()=>{same();save();});
 load();same();
-function build(){const r={schema:"bazisaz-blind-ratings/2",calibration:CAL,nonce:NONCE,games:{},best:best.value||null,worst:worst.value||null,device:dev.value||null};
+function build(){const r={schema:"bazisaz-blind-ratings/3",calibration:CAL,binding:BINDING,games:{},best:best.value||null,worst:worst.value||null,device:dev.value||null};
  for(const g of L)r.games[g]={ratings:{},text:{}};
  for(const e of document.querySelectorAll("[data-g]")){const g=e.dataset.g,k=e.dataset.k;if(e.dataset.r)r.games[g].ratings[k]=e.value===""?null:Number(e.value);else r.games[g].text[k]=e.value.trim()||null;}
  return r;}
