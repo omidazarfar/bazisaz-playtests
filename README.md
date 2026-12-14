@@ -25,6 +25,11 @@ Official Bazisaz game benchmarks and playtests
 | [blinkstrike-vfx-designed](blinkstrike-vfx-designed/) | Comparison 3/3: plus hand-placed effects (ribbon and afterimages on the blink, slashes, impacts, warnings, growing combos). How the three differ: [blinkstrike-vfx/](blinkstrike-vfx/README.md). |
 | [vfx-showcase](vfx-showcase/) | **Effects page** (increment D): every library effect on a dummy, in each of the six styles. |
 | [audio-audition](audio-audition/) | **Listening page** (increment A2): every library sound and variant, music with intensity and crossfades, profiles compared in a ten-second fight, strikes, combo pitch, volume and ducking. |
+| [m4a-visual-showcase](m4a-visual-showcase/) | **M4.A gallery**: 32 semantic identities in four art directions, idle animation, five environments, interface pieces, Tide Hopper before/after. Not yet judged by a person. |
+| [m4a-audio-audition](m4a-audio-audition/) | **M4.A listening page**: old generic sounds vs 16 new built-in sounds and six sound sets with alternatives. Evidence of difference, not quality. |
+| [m4a-tide-hopper-compare](m4a-tide-hopper-compare/) | Switch between the original and presentation-enhanced Tide Hopper (controlled presentation comparison, not a benchmark). |
+| [m4a-tide-hopper-original](m4a-tide-hopper-original/) | The frozen M3.F Bazisaz candidate project, byte-identical JSON, re-exported with the current player. Reference. |
+| [m4a-tide-hopper-presented](m4a-tide-hopper-presented/) | Same game, new pictures/environment/interface/sound. Mechanics proven unchanged ([mechanics-proof.json](m4a-tide-hopper-presented/mechanics-proof.json)). Not yet rated. |
 
 Links (live after merge into `main`; not checked from the cloud session, which cannot reach github.io):
 - <https://omidazarfar.github.io/bazisaz-playtests/audio-audition/>

@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tide Hopper: original vs presentation-enhanced (M4.A)</title>
+<style>html,body{height:100%;margin:0}body{background:#10131a;color:#e8ecf4;font:15px system-ui,sans-serif;display:flex;flex-direction:column}
+header{padding:8px 10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}button{font:inherit;color:#e8ecf4;background:#232a3b;border:1px solid #3a4560;border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}button[aria-pressed=true]{background:#3b6cff;border-color:#8fb0ff}
+iframe{flex:1;border:0;width:100%;background:#000}small{color:#8b95ab}</style></head><body>
+<header><button id="a" aria-pressed="true">A · Original</button><button id="b" aria-pressed="false">B · Presentation-enhanced</button>
+<small>Same game, same rules and timing: only pictures, environment, interface and sound differ. One game runs at a time. Switching restarts it.</small></header>
+<iframe id="f" title="Tide Hopper" allow="autoplay" src="../m4a-tide-hopper-original/index.html"></iframe>
+<script>
+const f=document.getElementById('f'),a=document.getElementById('a'),b=document.getElementById('b');
+function show(w){f.src=w==='a'?'../m4a-tide-hopper-original/index.html':'../m4a-tide-hopper-presented/index.html';a.setAttribute('aria-pressed',w==='a');b.setAttribute('aria-pressed',w==='b');}
+a.onclick=()=>show('a');b.onclick=()=>show('b');
+</script></body></html>
