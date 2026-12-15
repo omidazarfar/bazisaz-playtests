@@ -412,5 +412,27 @@
   "links": {
    "Mechanics-unchanged proof": "mechanics-proof.json"
   }
+ },
+ {
+  "slug": "m4a-run-a-tide-hopper",
+  "title": "Run A: Tide Hopper by an independent agent (M4.A-Final)",
+  "about": "Unchanged brief B1, one fresh-context run, preserved as the agent left it. It used the presentation tools. Not polished afterwards.",
+  "orientation": "portrait",
+  "zip": "m4a-run-a-tide-hopper-web.zip"
+ },
+ {
+  "slug": "m4a-run-b-ash-arena",
+  "title": "Run B: Ash Arena by an independent agent (M4.A-Final)",
+  "about": "Unchanged brief B3, one fresh-context run, preserved as the agent left it. It did not use the presentation tools: plain shapes. Not polished afterwards.",
+  "orientation": "portrait",
+  "zip": "m4a-run-b-ash-arena-web.zip"
+ },
+ {
+  "slug": "m4a-final-compare",
+  "title": "M4.A-Final phone page (before/after, Run A, Run B)",
+  "about": "Screenshots and links for the owner's evaluation. Unpublished until the owner approves.",
+  "orientation": "portrait",
+  "kind": "page",
+  "links": {}
  }
 ]

@@ -5,32 +5,36 @@
    {
     "scene": "start",
     "objects": 22,
-    "hiddenScenery": 5,
-    "addedDecorAndBackdrop": 25,
+    "hiddenScenery": 3,
+    "restyledScenery": 2,
+    "addedDecorAndBackdrop": 23,
     "prefabs": 0,
     "rules": 1
    },
    {
     "scene": "play",
     "objects": 27,
-    "hiddenScenery": 5,
-    "addedDecorAndBackdrop": 25,
+    "hiddenScenery": 3,
+    "restyledScenery": 2,
+    "addedDecorAndBackdrop": 46,
     "prefabs": 5,
     "rules": 11
    },
    {
     "scene": "win",
     "objects": 22,
-    "hiddenScenery": 5,
-    "addedDecorAndBackdrop": 25,
+    "hiddenScenery": 3,
+    "restyledScenery": 2,
+    "addedDecorAndBackdrop": 26,
     "prefabs": 0,
     "rules": 2
    },
    {
     "scene": "lose",
     "objects": 22,
-    "hiddenScenery": 5,
-    "addedDecorAndBackdrop": 25,
+    "hiddenScenery": 3,
+    "restyledScenery": 2,
+    "addedDecorAndBackdrop": 34,
     "prefabs": 0,
     "rules": 2
    }
